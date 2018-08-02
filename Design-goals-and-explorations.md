@@ -1,6 +1,4 @@
-
-
-Since we're interested in better architecture for solutions rather than *more* hardware, we might inform ourselves by biomimicry and divide a complete system into 6 parts:
+Since we're interested in better architecture for solutions rather than *more* hardware, we might inform ourselves by biomimicry and divide a complete system much like the human organism:
 *Security: immune system
 *Processing/Scheduling:  brain
 *User I/O:  sensory-motor system
@@ -8,6 +6,7 @@ Since we're interested in better architecture for solutions rather than *more* h
 *Storage: bones
 *Thermal managment (hardware redesigns):  blood circulation
 
+Since we advertise a "OS for the singularity", you can see where this might go wrt AI.  The 3d visualization system would be for diagnostics to see the health of the system. 
 
 Other design explorations:
 Multi-processing.  Since the universe solved all the relationship to objects with 4 dimensions, we shouldn't need more either.  Processor architecture (at least for visualization) should use a tetrahedral core.  Each peer should connect to four others creating seomthing akin to a hypercube network architecture.  
