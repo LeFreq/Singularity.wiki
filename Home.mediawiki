@@ -7,3 +7,5 @@ Further, applications are re-inventing most of their apps because they don't hav
 Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you have O(2^n) scaling of OS value.  Add peer networking and you have O(n^n).
 
 the Singularity?
+
+If all of this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  Thanks!
