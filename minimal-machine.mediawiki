@@ -1,3 +1,9 @@
-So, let's start with no assumptions about the hardware except that there is at least one CPU (vonNeumann that is waiting for a word consisting of a instruction (op-code) and/ior data) that has reviewed the hardware for us and left us with some data about the machine in its registers or a special memory address.
+Do machines need BIOS?  a minimal hardware control architecture might consist of an on/off switch, and a recover-mode switch for when the machine fails in a panic or hardware fault.
 
-Given that we can assume much about the hardware, we'll need some data from the CPU
+So, let's start with no assumptions about the hardware except that there is at least one CPU (we'll call it the boot-CPU -- a vonNeumann machine with addressable memory that is waiting for a word consisting of a instruction (op-code) and/ior data, having at least) that has reviewed the hardware for us and left us with some data about the machine in its registers or a special memory address.
+
+Given that, we'll assume that the boot CPU has loaded and executing our kernel instructions.  
+
+minimal OS: Pc
+
+I'm going to wait until THERE'S MORE FUCKING ORDER to AMERICA.
