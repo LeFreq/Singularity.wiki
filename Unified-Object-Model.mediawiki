@@ -1,0 +1,1 @@
+A unified object model is a model to relate all objects to each other.  Instead of a forest of unrelated objects, you have a complete ontology starting at some abstract or data object.
