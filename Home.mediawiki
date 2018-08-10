@@ -1,6 +1,6 @@
 Welcome to the PositionOS wiki!
 
-Wiki pages in WikiWords are pages which go to technical-level conversations about the OS.  Non wiki-words are high-level concepts and theory.
+Wiki pages in WikiWords are pages which go to technical-level conversations about the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
 First, because you probably want to get it out: [[Why Singularity]]?
 
