@@ -7,6 +7,7 @@ Applications are re-inventing most of their apps because they don't have common 
 Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you can actually ''realize'' the O(2<sup>n</sup>) value of the PC revolution (n being the number of words).  Add peer networking and you get ''at least'' O(n<sup>n</sup>) (n being the number of objects).  That's two revolutions being utilized for SingularityOS:  the Internet and the PC.  Most OSs use the network as a utility for the PC revolution so they can watch more video or download apps on their PC and never get past about O(n log n).
 
 If all this is a bit much for you, steer back to the [[wiki:OneTruePath]].
+
 the Singularity?
 
-If all of this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  Thanks!
+Anyway, if this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  Thanks!
