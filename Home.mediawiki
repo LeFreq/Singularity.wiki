@@ -1,6 +1,6 @@
 Welcome to the PositionOS wiki!
 
-Wiki pages in WikiWords are pages which go to technical-level conversations about the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
+Wiki pages in WikiWords are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
 First, because you probably want to get it out: [[Why Singularity]]?
 
@@ -22,7 +22,7 @@ Apps are now objects in an [[Unified Object Model]].  Every object must do somet
 
 Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you can actually ''realize'' the Ω(2<sup>n</sup>) value of the PC revolution (n being the number of words).  
 
-Instead of a "file system", you have an [[Object Storage System]] where, rather than a tree of files which has NEVER worked in Unix to create a consistent view of your "data", you have an "object field" (on disk and network) that stores your objects (probably in a hash-like way that maps to your storage space as well as your [[peer-to-peer|peers]] in the network.   Much like [[Freenet]] architected a data-secure storage system by copying popular files redundantly, the Singularity will relate to other peers and copy objects to keep them secure and available on the network.
+Instead of a "file system", you have an [[ObjectStorageSystem]] where, rather than a tree of files which has NEVER worked in Unix to create a consistent view of your "data", you have an "object field" (on disk and network) that stores your objects (probably in a hash-like way that maps to your storage space as well as your [[peer-to-peer|peers]] in the network.   Much like [[Freenet]] architected a data-secure storage system by copying popular files redundantly, the Singularity will relate to other peers and copy objects to keep them secure and available on the network.
 
 ===[[Networking|COMMUNICATIONS]]:===
 
