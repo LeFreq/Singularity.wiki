@@ -6,7 +6,7 @@ First, because you probably want to get it out: [[Why Singularity]]?
 
 Next, we have to delineate between CPU architecture (consisting of opcodes and words -- all-things related to [[THEORY|calculation]]), with system architecture (consisting of CPUs, RAM, hard disks, network channels -- all things related to making a [[THEORY|general-purpose programmable machine]]), and OS architecture (how will the system build hierarchies of information -> [[KNOWLEDGE|knowledge]] -> wisdom -- things related to [[THEORY|social consciousness]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
 
-To understand these distinctions, one can ask:  How can the CPU be maximally useful to the Systems/Software engineer, how can the System be maximally useful to the OS/Applications developer, how will the OS (user space) be most useful to the data ecosystem and governmental leaders...?
+To understand these distinctions, one can ask:  How can the CPU be maximally useful to the Systems/Software engineer, how can the System be maximally useful to the OS/Applications developer, how will the OS (user space) be most useful to the knowledge stewards (GlassBeadGame) and governmental leaders...?
 
 Keywords: LanguageAsAnOS, OSIsTheApplication, AllDataRelatesToOtherData, 3DCyberspaceVisualization.
 
