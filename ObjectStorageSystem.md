@@ -1,0 +1,1 @@
+The Object Storage System generalizes the concept of storage without constraining the files/objects into any particular hierarchy or ontology.
