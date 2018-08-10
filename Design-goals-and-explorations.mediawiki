@@ -6,10 +6,10 @@ Since we're interested in better architecture for solutions rather than *more* h
 *Storage: bones
 *Thermal managment (hardware redesigns):  blood circulation
 
-Since we advertise a "OS for the singularity", you can see where this might go wrt AI.  The 3d visualization system would be for diagnostics to see the health of the system. 
+Since we advertise a "OS for the singularity", you can see where this might go wrt AI.  The 3D visualization system would be for diagnostics to see the health of the system. 
 
 Other design explorations:
-Multi-processing.  Since the universe solved all the relationship to objects with 4 dimensions, we shouldn't need more either.  Processor architecture (at least for visualization) should use a tetrahedral core.  Each peer should connect to four others creating seomthing akin to a hypercube network architecture.  
+Multi-processing.  Since the universe solved all the relationship to objects with 4 dimensions, we shouldn't need more either.  Processor architecture (at least for visualization) should use a tetrahedral core geometry.  Each peer should connect to four others creating something akin to a hypercube network architecture.  
 Heterogenous processor environments.  Since the Church-Turing thesis says that all computers essentially implement the same thing, the next design goal is to optimize this minimal functionality necessary to provide maximum performance (finally realizing the goals of RISC architecture)
 Unified Netowrk Storage.  Sun invented the idea of the network as the computer.  Freenet invented an secure data architecture by propagating important data redudently to peers for security.
 Peripheral flexibility.  Ultimately hardware needs to refine itself on the new object wisdom that everything can relate more purely through simpler, but sophisticated primatives (i.e. better architecture).  So, we might go towards a singular model.
