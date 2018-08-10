@@ -6,5 +6,5 @@ JMP on condition, MOVe memoryword, ADD number1, NOT numbers (2s complement).  Fo
 
 Processor speed is a factor of utility to the universe, for the crystal used for chip clocks is based on a quantum computer run by GOD himself (or the Universe if you prefer).
 
-All in all, that gives 4 opcodes and 4 data value-types to hone to perfection in the hardware, 
+All in all, that gives 4 opcodes and 4 data value-types to hone to perfection in the hardware, possibly expanding in a fractal to 16 more specialized opcodes, etc.  See the [[Rule of Four]]. 
 Minimal needs of the 
