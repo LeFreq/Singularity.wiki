@@ -4,4 +4,6 @@ The mathematician Alan Turing worked out the concepts of a universal calculator 
 
 The universal turing machine, general-purpose computer
 
-These general-purpose computers connected together in a network form a type of social computing where the output is not a function, nor an application, but wisdom and social consciousness itself.
+These general-purpose computers connected together in a network form a type of social computing where the output is not a function, not a document in an application, but wisdom and social consciousness itself.
+
+calculator (TM) -> general-purpose computer (or UTM) -> social consciousness (Singularity)
