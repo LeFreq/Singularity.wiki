@@ -4,7 +4,7 @@ Given how much ACTUAL information a single user uses (or even CAN use) at a give
 
 Further, applications are re-inventing most of their apps because they don't have common objects that can be re-used.  Think of how many useful unix mini-apps sysadmins have made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a whole windowing system.
 
-Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you have O(2^n) (n being the number of words) scaling of OS value.  Add peer networking and you have O(n^n) (n being the number of objects).
+Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you have O(2^n) (n being the number of words) scaling of OS value.  Add peer networking and you have O(n^n) (n being the number of objects).  That's two revolutions being utilized for SingularityOS:  the Internet and the PC.  Most OSs use the network as a utility for the PC revolution so they can watch more video or download apps on their PC.
 
 the Singularity?
 
