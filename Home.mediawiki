@@ -2,21 +2,25 @@ Welcome to the PositionOS wiki!
 
 Given how much ACTUAL information a single user uses (or even CAN use) at a given moment or application, a computer OS should be perfectly functional [[kernel|with 1Mb of working memory]], then you can scale this exponentially for usage that goes down logarithmically.  The OS scratches two primary itches:  the bloatware that ALL modern OSs have become and the lack of real integration at the kernel level for [[peer-to-peer|peer networking]].  So we'll be going back to basic principles of OS theory and even create some new [[minimal machine|computer]] science and engineering.
 
-PROCESSING:
+==PROCESSING:==
 
 Applications are re-inventing most of their apps because they don't have [[Unified Object Model|common objects]] that can be re-used.  Think of how many useful Unix mini-apps sysadmins made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a whole windowing system using a handful of re-used objects (goodbye Gb of memory required!).
 
 Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D visualization model]]).
 
-STORAGE:
+==STORAGE:==
 
 Everything is customizable, everything is modular, everything is re-useable and open, everything is expandable, every object follows a common language, and pretty soon you can actually ''realize'' the Ω(2<sup>n</sup>) value of the PC revolution (n being the number of words).  
 
+Instead of a "file system", you have an [[Object Storage System]] where, rather than a tree of files which has NEVER worked in Unix to create a consistent view of your "data", you have an "object field" (on disk and network) that stores your objects (probably in a hash-like way that maps to your storage space as well as your [[peer-to-peer|peers]] in the network.   Much like [[Freenet]] architected a data-secure storage system by copying popular files redundantly, the Singularity will relate to other peers and copy objects to keep them secure and available on the network.
+
 COMMUNICATIONS:
 
-Add peer networking and you get ''at least'' Ω(n<sup>n</sup>) (n being the number of objects).  That's two revolutions being utilized for SingularityOS:  the Internet and the PC.  Most OSs use the network as a utility for the PC revolution so they can watch more video or download apps on their PC and never get past about Ω(n log n).
+Add peer networking to the general purpose computer and you get ''at least'' Ω(n<sup>n</sup>) (n being the number of objects).  That's two revolutions being utilized for SingularityOS:  the Internet and the PC.  Most OSs use the network as a utility for the PC revolution so they can watch more video or download apps on their PC and never get past about Ω(n log n).
 
 USER I/O:
+
+The OS is extensible and does not presume a keyboard input.  Interaction with the OS might be through a kinetic field holding an object a certain way.  The model must utilize a [[3D Visualization Model|visualization layer]] that far surpasses anything any other OS has done, because you can't view a 4d graph through a 2d or 3d tree-like structure.
 
 If all this is a bit much for you, steer back to the [[wiki:OneTruePath]].
 
