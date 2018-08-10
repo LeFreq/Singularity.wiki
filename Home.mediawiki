@@ -2,7 +2,9 @@ Welcome to the PositionOS wiki!
 
 Wiki pages in WikiWords are pages which go to technical-level conversations about the OS.  Non wiki-words are high-level concepts and theory.
 
-rant: Given how much ACTUAL information a single user uses (or even CAN use) at a given moment or application, a computer OS should be perfectly functional [[kernel|with 1Mb of working memory]], then you can scale this exponentially for usage that goes down logarithmically.  The OS scratches two primary itches:  the bloatware that ALL modern OSs have become and the lack of real integration at the kernel level for [[peer-to-peer|peer networking]].  So we'll be going back to basic principles of OS theory and even create some new [[minimal machine|computer]] science and engineering.
+First, [[Why Singularity]]?
+
+Next, we have to delineate between computer architecture (the Turing and VonNeurmann machine, consisting of opcodes and words -- CPU engineering), with system architecture (consisting of CPUs, RAM, hard disks, network channels -- systems engineering), and OS architecture (how will the system build hierarchies of INFORMATION -> KNOWLEDGE -> WISDOM --> knowledge engineering).  So how will the CPU be useful to the memory->storage->systems engineer, how will the system be useful by the hardware->OS->data ecosystems engineer, how will the OS be useful to the data->knowledge->wisdom engineer.
 
 The high-level conceptual divisions are:  PROCESSING, STORAGE, COMMUNICATIONS, and USER I/O.
 
