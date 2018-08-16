@@ -1,0 +1,1 @@
+OS architecture deals with how the software engineer will manage resources of the hardware and how they will present them to the user.
