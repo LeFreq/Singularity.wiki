@@ -2,7 +2,9 @@ Welcome to the PositionOS wiki!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
-[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, function-o) into higher levels of functions and data/objects.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>).  A general-purpose computer in the hands of every day mortals.  Now imagine n people with PCs and you have 
+[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and data-objects, functions/objects into modules, file modules into projects, etc.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine n people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>2</sup>2<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
+
+That's just to whet your appetite.  Presently, we
 
 Second, let's recognize the tower of abstraction from Computer Science:
 *Users (humans)
