@@ -2,17 +2,19 @@ Welcome to the PositionOS wiki!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
-[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and data-objects, functions/objects into modules, file modules into projects, etc.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine n people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>2</sup>2<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
+[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and data-objects, functions/objects into modules, file modules into projects, etc.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine n people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
 
-That's just to whet your appetite.  Presently, we
+That's just to whet your appetite.  Presently, we're not getting anywhere near that because of Operating Systems focusing on pretty windows, Jabbascript focusing on commerce and in-bound links to trap user attention nearly eliminating the value of hypertext and [[peer-2-peer]] value.
 
-Second, let's recognize the tower of abstraction from Computer Science:
-*Users (humans)
-*Applications (objects)
-*Operating Systems (software)
-*Systems Engineering (digital)
-*Electrical Engineering (analog electronics)
+Next, let's recognize the tower of abstraction from Computer Science:
+*Users
+*Applications
+*Operating Systems
+*Digital Hardware
+*Electronics (analog)
 *Physics and Mechanics (properties of materials)
+
+This will be important, because we're going to amp each these to another level.
 
 This project will re-examine basic computer science and engineering philosophy, from:
 * [[ProcessorArchitecture]] (opcodes and words -- how to calculate), 
