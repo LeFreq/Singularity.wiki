@@ -4,7 +4,7 @@ Wiki pages in '''WikiWords''' are pages which go into technical specifications o
 
 First, because you probably want to get it out: [[Why Singularity]]?
 
-Next, we have to delineate between [[ProcessorArchitecture]] (consisting of opcodes and words), with [[SystemArchitecture]] (consisting of CPUs, RAM, hard disks, network channels), and [[OSArchitecture]] (how will the system help the user build hierarchies of [[KNOWLEDGE|knowledge]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
+Next, we have to delineate between [[ProcessorArchitecture]] (consisting of opcodes and words), with [[SystemsArchitecture]] (consisting of CPUs, RAM, hard disks, network channels), and [[OSArchitecture]] (how will the system help the user build hierarchies of [[KNOWLEDGE|knowledge]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
 
 To understand these distinctions, one can ask:  How can the CPU be maximally useful to the Systems/Software engineer, how can the System be maximally useful to the OS/Applications developer, how will the OS (user space) be most useful to the stewards of knowledge (GlassBeadGame) and other leaders...?
 
