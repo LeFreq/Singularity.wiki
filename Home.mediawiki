@@ -2,9 +2,21 @@ Welcome to the PositionOS wiki!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
-First, because you probably want to get it out: [[Why Singularity]]?
+[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, function-o) into higher levels of functions and data/objects.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>).  A general-purpose computer in the hands of every day mortals.  Now imagine n people with PCs and you have 
 
-Next, we have to delineate between [[ProcessorArchitecture]] (consisting of opcodes and words), with [[SystemsArchitecture]] (consisting of CPUs, RAM, hard disks, network channels), and [[OSArchitecture]] (how will the system help the user build hierarchies of [[KNOWLEDGE|knowledge]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
+Second, let's recognize the tower of abstraction from Computer Science:
+*Users (humans)
+*Applications (objects)
+*Operating Systems (software)
+*Systems Engineering (digital)
+*Electrical Engineering (analog electronics)
+*Physics and Mechanics (properties of materials)
+
+This project will re-examine basic computer science and engineering philosophy, from:
+* [[ProcessorArchitecture]] (opcodes and words -- how to calculate), 
+* [[SystemsArchitecture]] (CPUs, RAM, hard disks, network channels -- how to build a general-purpose computer), 
+* [[OSArchitecture]] (application interfaces,  buffering software needs with hardware limitations. --
+* [[DataArchitecture]] (how will the application(s) help the user build hierarchies of [[KNOWLEDGE|knowledge]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
 
 To understand these distinctions, one can ask:  How can the CPU be maximally useful to the Systems/Software engineer, how can the System be maximally useful to the OS/Applications developer, how will the OS (user space) be most useful to the stewards of knowledge (GlassBeadGame) and other leaders...?
 
