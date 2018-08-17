@@ -1,0 +1,1 @@
+We got it.  Large data can be visualized roughly with log4 n categories (n data).
