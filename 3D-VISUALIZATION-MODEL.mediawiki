@@ -1,6 +1,6 @@
 Finally, cyberspace`s dream come true:  navigate the complexity of the web with 3 dimensions, so that higher orders of data and knowledge stewards can arrange it with better and better ontologies.  There is more than one view through and into data.
 
-The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres
+The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
 
 See GlassBeadGame.
 ----
