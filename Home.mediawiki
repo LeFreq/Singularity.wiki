@@ -36,7 +36,7 @@ The high-level conceptual divisions for the OS are:  PROCESSING, PERSISTENCE, CO
 
 Applications are re-inventing most of their apps because they don't have [[Unified Object Model|common objects]] that can be built into high-level, generic, mini-apps and re-used.  Think of how many useful Unix mini-apps sysadmins made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a whole windowing system using a handful of re-used objects (goodbye Gb of memory required!).
 
-Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique to all others in the system (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D cyberspace visualization model]]).
+Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique to all others in the system (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D cyberspace visualization]]).
 
 ===[[Memory|PERSISTENCE]]:===
 
