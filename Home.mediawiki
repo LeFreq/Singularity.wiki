@@ -2,11 +2,11 @@ Welcome to the PositionOS wiki!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
 
-[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and higher-level data-objects, functions/objects into modules, file modules into projects, etc.  That is the realization that creates the PC revolution right there and represents Reed's Law generation of value: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine n people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
+[[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and higher-level data-objects, functions/objects into modules, file modules into projects, etc.  Putting that power in the hands of mere mortals is what created the PC revolution and represents Reed's Law value generation: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine ''n'' people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
 
 That's just to whet your appetite.  Presently, we're not getting anywhere near that because of Operating Systems focusing on pretty windows, Jabbascript focusing on commerce and in-bound links to trap user attention nearly eliminating the value of hypertext and [[peer-2-peer]] networking.
 
-Next, let's recognize the tower of abstraction from Computer Science:
+Next, let's recognize the tower of abstraction from Computer Science (starting from the highest abstraction):
 *Users
 *Applications
 *Operating Systems
@@ -16,13 +16,17 @@ Next, let's recognize the tower of abstraction from Computer Science:
 
 This will be important, because we'll be amping up each these to another level.
 
-This project will re-examine basic computer science and engineering philosophy, from:
+This project will re-examine basic [[philosophy|computer science and engineering]], from:
 * [[ProcessorArchitecture]] (opcodes and words -- how to calculate), 
 * [[SystemsArchitecture]] (CPUs, RAM, hard disks, network channels -- how to build a general-purpose computer), 
-* [[OSArchitecture]] (application interfaces,  buffering software needs with hardware limitations. --
-* [[DataArchitecture]] (how will the application(s) help the user build hierarchies of [[KNOWLEDGE|knowledge]]).  This project is focused on creating a system for the latter, an ultimate system.  See below for the break-out...
+* [[OSArchitecture]] (application interfaces,  buffering software needs with hardware limitations -- how to make something useful to the average person)
+* [[DataArchitecture]] (how will the application(s) help the user build [[KNOWLEDGE|knowledge]]).  
 
 To understand these distinctions, one can ask:  How can the CPU be maximally useful to the Systems/Software engineer, how can the System be maximally useful to the OS/Applications developer, how will the OS (user space) be most useful to the stewards of knowledge (GlassBeadGame) and other leaders...?
+
+This project is focused on creating a system to maximize KNOWLEDGE (and organize it), while making it extremely easy to make applications to do EVERYTHING ELSE.  RADical!
+
+See below for the break-out...
 
 Keywords: LanguageAsAnOS, OSIsTheApplication, AllDataRelatesToOtherData, 3DCyberspaceVisualization.
 
@@ -30,9 +34,9 @@ The high-level conceptual divisions for the OS are:  PROCESSING, PERSISTENCE, CO
 
 ===[[Kernel|PROCESSING]]:===
 
-Applications are re-inventing most of their apps because they don't have [[Unified Object Model|common objects]] that can be re-used.  Think of how many useful Unix mini-apps sysadmins made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a whole windowing system using a handful of re-used objects (goodbye Gb of memory required!).
+Applications are re-inventing most of their apps because they don't have [[Unified Object Model|common objects]] that can be built into high-level, generic, mini-apps and re-used.  Think of how many useful Unix mini-apps sysadmins made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a whole windowing system using a handful of re-used objects (goodbye Gb of memory required!).
 
-Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D visualization model]]).
+Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique to all others in the system (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D cyberspace visualization model]]).
 
 ===[[Memory|PERSISTENCE]]:===
 
