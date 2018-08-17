@@ -5,8 +5,9 @@ Heterogenous processor environments.  Since the Church-Turing thesis says that a
 *UnifiedNetowrkStorage.  Sun invented the idea of the network as the computer.  Freenet invented an secure data architecture by propagating important data redudently to peers for security.
 *PeripheralFlexibility.  Like Ultimately hardware needs to refine itself on the new object wisdom that everything can relate more purely through simpler, but sophisticated primatives (i.e. better architecture).  So, we might go towards a singular model.
 *ProcessingGeometry:  Since the universe solved all the relationship to objects with 4 dimensions, we shouldn't need more either.  Processor architecture (at least for visualization) should use a hypertetrahedral or hypercube core geometry (like the Intel Hypercube Xenix machine).  Each peer should connect to four others creating something akin to a hypercube network architecture.  
+*SymmetricMultiProcessing should be configurable by getting data from the system and 
 
 *MicroKernel, four core functions: processing/scheduling, data storage, user i/o, networking. A tetrahedral geometry should make graphics processing it more efficient.
-*SymmetricMultiProcessing should be configurable by getting data from the system and 
 *ObjectStorageSystem, rather than file hierarchies;  8 bit hashes for system startup, and then word-size hashes for storing objects on disk?
 *CoreUtilities that all others are built-from using loosely-coupled, modular components like the original unix design, but all the way to a fully functioning browser or spreadsheet application. help, test, run, dir.
+*CyberSpace visualization.
