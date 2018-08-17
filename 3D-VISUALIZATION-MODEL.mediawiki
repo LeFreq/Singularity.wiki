@@ -2,6 +2,6 @@ Finally, cyberspace`s dream come true:  navigate the complexity of the web with 
 
 The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
 
-See GlassBeadGame.
+See the Glass Bead Game .
 ----
 The above is true whether your data is the Internet or your OperatingSystem desktop. A 3-d data visualization model will obliterate the desktop metaphor of interacting with your data and make a KillerUserInterface. A UnifiedDataModel will reinvent the OperatingSystem and unite the Internet. Forget RDF and XML, a 3-d visualization layer will let your visual cortex do the work of making relationships between data.
