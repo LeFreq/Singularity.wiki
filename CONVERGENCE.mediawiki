@@ -1,9 +1,10 @@
+Since we're upgrading several parts of computer science and engineering, we should organize a conference.
+
 In the evolution of automated higher-order knowledge acquisition, we can trace history from counting and alphabets to books, but then machines allowed the auto
 
-counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking) social computing.
+Evolution of Math and Computer Science:  counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking or multi-user systems) social computing.
 
-social computing
-We've evolved beyond computers as calculation devices.  nowadays cmoputers are predominately moving symbol manipulation,  not doing computation.
+We've evolved beyond computers as calculation devices.  nowadays comouters are predominately moving symbol manipulation,  not doing computation.
 
 V
 
@@ -12,6 +13,11 @@ Conference combining:  os theory, computer engineering, language design, social 
 Possible conference associates:  OOPSLA, LLW, 
 
 Conference topics:
+Peer-2-peer networking 
+Object-oriented methodologies (note-to-self:compositing) and purposes.
+partitioning hardware and software engineering 
+the first word is an instruction:  RUN it.
+
 
 
 
