@@ -1,4 +1,4 @@
-The evolution of computation goes from counting to calculation to algorithms to singularityOS.
+The evolution of computation goes from counting to calculation to algorithms to OS theory to social computing:  Re-scalable (i.e. fractal), modular, uniform, standardized.
 
 *[[HeterogenousProcessorEnvironments]].  Since the Church-Turing thesis says that all computers essentially implement the same thing, the next design goal is to optimize this so objects in our [[ObjectLanguage]] can run anywhere.
 *[[UnifiedNetworkStorage]].  Sun invented the idea of the network as the computer.  Freenet invented an secure data architecture by propagating important data redundantly to peers for security.  See also 
