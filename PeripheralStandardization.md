@@ -1,0 +1,3 @@
+With new architectural understanding, we can abstract peripherals into more logical and ''standardized'' units, so that we can have a more harmonious, efficient means to interact with our processing and data and the world (from the processors point of view:  printers, displays, audio, ...).
+
+One could also consider scaling these items, much like the LittleBits hardware toys, until you have bigger, modular units that can perform whatever interaction you want (robotics?).
