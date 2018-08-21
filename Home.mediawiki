@@ -1,4 +1,4 @@
-Welcome to the PositionOS wiki!
+Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITAL WORDS are high-level concepts and theory.  Everything else is something in-between.
 
