@@ -1,6 +1,6 @@
 Welcome to the PositionOS wiki!
 
-Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITALIZED words are high-level concepts and theory.  Everything else is something in-between.
+Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITAL WORDS are high-level concepts and theory.  Everything else is something in-between.
 
 [[DesignGoals]]
 
