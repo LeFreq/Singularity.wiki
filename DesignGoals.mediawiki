@@ -8,6 +8,6 @@ The evolution of computation goes from counting to calculation to algorithms to 
 
 Software-architecture
 *[[MicroKernel]], four core functions: processing/scheduling, data storage, user i/o, networking. A tetrahedral geometry should make graphics processing it more efficient.
-*[[ObjectStorageSystem]], rather than file hierarchies;  8 bit hashes for system startup, and then word-size hashes for storing objects on disk?
+*[[ObjectStorageSystem]], rather than file hierarchies;  redundant copies on different peers rather than computer backups (FreeNet style); 
 *[[CoreUtilities]] that all others are built-from using loosely-coupled, modular components like the original unix design, but all the way to a fully functioning browser or spreadsheet application. help, test, run, dir.
 *[[CyberSpace]] visualization.
