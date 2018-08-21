@@ -1,1 +1,20 @@
+In the evolution of automated higher-order knowledge acquisition, we can trace history from counting and alphabets to books, but then machines allowed the auto
+
+counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking) social computing.
+
+social computing
+We've evolved beyond computers as calculation devices.  nowadays cmoputers are predominately moving symbol manipulation,  not doing computation.
+
+V
+
 Conference combining:  os theory, computer engineering, language design, social computing
+
+Possible conference associates:  OOPSLA, LLW, 
+
+Conference topics:
+
+
+
+Side-items:
+nano-tech
+reconfigurable hardware
