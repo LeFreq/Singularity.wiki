@@ -7,7 +7,7 @@ The evolution of computation goes from counting to calculation to algorithms to 
 
 
 Software-architecture
-*[[MicroKernel]], four core functions: processing/scheduling, data storage, user i/o, networking. separating specialized processing to other processors (FPU: ASIC, GPU:  GraphicsProcessingUnit, DPU:  DiskProcessingUnit)
+*[[MicroKernel]], four core functions: processing/scheduling, data storage, user i/o, networking. separating specialized processing to other processors (FPU: ASIC, GPU:  GraphicsProcessingUnit, DPU:  DiskProcessingUnit to do all of your journaled disk storage)
 *[[ObjectStorageSystem]], rather than file hierarchies;  redundant copies on different peers rather than computer backups (FreeNet style); 
 *[[CoreUtilities]] that all others are built-from using loosely-coupled, modular components like the original unix design, but all the way to a fully functioning browser or spreadsheet application. help, test, run, dir.
 *[[CyberSpace]] visualization.
