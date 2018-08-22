@@ -3,7 +3,7 @@ A data ecosystem allows interfacing with all data objects.  Since everything in 
 The ecosystem will have built-ins:
 *help(object) -- peruse object documentation and hierarchy
 *test(object) -- test object on your system (from doctests)
-*directory(branchpoint) -- list objects in namespace
+*directory(namespace) -- list objects in namespace
 *run(object) -- turn object into an application
 *%Object -- clone object
 *?Object -- query object
