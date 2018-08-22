@@ -1,4 +1,6 @@
-What are the minimal needs for the kernel to operate and what services will it advertise to our object model?
+What are the minimal needs for the kernel to operate and what services will it advertise to our object model?  
+* get/store object
+* 
 
 Our kernel needs a CPU, so what is the minimal CPU?  A RISC architecture seems the wisest course, optimizing for common tasks (like multiplication, exponentiation (shift opcodes, yeah!)), but separating over-specialized tasks to other processors (like a GPU).
 
