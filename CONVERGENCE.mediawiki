@@ -1,4 +1,10 @@
-Since we're upgrading several parts of computer science and engineering, we should organize a conference.
+Since we're upgrading several parts of computer science and engineering, this page is for the idea of organizing a conference for it.  I'd estimate the fields and/or academic curricula are about a decade behind where we are with Singularity.
+
+In Conference proceedings:
+*OS design strategies
+*hardware topologies
+*re-inventing software engineering in the age of unified data architecture
+*re-imagining user I/O in the age of novel input and output techniques.
 
 In the evolution of automated higher-order knowledge acquisition, we can trace history from counting and alphabets to books, but then machines allowed the auto
 
