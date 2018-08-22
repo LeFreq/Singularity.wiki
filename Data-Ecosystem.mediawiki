@@ -10,4 +10,4 @@ The ecosystem will have built-ins:
 * #Object -- test alias
 *1/Object -- run object
 
-Given the nature of the ecosystem, one of its tools will be a feed from other users in the network.  Much like IRC or twitter, it's main purpose to hold the cohesion and data integrity of the system.
+Given the nature of the ecosystem, one of its tools will be a feed from other users in the network.  Much like IRC or twitter, it's main purpose to hold the cohesion and data integrity of the system.  So need to visualize a system of alerts from other users in the peer-network or other subscribed groups.
