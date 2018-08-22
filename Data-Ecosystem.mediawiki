@@ -7,7 +7,7 @@ The ecosystem will have built-ins:
 *run(object) -- turn object into an application
 *%Object -- clone object
 *?Object -- query object
-*#Object -- test alias
+* #Object -- test alias
 *1/Object -- run object
 
 Given the nature of the ecosystem, one of its tools will be a feed from other users in the network.  Much like IRC or twitter, it's main purpose to hold the cohesion and data integrity of the system.
