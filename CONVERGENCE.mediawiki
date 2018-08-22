@@ -1,16 +1,20 @@
 Since we're upgrading several parts of computer science and engineering, this page is for the idea of organizing a conference for it.  I'd estimate the fields and/or academic curricula are about a decade behind where we are with Singularity.
 
+The computer started as monolithic tool for enterprise and military use, transformed into a individualistic tool during the PC revolution, and is re-synthesizing as a tool for knowledge and cultural revolution to crowdsource global problems into solutions (cf. Buckminster Fuller).
+
+The aim of this conference is to re-examine the role of the operating system as the world moves away monolithic silos of private or enterprise data, disconnected from the rest of the world into a mesh network of radically-interconnected data sources -- to take the "collective unconscious", as it were, to form a collectively CONSCIOUS resource, empowering the individual, collective decision-making through better knowledge, and leaders.
+
 In Conference proceedings:
-*OS design strategies
-*hardware topologies
-*re-inventing software engineering in the age of unified data architecture
+*hardware topologies to align with and merge data ontologies (how DATA eventually dictates your usage)
+*re-inventing software engineering in the age of unified data architectures
 *re-imagining user I/O in the age of novel input and output techniques.
+*OS talk (peer-2-peer processing and storage architectures, mesh networking, object storage system).
 
 In the evolution of automated higher-order knowledge acquisition, we can trace history from counting and alphabets to books, but then machines allowed the auto
 
-Evolution of Math and Computer Science:  counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking or multi-user systems) social computing.
+Evolution of Math and Computer Science:  counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking or multi-user systems) social computing*.
 
-We've evolved beyond computers as calculation devices.  nowadays comouters are predominately moving symbol manipulation,  not doing computation.
+We've evolved beyond computers as calculation devices.  nowadays computers are predominately moving symbol manipulation,  not doing computation.
 
 V
 
@@ -19,10 +23,8 @@ Conference combining:  os theory, computer engineering, language design, social 
 Possible conference associates:  OOPSLA, LLW, 
 
 Conference topics:
-Peer-2-peer networking 
 Object-oriented methodologies (note-to-self:compositing) and purposes.
 partitioning hardware and software engineering 
-the first word is an instruction:  RUN it.
 
 
 
@@ -30,3 +32,5 @@ the first word is an instruction:  RUN it.
 Side-items:
 nano-tech
 reconfigurable hardware
+----
+*term "Social Computing" from Rosalind Picard, MIT
