@@ -5,6 +5,10 @@ Core utilities that are provided by the system itself:
 #run(Object); 1/Object
 #help(Object); ?Object
 # clone(Object); %Object
-# NewNameObject(OldObject1, OldObject2, ...) = (runobjectdeletgate, queryobjectdelegate, sendpriorityobject, getfrompriorityobject)
 # >> Object; send(Object)
 # << Object; getfrom(Object)
+
+
+The language must distinguish between data and functions within a module.   Objects (in an OOP language) are data + functions.
+
+//Thought:  is it necessary to have a "class ClassName(): ..." if you can "ClassName() = {...}"? yes.
