@@ -5,6 +5,6 @@ Core utilities that are provided by the system itself:
 #run(Object); 1/Object
 #help(Object); ?Object
 # clone(Object); %Object
-# NewNameObject(OldObject1, OldObject2) = (runobjectdeletgate, queryobjectdelegate, sendpriorityobject, getfrompriorityobject)
+# NewNameObject(OldObject1, OldObject2, ...) = (runobjectdeletgate, queryobjectdelegate, sendpriorityobject, getfrompriorityobject)
 # >> Object; send(Object)
 # << Object; getfrom(Object)
