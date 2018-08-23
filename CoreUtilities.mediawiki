@@ -1,0 +1,10 @@
+//NewObject = (OldObject1,OldObject2), (1,2,2,1)
+
+Core utilities that are provided by the system itself:
+# test(Object); #Object
+#run(Object); 1/Object
+#help(Object); ?Object
+# clone(Object); %Object
+# NewNameObject(OldObject1, OldObject2) = (runobjectdeletgate, queryobjectdelegate, sendpriorityobject, getfrompriorityobject)
+# >> Object; send(Object)
+# << Object; getfrom(Object)
