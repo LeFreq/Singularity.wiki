@@ -1,0 +1,11 @@
+What are application in SingularityOS?  If [[EverythingIsAnObject]], 
+
+First, sharply dilineate between data ''from the [[USERS|user]]'s perspective'' and the applications that will host, process, store, and share that data.  This latter is built up out of [[OBJECTS]].
+
+Object primitives for I/O can be dilineated between data for the user and meta-data for the user.
+
+SingularityOS, by design, does not dictate the method of communication to the user.  That is, a graphical windowing display is not assumed.  The object administrators can build systems that are text-only (that say fit in 1Mb) or elaborate graphical windowing systems.
+
+So applications start at object primitives, like keyboard(or other)_input_stream, text(or other)_output_stream, text_windows_output_stream, hold_data (starting at something like a line or sentence, like a buffer), function_object (starting at operations higher than basic arithmetic).
+
+This might be enough to start building complete computer applications.
