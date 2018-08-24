@@ -1,1 +1,3 @@
 An Object is an encapsulation (or "named object), like a function, that is both code and data, but what distinguishes functions from objects is that they construct order ''upwards'' from the machine, rather than rule over the machine to perform computation.
+
+That is, objects are ''architecting'' structure -- functions don't do that.  If you are trying to do that in a function, you're doing it wrong -- you should be using OOP.
