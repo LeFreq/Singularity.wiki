@@ -1,8 +1,8 @@
 Users are the people in front of the computer.  They may be data specialists, building more value from the operating system and network or application users that may not know anything about computers or data, beyond typing and looking at the screen.
 
-How should a user relate to a general-purpose computer?  A general-purpose computer can do about anything honoring basic and logical cause and effect.  A more massive bandwidth interface would be some kind of device where you hands to move an object through three dimensions.  
+How should a user relate to a general-purpose computer?  A general-purpose computer can do about anything honoring basic and logical cause and effect.  A more massive bandwidth interface would be some kind of device where your hands to move an object through three dimensions.  
 
-Imagine a multi-layered ball (noospheres?), that allows you to move each sphere to any location in its "Reimann plane" of rotation in order to set a parameter of a complex function.  Hitting a button (or some indicator) drops you to a different depth of abstraction, such that if your sphere is 1ft in diameter with 100 points of resolution in each square inch, with just a few movements a user can select between 5.9x10<sup>15</sup> possible entries.
+Imagine a multi-layered ball (noospheres?), that allows you to move each sphere to any location in its "Reimann plane" of rotation in order to set a parameter of a complex function.  Hitting a button (or some indicator) drops you to a different depth of abstraction.  Imagine 4 such layers, such that if your sphere is 1ft in diameter with 100 points of resolution in each square inch, with just a few movements a user can select between 5.9x10<sup>15</sup> possible entries with one sphere reserved for rotating the image of the [[CYBERSPACE|3DVisualizationModel]].
 
 In other words, you can [[manipulate|USER I/O]] a complicated knowledge space efficiently using the domain A, of geometry. 
 
