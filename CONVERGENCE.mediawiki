@@ -12,7 +12,7 @@ In Conference proceedings:
 
 In the evolution of automated higher-order knowledge acquisition, we can trace history from counting and alphabets to books, but then machines allowed the auto
 
-Evolution of Math and Computer Science:  counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management) operating systems, (add networking or multi-user systems) social computing*.
+Evolution of Math and Computer Science:  counting, (add functions=) calculation, (add conditional flow=) algorithms, (add resource management=) operating systems, (add external communications and/or multi-user systems=) social computing*.
 
 We've evolved beyond computers as calculation devices.  nowadays computers are predominately moving symbol manipulation,  not doing computation.
 
