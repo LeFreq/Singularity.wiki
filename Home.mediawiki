@@ -50,7 +50,7 @@ Instead of a "file system", you have an [[ObjectStorageSystem]] where, rather th
 
 Add peer networking to the general purpose computer and you get ''at least'' Ω(n<sup>n</sup>) (n being the number of objects).  That's two revolutions being utilized for SingularityOS:  the Internet and the PC.  Most OSs use the network as a utility for the PC revolution so they can watch more video or download apps on their PC and never get past about Ω(n log n).
 
-===[[Interaction|USER I/O]]:===
+===[[USER I/O]]:===
 
 The OS is extensible and does not presume a keyboard input.  Interaction with the OS might be through a kinetic field holding an object a certain way.  The model must utilize a [[3D Visualization Model|visualization layer]] that far surpasses anything any other OS has done, because you can't view a 4d graph through a 2d or 3d tree-like structure.
 
