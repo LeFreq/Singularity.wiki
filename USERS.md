@@ -4,5 +4,5 @@ How should a user relate to a general-purpose computer?  A general-purpose compu
 
 Imagine a multi-layered ball (noospheres?), that allows you to move each sphere to any location in its "Reimann plane" of rotation in order to set a parameter of a complex function.  Hitting a button (or some indicator) drops you to a different depth of abstraction, such that if your sphere is 1ft in diameter with 100 points of resolution in each square inch, with just a few movements a user can select between 5.9x10<sup>15</sup> possible entries.
 
-In other words, you can [[USER I/O|manipulate]] a complicated knowledge space efficiently using the domain A, of geometry. 
+In other words, you can [[manipulate|USER I/O]] a complicated knowledge space efficiently using the domain A, of geometry. 
 
