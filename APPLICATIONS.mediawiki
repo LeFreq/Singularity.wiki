@@ -8,4 +8,4 @@ SingularityOS, by design, does not dictate the method of communication to the us
 
 So applications start at object primitives, like keyboard(or other)_input_stream, text(or other)_output_stream, text_windows_output_stream, hold_data (starting at something like a line or sentence, like a buffer), function_object (starting at operations higher than basic arithmetic).
 
-This might be enough to start building complete computer applications.
+This might be enough to start building complete computer applications.  So let's upgrade the classic "hello world" app into one that except interaction with the user, an echo program that displays what you type.  
