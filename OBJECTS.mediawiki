@@ -1,1 +1,1 @@
-An Object is an encapsulation (or "named object), like a function, that is both code and data, but what distinguishes functions from objects is that construct order upwards from the machine, rather than rule over the machine to perform computation.
+An Object is an encapsulation (or "named object), like a function, that is both code and data, but what distinguishes functions from objects is that they construct order ''upwards'' from the machine, rather than rule over the machine to perform computation.
