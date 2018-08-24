@@ -2,7 +2,7 @@ Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!
 
 Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITAL WORDS are high-level concepts and theory.  Everything else is something in-between.
 
-[[DesignGoals]]
+If you want to get started with the meat of the project, skip to [[DesignGoals and ImplementationBreakouts]].
 
 [[Why Singularity|Imagine]] the different ways you can scale CPU words (and their different meanings:  integer, instruction, pointer, flags, etc.) into higher levels of functions and higher-level data-objects, functions/objects into modules, file modules into projects, etc.  Putting that power in the hands of mere mortals is what created the PC revolution and represents Reed's Law value generation: Omega(2<sup>n</sup>), where n is the number of ''words''.  That is the value of the general-purpose computer.  Now imagine ''n'' people with PCs and you have Omega(n*2<sup>n</sup>).  Imagine these n people in a network (n<sup>2</sup>) and you have an Omega(n<sup>n</sup>).  Yes, I've equivocated on the number ''n'', but that's for ''your'' sake.  
 
