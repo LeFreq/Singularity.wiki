@@ -1,6 +1,8 @@
 Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!
 
-Wiki pages in '''WikiWords''' are pages which go into technical specifications of the OS.  CAPITAL WORDS are high-level concepts and theory.  Everything else is something in-between.
+Much of this project is under conceptual development, like a draftman building a large building:  templates without any material.  I don't have the resources to actually code it all up.  But in theory, one the basic building blocks are in place, it should accelerate development into a complete OS ''dramatically''.  Most of the heavy lifting is already accomplished with projects like Python, VisualPython, GCC, and the development of the Personal Computer.
+
+If project development can be broken down into architecture, engineering, construction, and management, then wiki pages with '''WikiWords''' are pages which go into engineering docs for the OS.  CAPITAL WORDS are high-level, architectural ideas and theory.  Everything else is construction and management:  in-between until the project is complete.
 
 If you want to get started with the meat of the project, skip to [[DesignGoals and ImplementationBreakouts]].
 
