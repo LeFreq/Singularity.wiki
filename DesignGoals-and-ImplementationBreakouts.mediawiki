@@ -10,4 +10,4 @@ Software-architecture
 *[[MicroKernel]], four core functions: processing/scheduling, data storage, user i/o, communications. Separating specialized processing to other processors/ASICs.
 *[[ObjectStorageSystem]], rather than file hierarchies;  redundant copies on different peers rather than computer backups (FreeNet style);  Easy re-use of objects makes your disk requirements 1/10,000th of your standard OS.
 *[[CoreUtilities]] that all others are built-from using loosely-coupled, modular components like the original unix design, but all the way to a fully functioning browser or spreadsheet application. help, test, run, dir.
-*[[CyberSpace]] visualization.
+*[[CyberSpace]] visualization.  3D -- 'nuff said.
