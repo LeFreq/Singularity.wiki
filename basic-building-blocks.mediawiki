@@ -1,3 +1,5 @@
-Basic building blocks are a [[USER I/O|evaluation buffer]] (entered text input), [[PROCESSING|run]] space (run the text input), [[COMMUNICATIONS|write to]] disk (save the text input), and restore from [[STORAGE|storage]].  
+Basic building blocks are a [[USER I/O|evaluation buffer]] (entered text input), some kind of memory format (save input to memory), [[PROCESSING|run]] space (run the text input), a [[COMMUNICATIONS|stop process interrupt]], read/write to [[STORAGE|storage]] (save/restore the text input).  
 
-That's the start of the kernel.  Nothing multi-user, nothing multi-processing yet.  Just parse command-line input, run it or store it, etc.
+That's the start of the kernel.  Nothing multi-user, nothing multi-processing yet.  Just parse command-line input, run it or store it, etc.  Once this in place you can create a multi-processing machine by making an Object "container" and 1/running it.  RoundRobinObjects can run object within by fixed instruction amounts.  PriorityQueuedObjects can run objects based on a priority, etc.  Basically, you can imagine more sophisticated algorithms for scheduling objects.
+1/PriorityQueueObject>>("Application7")
+
