@@ -1,7 +1,7 @@
 Basic building blocks are a [[USER I/O|evaluation buffer]] (entered text input), some kind of memory format (save input to memory), [[PROCESSING|run]] space (parse/run the text input), a [[COMMUNICATIONS|stop process interrupt]], read/write to [[STORAGE|storage]] (save/restore the text input).  The easiest way to start is with an Assembly type input and work upwards from there.
 
-The next item of business is to create an object which will allow you NAME a memory stack, creating other "objects" to address and access them by name.  That's the start of the kernel.  Nothing multi-user, nothing multi-processing yet.  Just parse command-line input, run it or store it, etc.  
+The next item of business is to create a "shell" object to delineate between user command input and a memory stack (a "prompt").  Then, to create an object which will allow you to NAME a memory stack, creating other "objects" to address and access them by name.  That's the start of the kernel.  Nothing multi-user, nothing multi-processing yet.  Just parse command-line input, run it or store it, etc.  
 
 Once ''this'' in place you could create a next-level kernel by making an Object "container" and 1/running it.  RoundRobinObjects can run object within by fixed instruction amounts.  PriorityQueuedObjects can run objects based on a priority, etc.  Basically, you can imagine more sophisticated algorithms for scheduling objects until you have a complete system.
-1/PriorityQueueObject>>("Application7")
+1/(PriorityQueueObject>>("Application7"))
 
