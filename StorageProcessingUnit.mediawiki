@@ -1,0 +1,5 @@
+A Storage Processing Unit could buffer a intake file, check if the file is a diff or a flat file to store, and then to various sanity checks on the storage hardware (see if the current file is compatible with the diff to see if the disk changed state somehow since last known state).  
+
+If the there aren't many changes, then could make/find algorithm to figure out whether to write the journaled differences or to rewrite
+
+Queue up files to be refactored (defragmented from journal writes), etc.
