@@ -30,7 +30,7 @@ This project will re-examine basic [[philosophy|computer science and engineering
 * [[SystemsArchitecture]] (CPUs, RAM, hard disks, network channels -- how to build something useful for the Computer Scientist), 
 * [[ProcessorArchitecture]] (opcodes and words -- how to calculate -- how to make something useful to the mathematician?), 
 
-This project is focused on creating a system to maximize KNOWLEDGE (and organize it), while making it extremely easy to make applications to do EVERYTHING ELSE.  We can ditch the compilation step and print optimized ASICs of your object graph.  [[RAD]]ical!
+This project is focused on creating a system to maximize KNOWLEDGE (and organize it), while making it extremely easy to make applications to do EVERYTHING ELSE.  In fact, we can ditch the compilation step and print optimized ASICs holding your object/function, data-flow-processing graph.  [[RAD]]ical!
 
 See below for the break-out...
 
