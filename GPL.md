@@ -1,0 +1,1 @@
+As the GPL was designed around community, this project implements some of its design philosophies as well as licenses itself under it.  SingularityOS is designed around the concept of a data ecosystem, pushing new tools since the days of OS design to their ''ultimate'', such as the Internet, [[peer-2-peer|peer]] networking, object-oriented philosophy, and such.
