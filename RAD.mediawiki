@@ -1,0 +1,1 @@
+'''Rapid Application Development''' is about the ability to prototype ideas as close to the speed of thought possible, so that bad ideas can "fail faster" [Eric Raymond], allowing the pursuit of ever higher ideas.
