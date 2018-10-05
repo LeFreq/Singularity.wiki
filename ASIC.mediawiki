@@ -2,4 +2,4 @@
 
 One could also [[SystemsEngineering|think on motherboard designs]].  Besides the CPU, one could imagine two processor expansion sockets:  FPU, OS chip (replacing the BIOS), BIGINT ALU (with a numerator and denominator preserved for perfect accuracy), multi-media chipset for propagating video processing data, video playback, neural network chip???
 
-The biggest reason for ASICs is to minimize the load on the clock, by putting specialization into HARDWARE.
+The biggest reason for ASICs is to minimize the load on the clock, by putting specialization into HARDWARE.  It's a way, you could say, of "meeting GOD halfway".
