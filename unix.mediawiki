@@ -2,24 +2,24 @@ I conject that all commands in unix can and ''should'' be done in a [[Rule of Fo
 
 Sysadmin commands:
 * adduser
-* processes
-* create file
+* show processes
+* create/update file
 * move file
 * meta: nohup
 
-Network admin:
+Network admin (power sysadmin commands):
 * diskquery (mounted disks)
 * userquery (current users)
 * networkquery  (current open connections)
 * create connection (from device1 to device2)
-* meta:  shutdown
+* meta:  shutdown/halt/reboot type command
 
-Four document-level commands (processing inside the file -- parameters unlimited) + 1 meta 
-* delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.
+File or document-processing commands (processing ''inside'' the file -- parameters unlimited, all nestable) + 1 meta:
+* delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.; nestable
 * tabulate (like uniq and wc)
 * sort
 * remap(input dictionary, outputdictionary)
-* bindump
+* "meta": bindump
 
 These are as by symbols for standardizing interactions
 *"|": interaction between commands 
