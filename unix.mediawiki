@@ -10,16 +10,16 @@ Sysadmin commands:
 * meta: nohup
 
 Network admin (power sysadmin commands):
-* diskquery (mounted disks)
-* userquery (current users)
-* networkquery  (current open connections)
-* create connection (from device1 to device2)
-* meta:  shutdown/halt/reboot type command
+* diskquery (mounted disks) = $
+* userquery (current users) = &
+* networkquery  (current open connections) =
+* create connection (from device1 to device2) @
+* meta:  shutdown/halt/reboot type command !!!
 
 File or document-processing commands (processing ''inside'' the file -- parameters unlimited, all nestable) + 1 meta:
 * delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.; nestable
 * tabulate or map (like uniq and wc)
-* sort
+* sort 
 * remap(input dictionary, outputdictionary)
 * "meta": bindump(bitwise processing: taking a fixed struct and splitting into fields, for example)
 
@@ -28,12 +28,12 @@ These are as by symbols for standardizing interactions
 *"<": pushing data up (towards user input) 
 *">": pushing data down (towards the storage system).  
 *"+": A tee symbol to split data to more than one input. 
-*meta: "&": processing in the background and releasing terminal I/O.
+*meta: "^": processing in the background and releasing terminal I/O.
 
 Metaprocessing commands:
 * union ||
 * intersection &&
-* not --
+* not ~ or !
 * compare to equal =?=
 * push/pop stack "]"= push, "[" = pop
 
