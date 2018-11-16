@@ -1,0 +1,6 @@
+I will define an '''operating system''' as those procedures and protocols which mediate the relationship between ''design ideals'' and ''physical practicalities''.  
+
+Some examples:
+*easy addressability of files <-> finite hard disk space.
+*maximizing user experience <-> processor load
+* etc.
