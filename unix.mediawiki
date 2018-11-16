@@ -1,4 +1,4 @@
-I conject that all commands in unix can and ''should'' be done in 4 + 4 + 1 + 1 total commands (see [[Rule of Four]]).  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
+I conject that all commands in unix can and ''should'' be done in 4 + 4 + 1 + 1 total commands (see [[Rule of Four]]), plus 4 interactions + 1, denoted by symbols.  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
 
 [[stub]]
 Four file-level commands (one? parameter allowed) + 1 meta
@@ -6,10 +6,14 @@ Four file-level commands (one? parameter allowed) + 1 meta
 * processes
 * disk
 * 
+* nohup
 
 Four document-level commands (processing inside the file -- parameters unlimited) + 1 meta 
 * delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.
 * tabulate (like uniq and wc)
 * sort
 * remap(input dictionary, outputdictionary)
+* bindump
+
+These are as by symbols for standizing interaction between commands "|" and pushing data up (towards the user as input "<") or down (towards the storage system ">").  A tee symbol "+" allows sending data to more than one command.  A meta symbol "&" for processing this in the background and releasing terminal I/O.
 
