@@ -22,10 +22,10 @@ File or document-processing commands (processing ''inside'' the file -- paramete
 * "meta": bindump
 
 These are as by symbols for standardizing interactions
-*|: interaction between commands 
-*<: pushing data up (towards user input) 
-*>: pushing data down (towards the storage system).  
-*+: A tee symbol to split data to more than one input. 
-*meta: &: processing in the background and releasing terminal I/O.
+*"|": interaction between commands 
+*"<": pushing data up (towards user input) 
+*">": pushing data down (towards the storage system).  
+*"+": A tee symbol to split data to more than one input. 
+*meta: "&": processing in the background and releasing terminal I/O.
 
 With these primitives, one can imagine very powerful abilities in simple commands like connecting a user to another process or hardware device.  Connecting to a remote terminal.  Processing log files.  I can hardly imagine all of it.
