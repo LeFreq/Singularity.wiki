@@ -22,9 +22,9 @@ Four document-level commands (processing inside the file -- parameters unlimited
 * bindump
 
 These are as by symbols for standardizing interactions
-*interaction between commands "|" 
-*pushing data up (towards the user as input "<") or 
-*down (towards the storage system ">").  
-*A tee symbol "+" allows sending data to more than one command. 
-*A meta symbol "&" for processing this in the background and releasing terminal I/O.
+*"|": interaction between commands 
+*"<": pushing data up (towards user input) 
+*">": pushing data down (towards the storage system).  
+*"+": A tee symbol to split data to more than one input. 
+*meta: "&": processing in the background and releasing terminal I/O.
 
