@@ -18,7 +18,7 @@ Network admin (power sysadmin commands):
 
 File or document-processing commands (processing ''inside'' the file -- parameters unlimited, all nestable) + 1 meta:
 * delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.; nestable
-* tablulate (uniq and wc)
+* tabulate or map (like uniq and wc)
 * sort
 * remap(input dictionary, outputdictionary)
 * "meta": bindump(bitwise processing: taking a fixed struct and splitting into fields, for example)
