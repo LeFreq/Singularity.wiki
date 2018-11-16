@@ -1,12 +1,15 @@
 I conject that all commands in unix can and ''should'' be done in 4 + 4 + 1 + 1 total commands (see [[Rule of Four]]).  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
 
 [[stub]]
-Four file-level commands + 1 meta
-* user
+Four file-level commands (one? parameter allowed) + 1 meta
+* user (add
+* processes
+* disk
 * 
 
-Four document-level commands (processing inside the file) + 1 meta 
-* word
-* uniq
-* line
+Four document-level commands (processing inside the file -- parameters unlimited) + 1 meta 
+* delimit(based on {",", "/t", "/n"," "}) separate files into lines, words, fields, etc.
+* tabulate (like uniq and wc)
+* sort
+* remap(input dictionary, outputdictionary)
 
