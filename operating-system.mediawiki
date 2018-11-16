@@ -3,4 +3,4 @@ I will define an '''operating system''' as those procedures and protocols which 
 Some examples:
 *easy addressability of files <-> finite hard disk space.
 *maximizing user experience <-> processor load
-* etc.
+*abstractions of logical network with physical architecture and bandwidth
