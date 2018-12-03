@@ -4,7 +4,7 @@ Good architecture reduces the complexity and size of your code base.  The estima
 
 100 log2(LOC)
 
-That means you actually add *more* code with small code bases, in anticipation of the generalized constructs you'll be using.  (500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.)
+That means you actually add *more* code with small code bases, in anticipation of the generalized constructs you'll be using.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 24.5K LOC.
 
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular structures.
 
