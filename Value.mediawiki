@@ -2,11 +2,12 @@ The system's value is estimated to the order of 2^n, where n is the number of wo
 
 While a sentence may have 5, though the words may be double that.
 
-Back on track.
+Back on track.  This page is an attempt to give big-omega values for various "systems".
 
 * PC revolution:  word_size^n; n is # of words; output: concept-spheres
 * Internet revolution = PC revolution + network; n^n; n is number of data publishers; output is social-codes
 * human body (hetero sapiens); n^n; n is number of cells; output is potential beauty.
-* society; <sup>n</sup>n; 
+* society; <sup>n</sup>n;  
 * telephone network: n^2; n is number of subscribers; output is heart connections.
+* ecosystem (without human mind): n^n; n is number of organisms; output is avatar units.
 * 
