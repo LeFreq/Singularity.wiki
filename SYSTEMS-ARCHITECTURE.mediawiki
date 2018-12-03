@@ -2,7 +2,7 @@ Systems architecture is architecting a system to not only provide general purpos
 
 Good architecture reduces the complexity and size of your code base.  The estimated formula is:
 
-* 100 log2(LOC)
+100 log2(LOC)
 
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular structures.
 
