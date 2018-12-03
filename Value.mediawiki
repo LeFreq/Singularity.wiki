@@ -1,0 +1,12 @@
+The system's value is estimated to the order of 2^n, where n is the number of words.  The output unit is "conceptual units", like a word contains, but not a letter.  These conceptual  units are something like Glass Beads in Hesse's novel of the same name.  Each bead may contain many number of beads within it.  Radius%clumpdensity.  Radius is a discrete unit of individual information (aka "bits"), so as radius increases, bits of data may rise linearly, but information rises exponentially.  Something to that effect.  Each sphere or clump must keep its independence, so larger radii allow greater configurations of knowledge and relationship, much like a graph gets super-exponential with more nodes available.
+
+While a sentence may have 5, though the words may be double that.
+
+Back on track.
+
+* PC revolution:  word_size^n; n is # of words; output: concept-spheres
+* Internet revolution = PC revolution + network; n^n; n is number of data publishers; output is social-codes
+* human body (hetero sapiens); n^n; n is number of cells; output is potential beauty.
+* society; <sup>n</sup>n; 
+* telephone network: n^2; n is number of subscribers; output is heart connections.
+* 
