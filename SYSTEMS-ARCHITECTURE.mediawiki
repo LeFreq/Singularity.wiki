@@ -4,7 +4,7 @@ Good architecture reduces the complexity and size of your code base.  The estima
 
 100 log2(LOC)
 
-That means you actually add *more* code with small code bases, in anticipation of the generalized constructs you'll be using.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 24.5K LOC.  That's the difference between architecture and engineering -- two entirely different specializations, but each must use the other to make good software.
+That means you actually add *more* code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 24.5K LOC.  That's the difference between architecture and engineering -- two entirely different specializations, but each must use the other to make good software.
 
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular or acoustic structures that underpin words.  I'm probably underestimating it due to my knowledge of [[epistemology]]*, but in no case would it be over 1000.  In other words, good programmers-architects rearrange their customers MINDS about the problem (or hardware engineer's minds), because they probably (certainly?) haven't grokked it either.
 
