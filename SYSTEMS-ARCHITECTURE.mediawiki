@@ -9,7 +9,7 @@ That means you actually add *more* code with small code bases, in anticipation o
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular or acoustic structures that underpin words.  I'm probably underestimating it due to my knowledge of [[epistemology]]*, but in no case would it be over 1000.  In other words, good programmers-architects rearrange their customers MINDS about the problem (or hardware engineer's minds), because they probably (certainly?) haven't grokked it either.
 
 ----
-(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.
+(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC).
 
 
 
