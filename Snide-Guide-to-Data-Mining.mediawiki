@@ -10,6 +10,6 @@ Allies:
 * mastery of arithmetic:  units analysis vs arithmetic
 * analytical programming/statistics:  procedures vs. ordering your data
 * visualization techniques:  limits of number
-* breadth of responsibility:  systems approach vs bacc
+* breadth of responsibility:  systems approach vs. bacc
 
 gplot, apple calc
