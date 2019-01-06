@@ -3,9 +3,8 @@ OOP has gotten very confused.  Besides reaching a plateau of "everything is an o
 This page is to help sort out the confusion that you undoubtedly have, because the whole field is confused.  Most programmers thought you should simulate real-word objects (Square is-a Shape), but most programs are not simulations.  No, the real value of OOP in the age of the internet is going to be '''''massive''''' amounts of data processing (exabytes) into elegant ontologies of ''knowledge''.  In other words:  '''data''' ''itself'' is the gold we're looking for -- the fundamental value-unit.
 
 * First, you must realize the ultimate nature of '''data''':  that (betwixt random numbers and NULL), it ''relates'' to something, it does not exist in isolation to everything else.  It has it's own <u>'''nature'''</u>.   Don't let those database people oppress you with their tables.
-* Then,  you shall realize that [[wiki:AllDataRelatedToOtherData|every datum relates to all other data]]:  you just haven't discovered it`s place in the ontology.  Your file system has been acting as a buffer for your ignorance and passivity.  Your applications, pimping up your data.
-* And finally, that the ultimate [[wikipedia:Memex|machine]] for such an ontology is a unified, 3-dimensional visualization model where the [[wiki:LanguageAsAnOS|language is the OS]].  But then, you ask....    how?
-* Data Architecture (like OOP) is the yang to the yin of information ''processing'' (like a neural network).
+* Then,  you shall realize that [[wiki:AllDataRelatedToOtherData|every datum relates to all other data]]:  you just haven't discovered it`s place in the ontology.  Your file system has been acting as a buffer for your ignorance and passivity.  Your applications, pimping up your data.  Data Architecture (like OOP) is the yang to the yin of information ''processing'' (like a neural network does).
+* And finally, that the ultimate [[wikipedia:Memex|machine]] for such an ontology is a unified, 3-dimensional visualization model where the [[wiki:LanguageAsAnOS|language is the OS]].  But, then, you ask....    how?
 ----
 ...''and'' begin:
 
