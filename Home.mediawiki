@@ -4,7 +4,7 @@ Much of this project is under conceptual development, like a draftman building a
 
 Expanding on the [http://gnu.org GNU] philosophy of "help your neighbor", having 50 different OS's is like having 50 different types of gasoline that are incompatible -- simply because brands want identity, not because of the engineering.  What would be a "free market" economy is now bogged down by proprietary concerns and domains of control.  This is what happens to software.  The value goes down by the ratio of the number of incompatible systems.  If there are only 5 OSs, it is still 5x less.  With the Internet, the value of a "free market" information network is just like the need for standardized transportation in an economy.  The value of the whole system goes down when people can't use each other's applications.
 
-We want to make a portable system that runs anywhere.  Much like Java was designed, but with a complete [[Gospel of Data Ecologies|data architecture]] built-in, not just processing language.  Applications can now be singular, full-blown, customizable masterpieces, accomplished with the merger of [[epistemology]] and [[SYSTEMS ARCHITECTURE]].  
+We want to make a portable system that runs anywhere.  Much like Java was designed, but with a complete [[Data Architecture]] built-in, not just processing language.  Applications can now be singular, full-blown, customizable masterpieces, accomplished with the merger of [[epistemology]] and [[SYSTEMS ARCHITECTURE]].  
 ----
 If project development can be broken down into architecture, engineering, construction, and management, then wiki pages with '''WikiWords''' are pages which go into engineering docs for the OS.  CAPITAL WORDS are high-level, architectural ideas and theory.  Everything else is construction and management:  in-between until the project is complete.
 
@@ -42,7 +42,7 @@ The high-level conceptual divisions for the OS are:  PROCESSING, PERSISTENCE, CO
 
 Applications are re-inventing most of their apps because they don't have [[Unified Object Model|common objects]] that can be built into high-level, generic, mini-apps and re-used.  Think of how many useful Unix mini-apps sysadmins made using only a handful of more basic commands.  Now expand that to be able to write directly to the screen to make graphic-primitives and pretty soon you have a [[whole windowing system]] using a handful of re-used objects (goodbye Gb of memory required!).
 
-Apps are now objects in an [[Unified Object Model]].  Every object must do something interesting when run and be unique to all others in the system (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D cyberspace visualization]]).
+Apps are now objects in an [[Unified Object Model]] conforming to the [[Gospel of Data Ecologies]].  Every object must do something interesting when run and be unique to all others in the system (otherwise, you'd re-use a different object or re-work your object/app architecture).  To run the object as an app you 1/YourObjectName run it in the data ecosystem (or traverse into it in the [[3D cyberspace visualization]]).
 
 ===[[Memory|STORAGE]]:===
 
