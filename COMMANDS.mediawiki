@@ -9,7 +9,7 @@ What should these commands return?
 *TEST:  How many successes and failures.
 *GROUP:  What nodes declines the group
 *MSG:  nothing
-*SET:  "Done."
+*SET:  "Done." or ERROR result ("Name already on network").
 *HELP:  Outputs the knowledge of the object.
 
 a list of allows and declines?  Friends, foes.  But there are at least two dimensions of this.  Even friends may not get access to everything.  Everyone else:  ask.
