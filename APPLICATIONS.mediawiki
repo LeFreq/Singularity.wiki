@@ -1,4 +1,4 @@
-What are application in SingularityOS?  If [[EverythingIsAnObject]], 
+What are application in SingularityOS?  If [[EverythingIsAnObject]], then all apps are objects.  But all objects are also apps, so we have a cool little system of making sure every useful thing we can do has a NAME.
 
 First, sharply dilineate between data ''from the [[USERS|user]]'s perspective'' and the applications that will host, process, store, and share that data.  This latter is built up out of [[OBJECTS]].
 
