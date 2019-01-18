@@ -1,0 +1,33 @@
+Definitions:
+
+node:  A machine running PositionOS.
+group:  A group of nodes with a name.
+
+What should these commands return?  
+*RUN -- nothing but a write to a log with the success value (if debug is true).  
+*EDIT:  An object with the new code. 
+*TEST:  How many successes and failures.
+*GROUP:  What nodes declines the group
+*MSG:  nothing
+*SET:  "Done."
+*HELP:  Outputs the knowledge of the object.
+
+a list of allows and declines?  Friends, foes.  But there are at least two dimensions of this.  Even friends may not get access to everything.  Everyone else:  ask.
+
+RUN
+
+EDIT
+
+TEST [object] | [node]
+
+Tests an object on your machine or the objects on another node.
+
+GROUP name
+
+Defines a group
+
+MSG
+
+Message a individual node or a group established by the GROUP command.  Appears on node console as <FROM> "Message Text".
+
+MSG(EDIT(RUN(object)),TEST(object2)))  Is this syntax revelatory or interesting?
