@@ -6,6 +6,9 @@ Each object in the system must have a unique name.  The system can scan all obje
 
 Q: These abstractions eventually must address concrete limitations, like file space.  How to traverse the files for maintenance?
 ----
+Debate: Are hashes better for holding data, given large storage volumes and efficiency of a reconfigurable OOOS?
+
+If a tree is used, block size can go downwards -- just like the branches of a tree, until you get to the leaves -- the actual data.
 A hash for each object name.
 
 Something like
