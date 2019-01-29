@@ -7,9 +7,10 @@ Each object in the system must have a unique name.  The system can scan all obje
 Q: These abstractions eventually must address concrete limitations, like file space.  How to traverse the files for maintenance?
 ----
 Debate: Are hashes better for holding data, given large storage volumes and efficiency of a reconfigurable OOOS?
-
+The efficiency of the OOOS gets rid of directories, as such no more movement of files, so no need to make a level of indirection -- you can use absolute address blocks based on a hash of the object.   Or a sub-object can handle the storage of data.  Your ontology is your directory.
 If a tree is used, block size can go downwards -- just like the branches of a tree, until you get to the leaves -- the actual data.
-A hash for each object name.
+
+A hash on each object name.
 
 Something like
 
