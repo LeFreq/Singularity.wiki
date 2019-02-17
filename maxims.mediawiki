@@ -19,8 +19,8 @@ PositionOS maxims:
 The object model for this project is called the GOOP.  
 #Objects are not assigned to, they receive mnessages (which may or may not be stored as assignment).
 #Objects to not simulate things in the real world, they add increasing levels of structure, sophistication, and constraints to data. A sequential storage object is a simple d
-#Objects return whatever is in their >> method, if they are used in a standard expression, like a variable.
-#Objects don't hold magic states, once their >> contents are dumped, they return NULL.
+#Objects return whatever is in their >> method when they are used in a standard expression, like a variable is used.
+#Objects don't hold magic states: once their >> contents are dumped, they return NULL.
 
 Super elite:  Notification shows up on their screen:  "Would you like to be part of the p2p revolution?"  Doing so will clone the asking peer to the solicited peer.  They will have a new OS at that point.
 "There are four other peers nearby.  Do you with to connect to them?"  Doing so allows you to browse other objects for similar function and try them out, via the clone command.
