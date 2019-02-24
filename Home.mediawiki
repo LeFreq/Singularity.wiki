@@ -8,8 +8,8 @@ We want to make a portable system that runs anywhere.  Much like Java was design
 
 There are four quadrants for the general purpose computer (not including control systems or robotics):
 * Math (traditional numeric computation)
-* Epistemology (functions and their relationships -- old-school programming)
-* Metaphysics (data and object relationships -- databases and OOP)
+* Epistemology (functions and their relationships -- old-school programming, but also async programming and other novel possibilities)
+* Metaphysics (data and object relationships -- databases and OOP, the specialty of this project)
 * Visual processing (using the power of the screen and the visual cortex of the user)
 
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
