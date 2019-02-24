@@ -26,7 +26,7 @@ This will be important, because we'll be amping up each these to another level.
 
 This project will re-examine basic [[philosophy|computer science and engineering]], from:
 * [[DataArchitecture]] (how will the application(s) help the user build [[KNOWLEDGE|knowledge]]).  
-* [[OSArchitecture]] (application interfaces,  buffering software needs with hardware limitations (or vice versa) -- how to make something useful to the programmer)
+* [[OSArchitecture]] (application interfaces,  buffering software needs with hardware limitations (or vice versa) like allocating processing availability among all nodes -- how to make something useful to the programmer)
 * [[SystemsArchitecture]] (CPUs, RAM, hard disks, network channels -- how to build something useful for the Computer Scientist), 
 * [[ProcessorArchitecture]] (opcodes and words -- how to calculate -- how to make something useful to the mathematician?), 
 
