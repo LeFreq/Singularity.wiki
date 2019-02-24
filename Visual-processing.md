@@ -1,0 +1,1 @@
+Visual processing exploits the massive power of the human brain and visual cortex to process huge amounts of data at once, approx 1Billion bits/sec.  This project uses it to re cyberspace and navigation through object and data space
