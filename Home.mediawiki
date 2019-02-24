@@ -12,7 +12,7 @@ There are four quadrants for the general purpose computer (not including control
 * Metaphyiscs (data and object relationships)
 * Visual processing (using the power of the screen and the visual cortex of the user)
 
-An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three, and offloads the last to dedicated GPUs.
+An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
 ----
 If project development can be broken down into architecture, engineering, construction, and management, then wiki pages with '''WikiWords''' are pages which go into engineering docs for the OS.  CAPITAL WORDS are high-level, architectural ideas and theory.  Everything else is construction and management:  in-between until the project is complete.
 
