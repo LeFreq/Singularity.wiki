@@ -7,10 +7,10 @@ Expanding on the [http://gnu.org GNU] philosophy of "help your neighbor", having
 We want to make a portable system that runs anywhere.  Much like Java was designed, but with a complete [[DataArchitecture]] built-in, not just processing language.  Applications can now be singular, full-blown, customizable masterpieces, accomplished with the merger of [[epistemology]] and [[SYSTEMS ARCHITECTURE]]. 
 
 There are four quadrants for the general purpose computer (not including control systems or robotics):
-* Math
-* Epistemology
-* Metaphyiscs
-* Visual processing
+* Math 
+* Epistemology (functions and their relationships)
+* Metaphyiscs (data and object relationship)
+* Visual processing (using the power of the screen and the visual cortex of the user)
 
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three, and offloads the last to dedicated GPUs.
 ----
