@@ -1,0 +1,3 @@
+Math and numeric processing form the foundation of history for the computer.  The modern computer has moved far beyond this into symbolic computation and things like multi-user computation where computers simulate a computer for each user.
+
+This OS keeps all the power of that history so that math can still get done well, but makes higher-dimensional and higher-order functions into completely new levels.  These arenas are normally difficult to understand due to their complexity, but [[OOP]] and the [[UniformObjectModel]] makes this easier to cogitate upon, much like naming objects in geometry makes them easier to reason about at higher levels.
