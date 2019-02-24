@@ -1,3 +1,5 @@
-Metaphysics is about the ''structure'' of the world.  In this project, it is employed as one of the ways computers get used, in particular, as a way to structure and understand the world.  Functions, as a counter-example, as generally used as a way to apply ''new'' non-world ways to get new data for the program, not necessarily the world.
+Metaphysics is about the ''structure'' of the world.  In this project, it is employed as one of the ways computers get used, in particular, as a way to structure and understand the world, databases, for example.  A database engineer must understand how data is used, while the architect may use this data to construct new understandings of the underlying data.
+
+Functions, as a counter-example, as generally used as a way to apply ''new'' non-world ways to get new data for the program, not necessarily the world.
 
 A database for example is structuring  ontology, 
