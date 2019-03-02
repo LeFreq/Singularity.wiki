@@ -1,3 +1,5 @@
+This is the project that the [[GOOP|Gospel of Object-Oriented Programming]] is for.  The GOOP unites all objects by a common API, making them all cross-compatible and easy to use.
+----
 Since we're upgrading several parts of computer science and engineering, this page is for the idea of organizing a conference for it.  I'd estimate the fields and/or academic curricula are about a decade behind where we are with Singularity.
 
 The computer started as monolithic tool for enterprise and military use, transformed into a individualistic tool during the PC revolution, and is re-synthesizing as a tool for knowledge and cultural revolution to crowdsource global problems into solutions (cf. Buckminster Fuller).
