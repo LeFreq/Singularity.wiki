@@ -1,4 +1,4 @@
-This is the project that the [[GOOP|Gospel of Object-Oriented Programming]] is for.  The GOOP unites all objects by a common API, making them all cross-compatible and easy to use.
+This is the project that the [[Gospel of Data Ontologies|Gospel of Object-Oriented Programming]] is for.  The GOOP unites all objects by a common API, making them all cross-compatible and easy to use.
 ----
 Since we're upgrading several parts of computer science and engineering, this page is for the idea of organizing a conference for it.  I'd estimate the fields and/or academic curricula are about a decade behind where we are with Singularity.
 
