@@ -8,7 +8,7 @@ Rather than:
 
 It's a (perhaps) subtle, but significant difference.  With modern computers, nearly everyone is a publisher of data, or certainly could be. 
 
-So this re-makes the internet.  The Application layer and the Session layer in the [[OSI network]] model are inverted:  the data administrator makes connections to other peers and this allows new routes to [[metaphyics|discovery]] and further understandings of the world.
+So this re-makes the internet.  The Application layer and the Session layer in the [[OSI network]] model are inverted:  the data administrator makes connections to other peers and this allows new routes to [[metaphysics|discovery]] and further understandings of the world.
 
 [[STUB]]
 
