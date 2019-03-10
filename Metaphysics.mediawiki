@@ -3,3 +3,5 @@ Metaphysics is about the ''structure'' of the world.  In this project, it is emp
 Functions, as a counter-example, as generally used as a way to apply ''new'' non-world ways to get new data for the program, not necessarily the world.
 
 A database for example is structuring ontologies of how we relate to the world.  This is called '''scope'''.  Scope is what allows to see further into our data sources, so that we can get new wisdom in which to build even greater ontologies.
+
+Scope allows you to "dial in" the right settings of inspection, field-of-view, and intersect and join these into greater data understandings.
