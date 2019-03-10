@@ -8,7 +8,7 @@ We want to make a portable system that runs anywhere.  Much like Java was design
 
 There are four quadrants for the general purpose computer (not including control systems or robotics):
 * [[Math]] (traditional numeric computation and logic)
-* [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities)
+* [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities, the speciality of the Pangaia project)
 * [[Metaphysics]] (data and object relationships -- databases and [[GOOP|OOP]], the specialty of this project)
 * [[Visual processing]] (using the power of the screen and the visual cortex of the user)
 
