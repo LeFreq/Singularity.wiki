@@ -10,7 +10,7 @@ There are [[ideals|four quadrants]] for the general purpose computer (not includ
 * [[Math]] (traditional numeric computation and logic)
 * [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities, the speciality of the Pangaia project)
 * [[Metaphysics]] (data and object relationships -- databases and [[GOOP|OOP]], the specialty of this project)
-* [[Visual Processing]] (using the power of the screen and the visual cortex of the user)
+* Visual Processing or [[Representation]] (using the power of the computer to re-present data to the user)
 
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
 ----
