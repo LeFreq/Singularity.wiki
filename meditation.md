@@ -7,4 +7,4 @@ If one want to achieve satori over this project, you're going to need to need to
 
 May you be enlightened.
 
-P.S.  3D [[CyberSpace]] visualization.  'Nuff said again.
+P.S.  [[3D VISUALIZATION MODEL|3D]] [[CyberSpace]] visualization.  'Nuff said again.
