@@ -7,7 +7,7 @@ Expanding on the [http://gnu.org GNU] philosophy of "help your neighbor", having
 We want to make a portable system that runs anywhere.  Much like Java was designed, but with a complete [[DataArchitecture]] built-in, not just processing language.  Applications can now be singular, full-blown, customizable masterpieces, accomplished with the merger of [[epistemology]] and [[SYSTEMS ARCHITECTURE]]. 
 
 There are four quadrants for the general purpose computer (not including control systems or robotics):
-* [[Math]] (traditional numeric computation)
+* [[Math]] (traditional numeric computation and logic)
 * [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities)
 * [[Metaphysics]] (data and object relationships -- databases and [[GOOP|OOP]], the specialty of this project)
 * [[Visual processing]] (using the power of the screen and the visual cortex of the user)
