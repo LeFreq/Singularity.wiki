@@ -1,10 +1,10 @@
 The PositionOS takes the ideals of computation:  efficiency (related to the quadrant of math), scope (quadrant of metaphysics), discovery (epistemology), and greater cognitive understanding (related to visual processing) to it's ultimate theoretical level:  a meta-computer.
 
 It does this by integrating 
-*[[parallel computing|distributed processing]], 
-*[[P2P]] networking, 
+*[[ParallelProcessing|distributed processing]], 
+*[[Peer to Peer|P2P]] networking, 
 *distributed [[ObjectStorageSystem]], and 
-*[[ThreeDimensionalVisualizationModel|cyberspace visualization]].
+*[[Cyberspace]] visualization.
 
 There is no greater mountain for computer science to implement.  It covers every area of the computing domain.  It, coupled with, the memosphere, implement, effectively, a total circulatory and nervous system, respectively, for the entire planet (or beyond).  The technology comes out of the deconstructions of the human body itself and the wisdom contained therein -- it isn't just speculative, it is inspired wisdom from biomimicry within the human soul.  
 
