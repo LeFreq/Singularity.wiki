@@ -5,6 +5,6 @@ It does this by integrating:
 *[[Peer to Peer|P2P]] networking, 
 *distributed [[ObjectStorageSystem]], and 
 *[[Cyberspace]] visualization.
-
+<br>
 There is no greater mountain for computer science to build and entertain.  It covers every area of the computing domain.  It, coupled with, the memosphere, implement, effectively, a total circulatory and nervous system, respectively, for the entire planet (or beyond).  The technology comes out of the deconstructions of the human body itself and the wisdom contained therein -- it isn't just speculative, it is inspired wisdom from biomimicry within the human soul.  
 
