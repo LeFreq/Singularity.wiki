@@ -1,4 +1,4 @@
-The PositionOS takes the ideals of computation:  efficiency (related to the quadrant of math), scope (quadrant of metaphysics), discovery (epistemology), and greater cognitive understanding (related to visual processing) to it's ultimate theoretical level:  a meta-computer.
+The PositionOS takes the ideals of computation:  [[math|efficiency]], [[metaphysics|scope]], [[epistemology|discovery]], and [[visual processing|greater cognitive understanding]] to it`s ultimate theoretical level:  a meta-computer.
 
 It does this by integrating:
 *Circulatory System:
