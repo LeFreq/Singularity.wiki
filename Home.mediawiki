@@ -15,10 +15,10 @@ There are [[ideals|four giant arenas]], I'll argue that the general purpose comp
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
 
 From the README.  Core philosophies that dictate design aesthetics:
-# There are *two core [[RELATIONSHIPS]]* to the machine:  application user and system administrator (-ChromeOS/Surface/Windows10)
-# One can get better performance by using *better hardware and software [[ARCHITECTURE]]* rather than requiring MORE hardware. (-Linux/Microsoft/Apple)
-# [[AllDataRelateToOtherData]] (wikiwikiweb), so *make everything an object* and make application "mashups" from simpler primitives that relate to that data in all the ways users want, much like unix commands did w/pipes. (-Python, +GPL/POSIX)
-# [[TheNetworkIsTheComputer]]* (Sun Microsystems), so integrate [[P2P]] architecture directly in the OS and make a data/app ecosystem.  (-Javascript, -file hierarchies)
+# There are '''two core [[RELATIONSHIPS]]''' to the machine:  application user and Data administrator.  Hiding these two necessities makes either users or developers dumb. (-ChromeOS/Surface/Windows10)
+# One can get better performance by using '''better hardware and software [[ARCHITECTURE]]''' rather than requiring MORE hardware/memory. (-Linux/Microsoft/Apple)
+# [http://wiki.c2.com/?AllDataRelatesToOtherData AllDataRelateToOtherData] (wikiwikiweb), so '''make everything an object''' and make application "mashups" from simpler primitives that relate to that data in all the ways users want, much like unix commands did w/pipes. (-Python, +GPL/POSIX)
+# '''[http://wiki.c2.com/?TheNetworkIsTheComputer TheNetworkIsTheComputer]''' (Sun Microsystems), so integrate [[P2P]] architecture directly in the OS and make a data/app ecosystem.  (-Javascript, -file hierarchies)
 #  All objects exist in a [[UnifiedDataModel]], so all apps draw on these objects re-useing them in many ways.  Each app primitive is inspectable.  There are no proprietary apps.  (+GPL)
 # *[[3D cyberspace visualization]]* to navigate the 4D hierarchy.  'Nuff said.  (+Pangaia/GlassBeadGame Project)
 
