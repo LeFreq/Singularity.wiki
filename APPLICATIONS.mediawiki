@@ -6,7 +6,7 @@ Object primitives for I/O can be dilineated between data for the user and meta-d
 
 SingularityOS, by design, does not dictate the method of communication to the user.  That is, a graphical windowing display is not assumed.  The object administrators can build complete text-only systems (that say fit in 1Mb) or elaborate graphical windowing systems.  
 
-For the sake of easier re-use, on-screen application objects can be inspected to identify the Object in use.
+For the sake of easier re-use, on-screen application objects can be inspected to identify the Object in use.  This inspection goes as deep as the user desires:  there are no proprietary applications.
 
 So applications start at object primitives, like keyboard(or other)_input_stream, text(or other)_output_stream, text_windows_output_stream, hold_data (starting at something like a line or sentence, like a buffer), function_object (starting at operations higher than basic arithmetic).
 
