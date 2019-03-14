@@ -13,6 +13,15 @@ There are [[ideals|four giant arenas]], I'll argue that the general purpose comp
 * Visual Processing or [[Representation]] (using the power of the computer to re-present data to the user)
 
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
+
+From the README.  Core philosophies that dictate design aesthetics:
+1. There are *two core [[RELATIONSHIPS]]* to the machine:  application user and system administrator (-ChromeOS/Surface/Windows10)
+2. One can get better performance by using *better hardware and software [[ARCHITECTURE]]* rather than requiring MORE hardware. (-Linux/Microsoft/Apple)
+3. [[AllDataRelateToOtherData]] (wikiwikiweb), so *make everything an object* and make application "mashups" from simpler primitives that relate to that data in all the ways users want, much like unix commands did w/pipes. (-Python, +GPL/POSIX)
+4. [[TheNetworkIsTheComputer]]* (Sun Microsystems), so integrate [[P2P]] architecture directly in the OS and make a data/app ecosystem.  (-Javascript, -file hierarchies)
+5.  All objects exist in a [[UnifiedDataModel]], so all apps draw on these objects re-useing them in many ways.  Each app primitive is inspectable.  There are no proprietary apps.  (+GPL)
+6. *[[3D cyberspace visualization]]* to navigate the 4D hierarchy.  'Nuff said.  (+Pangaia/GlassBeadGame Project)
+
 ----
 If project development can be broken down into architecture, engineering, construction, and management, then wiki pages with '''WikiWords''' are pages which go into engineering docs for the OS.  CAPITAL WORDS are high-level, architectural ideas and theory.  Everything else is construction and management:  in-between until the project is complete.
 
