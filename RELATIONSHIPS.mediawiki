@@ -1,4 +1,4 @@
-How the user relates to the machine dictates what kind of applications and what use you'll derive out of the [[GeneralPurposeComputer]].  
+How the user relates to the machine dictates what kind of applications and what use you'll derive out of the [http://wiki.c2.com/?GeneralPurposeComputer GeneralPurposeComputer].  
 
 Design a proprietary app-based system and you'll make a group of dependent users, forever dependent on the corporation or individuals far away who designed them, leaving the user feeling powerless.
 
