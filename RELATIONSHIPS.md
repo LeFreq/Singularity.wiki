@@ -1,0 +1,1 @@
+How the user relates to the machine dictates what kind of applications and what use you'll derive out of the [[GeneralPurposeComputer]].
