@@ -70,4 +70,4 @@ If all this is a bit much for you, steer back to the [[wiki:OneTruePath]].
 
 the Singularity?  Well, you could argue that this project will take you to the endpoint and goal of Computer Science ''itself'' AND Physics, too, by being the endpoint of [[fractal graph|data processing]] (of any kind), scaling to the planet, and in terms of being able to simulate a universe using [[Unified Object Model|object]] primitives.
 
-Anyway, if this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  Thanks!
+Anyway, if this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  See [[acknowledgement]] for influencers of the project.  Thanks!
