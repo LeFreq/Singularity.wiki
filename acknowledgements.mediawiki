@@ -1,0 +1,10 @@
+Several influences get some credit for this project:
+
+* Niklaus Wirth for modularity
+* Bjarne Stroustrup for encapsulation and inheritance
+* Guido von Rossum for Python and using tokens as data types
+* Dennis Ritchie and Brian Kernigan for Unix and simple but connectable command line tools
+* Ken Olsen for VMS and the notion of enterprise computing
+* Linus Torvalds and Alan Cox for Linux and Free operating systems
+* Many more...
+* Zen Buddhism and simple minimalism
