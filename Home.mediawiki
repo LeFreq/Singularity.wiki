@@ -10,7 +10,7 @@ There are [[ideals|four giant arenas]], I'll argue that the general purpose comp
 * [[Math]] (traditional numeric computation and logic)
 * [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities, the speciality of the Pangaia project)
 * [[Metaphysics]] (data and object relationships -- databases and [[GOOP|OOP]], the specialty of this project)
-* Visual Processing or [[Representation]] (using the power of the computer to re-present data to the user)
+* [[Representation]] of data (visual computing, for example)
 
 An OS can optimize any three of them in a uniform way, otherwise one must resort to sub processors or inefficiency.  This OS chooses the first three and offloads the last to dedicated GPU(s).
 
