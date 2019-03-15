@@ -1,0 +1,1 @@
+Architecture governs all good design.  Without architecture you have jerry-rigged, poorly functioning, high maintenance, assaults on taste.  Whether it's computer code or building design or even the design of industrial products.  Good top-level design up front can save you time, money, and headaches. 
