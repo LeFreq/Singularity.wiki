@@ -1,3 +1,5 @@
+[[3D VISUALIZATION MODEL|screenshot]]
+
 Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  '''This project is closed until further balance is restored between humans and Earth.  Wiki materials might get further development, but don't expect any production....'''
 
 Much of this project is under [[ideals|conceptual development]], like a draftsman building a large building:  templates without any material.  I don't have the resources to actually code it all up.  But in theory, once the [[Gospel of Data Ecologies|basic building blocks]] are in place, it should accelerate development into a complete OS ''dramatically''.  Most of the heavy lifting is already accomplished with projects like Python, VisualPython, GCC, and the engineering of the Personal Computer itself.  In fact, experimentation could be such that people market their own custom ASIC (replacing their BIOS) to have truly ''personal'' computers.
