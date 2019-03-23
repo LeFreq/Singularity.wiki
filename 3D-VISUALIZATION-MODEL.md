@@ -1,8 +1,8 @@
 ![cyberspace](https://a.fsdn.com/con/app/proj/pangaia/screenshots/323974.jpg)
 
-Finally, cyberspace`s dream come true:  navigate the complexity of the web with 3 dimensions, so that higher orders of data and knowledge stewards can arrange it with better and better ontologies.  If the universe can do it all in three dimensions that you can do it with your data (because [[AllDataRelateToOtherData]]).
+Finally, cyberspace`s dream come true:  navigate the complexity of the web with 3 dimensions, so that higher orders of data and knowledge stewards can arrange it with better and better ontologies.  If the universe can do it all in three dimensions than you should be able to do it with your data.  Why?  Because the brain does arranges all of your perceptual data and concepts in 3d.
 
-There is more than one view through and into data.  So depending on the frame context, the data can arrange itself for a given view, probably 4 parameters (keywords/tags) to do this.
+Of course, there is more than one view through and into data.  So depending on the frame context, the data can arrange itself for different view, using probably 4 parameters (keywords/tags) to do this.
 
 The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
 
