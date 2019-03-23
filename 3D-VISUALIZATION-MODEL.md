@@ -4,7 +4,9 @@ Finally, cyberspace`s dream come true:  navigate the complexity of the web with 
 
 Of course, there is more than one view through and into data.  So depending on the frame context, the data can arrange itself for different view, using probably 4 parameters (keywords/tags) to do this.
 
-The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
+The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects to write things to the screen might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
+
+One looks at the data ecosystem of many interconnected and multi-contained objects, and can then enter an object.  Traversing the boundary between the outside and the inside view, one can be prompted for parameters (like a data object (previously "file name"))) to run it as an app.
 
 See the [GlassBeadGame](http://sourceforge.net/GlassBeadGame), also.
 
