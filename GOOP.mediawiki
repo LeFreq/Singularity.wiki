@@ -1,1 +1,8 @@
 #REDIRECT [[Gospel of Data Ecologies]]
+
+----
+OOP aphorisms:
+*If you can't describe your object in one clause, then you probably need to split it up into multiple objects.
+*Objects should set up common variables in the outer layer doctests so that inner layers can use them in doctests.
+*Make your object do something interesting (as a micro-app, like a String object can make an ascii string out of raw bytes).  If it can't do that, either you've imagined it wrong, or you should move it up into another object.
+*Use GoodNaming.  Separate words with UpperCase, and be as high-level descriptive as you can.
