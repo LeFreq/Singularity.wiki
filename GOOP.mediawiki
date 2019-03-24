@@ -6,3 +6,5 @@ OOP aphorisms:
 *Objects should set up common variables in the outer layer doctests so that inner layers can use them in doctests.
 *Make your object do something interesting (as a micro-app, like a String object can make an ascii string out of raw bytes).  If it can't do that, either you've imagined it wrong, or you should move it up into another object.
 *Use GoodNaming.  Separate words with UpperCase, and be as high-level descriptive as you can.
+*?Use inheritance or in-class inclusion? Cloning could clone all dependencies in your inherited class list.
+* If you change the class in a way that breaks your contracts, give it a new major version.  But if your class is now going a different FUNCTION, rename the CLASS.  You should have thought ahead.
