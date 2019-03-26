@@ -8,7 +8,7 @@ Expanding on the [http://gnu.org GNU] philosophy of "help your neighbor", having
 
 We want to make a portable system that runs anywhere.  Much like Java was designed, but with a complete [[DataArchitecture]] built-in, not just processing language.  It's too demanding for all applications to be written from scratch. Applications can now be singular, full-blown, customizable masterpieces, made out of re-useable parts, accomplished with the merger of [[epistemology]] and [[SYSTEMS ARCHITECTURE]]. 
 
-There are [[ideals|four giant arenas]], I'll argue that the general purpose computer explores (not including more hardware level ideas of control systems or robotics):
+There are [[ideals|four giant arenas]], I'll argue, that the general-purpose computer explores (not including more hardware level ideas of control systems or robotics):
 * [[Math]] (traditional numeric computation and logic)
 * [[Epistemology]] (functions and their relationships -- old-school programming, but also async programming and other novel possibilities, the speciality of the Pangaia project)
 * [[Metaphysics]] (data and object relationships -- databases and [[GOOP|OOP]], the specialty of this project)
