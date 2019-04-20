@@ -51,6 +51,8 @@ data, informatics, knowledge  understanding, wisdom, satori
 With contracts, once objects are trusted, you can set the TRUST level (between, say, 0-255) for each object group (objects, say, from the same programmer or source) and the code will check once every 256-(TRUST+1) times (or some rough heuristic), that contracts were met, rather than lose processing time checking contracts pedantically.
 
 This also may get rid of naive try..except blocks that show a lack of epistemical knowledge.  Contracts can be used instead to ensure things are tight and secure, not loosey-goosey.
+
+Needs statements also allow the posting and possibly specification of function requirements (like a RFC), so that a coding team or the data ecosystem ''itself'' can answer it.
 ----
 The GOOP on OOP.
 
