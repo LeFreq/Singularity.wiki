@@ -48,7 +48,7 @@ data, informatics, knowledge  understanding, wisdom, satori
 >> NewStudent >> PLU
 >> Student(Person, Classlist, ) >> 1999Roster, 
 ----
-With contracts, once objects are trusted, you can set the TRUST level (between, say, 0-65536) and the code will check once every 65536-TRUST times, that contracts were met, rather than lose processing time checking contracts pedanticly.
+With contracts, once objects are trusted, you can set the TRUST level (between, say, 0-255) for each object group (objects, say, from the same programmer or source) and the code will check once every 256-(TRUST+1) times (or some rough heuristic), that contracts were met, rather than lose processing time checking contracts pedantically.
 ----
 The GOOP on OOP.
 
