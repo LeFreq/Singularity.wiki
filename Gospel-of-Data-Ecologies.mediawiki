@@ -52,7 +52,7 @@ With contracts, once objects are trusted, you can set the TRUST level (between, 
 
 This also may get rid of naive try..except blocks that show a lack of epistemical knowledge.  Contracts can be used instead to ensure things are tight and secure, not loosey-goosey.
 
-Needs statements also allow the posting and possibly specification of function requirements (like a RFC), so that a coding team or the data ecosystem ''itself'' can answer it.
+Needs statements also allow the posting and possibly specification of function requirements (like a RFC), so that a coding team or the data ecosystem ''itself'' can answer it.  How does it answer it?  By writing doctests that meet the specification.  BOOM.
 ----
 The GOOP on OOP.
 
