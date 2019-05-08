@@ -19,4 +19,4 @@ Notes on the visualization:
 
 Questions remaining:  do we capitulate and allow data to be organized separately from objects?
 ----
-If a programmer combines (composits) two objects together, creating a new, higher-level object, s/he has conjoined two different parts of the ecosystem and the data visualization holding the two, formerly disparate objects, moves together.  Such a use represents new epistemological order.
+If a programmer combines (composits) two objects together, creating a new, higher-level object, s/he has conjoined two different parts of the ecosystem and the data visualization holding the two, formerly disparate objects, moves together.  Such a use represents new epistemological order.  This rule creates galaxies of linked schools of thought.
