@@ -1,6 +1,6 @@
 [[3D VISUALIZATION MODEL|obligatory screenshot]]
 
-Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of computer science and philosphy and is designed to fill out the landscape that the general-purpose computer and personal computing revolution have opened up.  Just like space offers the "last frontier" for physical exploration, this OS focusses on offering that ability in the massive, multi-dimensional search space of possible human thoughts, relegating the minor, technical issues of hardware and software where it belongs:  out of the way.
+Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of computer science and philosphy and is designed to fill out the landscape that the general-purpose computer and personal computing revolution have opened up.  But unlike what happened to the American landscape, we'll be working in an open, accountable, and re-configurable way towards greater excellence.
 
 '''This project is closed until further balance is restored between humans and Earth.  Wiki materials might get further development, but don't expect any production....'''
 
