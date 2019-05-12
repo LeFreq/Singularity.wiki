@@ -6,7 +6,7 @@ All objects must have documentation and a swear/require, needs/implore contract 
 
 The visualization allows viewing shared groups of affinity that one has permission, starting at one's personal computer.  This visualization shows the object landscape, object usage and popularity, and new activity.  The network is [[peer-2-peer]] and layered by one's permissions.  It exploits the power of exponentiation and the power of the "small network effect" to avoid tracking millions of nodes.
 
-It invents a language called FLY that simplifies the approach to both the computer hardware and the user, using the sophistication of the graph and flow networks which allow multiple, simultaneous points of execution.
+It invents a language called [[FLY]] that simplifies the approach to both the computer hardware and the user, using the sophistication of the graph and flow networks which allow multiple, simultaneous points of execution.
 
 
 
