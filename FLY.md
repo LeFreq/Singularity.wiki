@@ -1,4 +1,4 @@
-FLY is a programming language based on network flows.  Any non-trivial program is a set of flows.  If the program can be made to be concurrent, then it is a series of multiple flows which can be assigned to different processors and executed simultaneously.
+FLY is a programming language based on network flows.  Any non-trivial program is a set of flows.  But rather than a flowing liquid or energy, they are flows of information.  If the program can be made to be concurrent, then it is a series of multiple flows which can be assigned to different processors and executed simultaneously.
 
 A network is a set of SOURCES offering inputs (a keyboard buffer or file on disk), one or more nodes of processing (the "network"), and a set of SINKS where results are dumped (a screen for example or a speaker).  In a traditional programming language, a function is the "node" doing processing, the parameter list its "sources", and the return value is its "sink".
 
