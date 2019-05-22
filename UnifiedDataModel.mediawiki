@@ -2,9 +2,9 @@
 
 I'm going to define a unified data model as a model of data architecture that is necessarily rooted in actual digital hardware (otherwise it would just be a DataModel or ObjectModel) that can encompass every data relationship and scale arbitrarily large.
 
-Somewhere on this wiki it's pointed out that tools are often defined by their limits as well as what they can do. Standards impose limits, otherwise they won't be standards. It could be called a form of discipline or regimentation in order to "tame" things. The trick is to find something that's flexible and can cover a lot of domains, yet not be so open-ended that it's RAM-like mush.
+:Somewhere on this wiki it's pointed out that tools are often defined by their limits as well as what they can do. Standards impose limits, otherwise they won't be standards. It could be called a form of discipline or regimentation in order to "tame" things. The trick is to find something that's flexible and can cover a lot of domains, yet not be so open-ended that it's RAM-like mush.
 
-Yes, but the idea of a unified data model is to impose a standard that is universal enough to encompass a large scope of data and types of data. This is in contrast to an adhoc data model concocted to solve business problems, even for the enterprise.
+Yes, but the idea of a unified data model is to impose a standard that is universal enough to encompass a large scope of data and types of data. This is in contrast to an adhoc data model concocted on-the-fly to solve business problems, for example (even if for a large enterprise).
 
 Of course, for a such a unified model to scale and to be navigable, we need a [[cyberspace|ThreeDimensionalVisualizationModel]].
 ----
