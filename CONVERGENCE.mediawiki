@@ -4,7 +4,7 @@ Since we're upgrading several parts of computer science and engineering, this pa
 
 The computer started as monolithic tool for enterprise and military use, transformed into a individualistic tool during the PC revolution, and is re-synthesizing as a tool for a knowledge and cultural revolution with the internet and beyond (crowdsourcing global problems into solutions like Buckminster Fuller's World Game).
 
-The aim of this conference is to re-examine the role of the operating system as the world moves away monolithic silos of private or enterprise data, disconnected from the rest of the world into a mesh network of radically-interconnected data sources -- to take the "collective unconscious", as it were, to form a collectively CONSCIOUS resource, empowering the individual, collective decision-making through better knowledge, and leaders.
+The aim of this conference is to re-examine the role of the operating system as the world moves away monolithic silos of private or enterprise data, disconnected from the rest of the world into a mesh network of radically-interconnected data sources -- to take the "collective unconscious", as it were, to form a collectively CONSCIOUS resource, empowering the individual, collective decision-making through better knowledge and making leaders.
 
 In Conference proceedings:
 *hardware topologies to align with and merge data ontologies (how DATA eventually dictates your storage architecture)
