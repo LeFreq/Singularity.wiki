@@ -13,10 +13,10 @@ See the [GlassBeadGame](http://sourceforge.net/GlassBeadGame), also.
 The above is true whether your data is the Internet or your OperatingSystem desktop. A 3-d data visualization model will obliterate the desktop metaphor of interacting with your data and make a KillerUserInterface. A UnifiedDataModel will reinvent the OperatingSystem and unite the Internet. Forget RDF and XML, a 3-d visualization layer will let your visual cortex do the work of making relationships between data.
 
 Notes on the visualization:
-* Each sphere is an object (which means it's also an application)
-* The atmosphere (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).
-* Each sphere may contain other sub-objects or spheres (its "organs") (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
-* Color would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
+* Each '''sphere''' is an object (which means it's also an application)
+* The '''atmosphere''' (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).
+* Each sphere may contain other '''sub-objects''' or spheres (its "organs" gained via inheritance) (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
+* '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 
 Questions remaining:  do we capitulate and allow data to be organized separately from objects?
