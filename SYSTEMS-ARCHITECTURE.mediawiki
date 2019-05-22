@@ -9,6 +9,8 @@ That means you actually add ''more'' code with small code bases, in anticipation
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular or acoustic structures that underpin words.  I'm probably underestimating it due to my knowledge of [[epistemology]]*, but in no case would it be over 1000.  In other words, elite programmers-architects rearrange their customers MINDS about the problem (or hardware engineer's minds), because they probably (certainly?) haven't grokked it either.
 
 Here's another piece of architecting wisdom.  There is no function or object which should need more than 4 parameters (except such meta programs as compilers).  If your function or object wants more, you haven't architected it properly.  A set of functions for drawing polygons, for example, should be generalized to taking a ''list'' of (x,y) points or make your points a separate structure passed at once.  If you actually make a program that breaks this rule, it is YOU who is out of harmony with the universe.
+
+Lastly, ''most'' code uses re-useable constructs -- that is what the formula above is about.  The estimated amount is about 50% of your code.  Most mathematical formula, for example, relates to something in the real world, allowing generalization of functions that might be embedded in your own.
 ----
 (*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC).
 
