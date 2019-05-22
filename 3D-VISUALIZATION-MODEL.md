@@ -17,6 +17,7 @@ Notes on the visualization:
 * The atmosphere (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).
 * Each sphere may contain other sub-objects or spheres (its "organs") (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
 * Color would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
+*Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 
 Questions remaining:  do we capitulate and allow data to be organized separately from objects?
 ----
