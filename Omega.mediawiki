@@ -1,0 +1,1 @@
+Big Omega is the systems equivalent to Big O notation for algorithmic analysis.  "Systems", here, means a high-level ''meta'' view of a problem, be it economics, sociology, biology, or ecosystems.  These are all "systems": groups of dynamic, inter-connected agents creating higher levels of emergent behaviors.
