@@ -6,6 +6,4 @@ I'm going to define a unified data model as a model of data architecture that is
 
 Yes, but the idea of a unified data model is to impose a standard that is universal enough to encompass a large scope of data and types of data. This is in contrast to an adhoc data model concocted on-the-fly to solve business problems, for example (even if for a large enterprise).
 
-Of course, for a such a unified model to scale and to be navigable, we need a [[cyberspace|ThreeDimensionalVisualizationModel]].
-----
-Originally written at Ward Cunningham's wiki, the original wiki.
+Of course, for a such a unified model to scale and to be navigable, we need a [[CyberSpace]] visualization.
