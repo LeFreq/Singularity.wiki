@@ -6,7 +6,7 @@ The desktop as a metaphor works when you see the computer as a utility, like som
 
 The key points to making it work are eliminating spurious non-data, like visual flourishes that mean nothing (most of your windowing icons).  Think Ed Tufte on Visualizing Data.  Each shape and color will be tied to something meaningful, maximizing correspondence to the actual world, making it easier for people to learn.  Nothing spurious or arbitrary.
 
-Spheres, rather than corners on objects, for example.  A sphere can be specified with 1 parameter.  Compare the geometric equations of a sphere to a cube -- a cube requires more data.  Activity across the network can be like momentary palette re-assignment, flashing like a neuron, showing where the activity lies.  Significance by radius, age by how saturated the color is.  Depth (z-axis) by how relevant the data is to a user's current search terms.  Proximity by relation (edge associations create "gravity").  Shape can indicate the number of users interacting with a node ("popularity").
+Spheres, rather than corners on objects, for example.  A sphere can be specified with 1 parameter.  Compare the geometric equations of a sphere to a cube -- a cube requires more data.  Activity across the network can be like momentary palette re-assignment, flashing like a neuron, showing where the activity lies.  Significance by radius, age by how saturated the color is.  Depth (z-axis) can be how relevant the data is to a user's current search terms (brightness?).  Proximity by relation (edge associations create "gravity").  Shape can indicate the number of users interacting with a node ("popularity").
 
 Entering a node (navigating into it) inverts the object and runs it as an app, going full-screen as needed.
 
