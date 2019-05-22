@@ -1,6 +1,6 @@
 [[3D VISUALIZATION MODEL|obligatory screenshot]]
 
-Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of computer science and philosphy and is designed to fill out the landscape that the general-purpose computer and personal computing revolution have opened up by making better architecture.  [[Code Architecture|Well-architected code]] reduced code complexity up to 100 log<sub>2</sub> LOC.  That is a ''major'' breakthrough in understanding code design and has great side benefits besides better code management, like pervasive code re-use and greater performance without more hardware by easier ability to optimize functions/objects that are used by many applications.
+Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of computer science and philosphy and is designed to fill out the landscape that the general-purpose computer and personal computing revolution have opened up by making better architecture.  [[SYSTEMS ARCHITECTURE|Well-architected code]] reduced code complexity up to 100 log<sub>2</sub> LOC.  That is a ''major'' breakthrough in understanding code design and has great side benefits besides better code management, like pervasive code re-use and greater performance without more hardware by easier ability to optimize functions/objects that are used by many applications.
 
 '''This project is closed until further balance is restored between humans and Earth.  Wiki materials might get further development, but don't expect any production....'''
 
