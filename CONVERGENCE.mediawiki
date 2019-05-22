@@ -1,4 +1,4 @@
-This is the project that the [[Gospel of Data Ecologies|Gospel of Object-Oriented Programming]] is for.  The GOOP unites all objects by a common API, making them all cross-compatible and easy to use.  This seemingly small leap is actually like a metaphysics of data in ''itself'', informing several fields -- from processor geometries and hardware systems architecture to different types of software development.
+This is the project that the [[Gospel of Data Ecologies|Gospel of Object-Oriented Programming]] is for.  The GOOP unites all objects by a common API, making them all cross-compatible and easy to use.  This seemingly small leap is actually like a metaphysics of data in ''itself'', informing several fields -- from processor geometries and hardware systems architecture to different types of software development (OOP, asynchronous computing, ???).
 ----
 Since we're upgrading several parts of computer science and engineering, this page is for the idea of organizing a conference for it.  I'd estimate the fields and/or academic curricula are about a decade behind where we are with Singularity.
 
