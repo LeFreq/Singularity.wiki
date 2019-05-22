@@ -8,7 +8,7 @@ The aim of this conference is to re-examine the role of the operating system as 
 
 In Conference proceedings:
 *hardware topologies to align with and merge data ontologies (how DATA eventually dictates your storage architecture)
-*re-inventing software engineering and OOP in the age of [[UnifiedDataArchitecture]].
+*re-inventing software engineering and OOP in the age of [[UnifiedDataModel|UnifiedDataArchitecture]].
 *re-imagining user I/O with new input and output techniques (oculus rift<sup>TM</sup>, LEAP motion controller, augmented reality, etc.).
 *OS talk (peer-2-peer processing and storage architectures, mesh networking, object storage system).
 
