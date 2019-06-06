@@ -6,7 +6,7 @@ Of course, there is more than one view through and into data.  So depending on t
 
 The [[cyberspace|visualization]] for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects to write things to the screen might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
 
-One looks at the data ecosystem above like many interconnected and multi-contained objects, and can then enter an object.  Traversing the boundary between the outside and the inside view, one can be prompted for parameters (like a data object (previously "file name"))) and then it is run as an application (CLI:  1/MyObject("datafile")).  Applications that need to prompt user to get many files at once would be a separate object.
+One looks at the data ecosystem above like many interconnected and multi-contained objects, and can then enter an object.  Traversing the boundary between the outside and the inside view, one can be prompted for parameters (like a data file (previously "file name"))) and then it is run as an application (CLI:  1/MyObject("datafile")).  Applications that need to prompt user to get many files at once would be a separate object.
 
 See the [GlassBeadGame](http://sourceforge.net/GlassBeadGame), also.
 
