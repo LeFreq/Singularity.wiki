@@ -4,7 +4,7 @@ Good architecture reduces the complexity and size of your code base, partly by s
 
 100 log2([[LOC]]) (uncommented, undocumented, using LOC of unarchitected code)
 
-That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  Usually, this means named functions or objects.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  
+That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  Usually, this means named functions or objects.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  Of course, this number assume you have grokked your problem domain in order to architect the code.  If you can't deconstruct the problem completely, you can't architect your code, hence the eXtreme Programming maxim of "refactor mercilessly".
 
 This formula is for undocumented, uncommented LOC counts.  For documented code, multiply the result by 2 to arrive at the number of lines you should have.  That is about the healthy ratio of code to comments/docs; that is, one to one.  If you have less comments/docs, you probably have bad code.  If you have more than that, you probably have bad code. 
 
