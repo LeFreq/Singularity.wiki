@@ -2,7 +2,7 @@ Systems architecture is architecting a system to not only provide general purpos
 
 Good architecture reduces the complexity and size of your code base.   Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The estimated best-case formula is:
 
-100 log2(LOC)
+100 log2([[LOC]])
 
 That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  
 
