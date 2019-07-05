@@ -2,13 +2,13 @@ Systems architecture is architecting a system to not only provide general purpos
 
 Good architecture reduces the complexity and size of your code base.   Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The estimated best-case formula is:
 
-100 log2([[LOC]])
+100 log2([[LOC]]) (uncommented, undocumented)
 
-That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  
+That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  Usually, this means named functions or objects.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  
 
-This formula is for undocumented, uncommented code.  For documented code, multiply by about 2.   That is about the healthy ratio of code to comments/docs; that is, one to one.  If you have less comments/docs, you probably have bad, excessive code.  If you have more than that, you probably have bad code, too.
+This formula is for undocumented, uncommented LOC counts.  For documented code, multiply by about 2, for the number of lines you should have.   That is about the healthy ratio of code to comments/docs; that is, one to one.  If you have less comments/docs, you probably have bad, excessive code.  If you have more than that, you probably have bad code, too.
 
-But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 5K LOC (documented).  That's the difference between architecture and engineering -- two entirely different specializations, but each must use the other to make good software.  These numbers assume your OS is helping with your engineering, giving you record-locking, network scheduling, or whatever services would be used by many apps.
+But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 5,000 lines of documented code.  That's the difference between architecture and engineering -- two entirely different specializations, but each must use the other to make good software.  These numbers assume your OS is helping with your engineering, giving you record-locking, network scheduling, or whatever services would be used by many apps.  As a general rule, 
 
 Pretty cool, huh?  The magical constant there is the approximate value of the substructures that precede the mind itself, cellular or acoustic structures that underpin words.  I'm probably underestimating it due to my knowledge of [[epistemology]]*, but in no case would it be over 1000.  In other words, elite programmers-architects rearrange their customers MINDS about the problem (or hardware engineer's minds), because they probably (certainly?) haven't grokked it either.
 
@@ -16,7 +16,7 @@ Here's another piece of architecting wisdom.  There is no function or object whi
 
 Lastly, ''most'' code uses re-useable constructs -- that is what the formula above is about.  The estimated amount is about 50% of your code.  Most mathematical formula, for example, relates to something in the real world, allowing generalization of functions that might be embedded in your own.
 ----
-(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC).
+(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC), because you go deeper to the core.
 
 
 
