@@ -6,7 +6,7 @@ Good architecture reduces the complexity and size of your code base.   Much like
 
 That means you actually add ''more'' code with small code bases, in anticipation of the generalized constructs you'll be using and to make explicit the otherwise hidden conceptual constructs you're using when writing programs.  Usually, this means named functions or objects.  500LOC = ~896LOC of well-architected code, the cross-over point is actually around 1000LOC.  
 
-This formula is for undocumented, uncommented LOC counts.  For documented code, multiply by about 2, for the number of lines you should have.   That is about the healthy ratio of code to comments/docs; that is, one to one.  If you have less comments/docs, you probably have bad, excessive code.  If you have more than that, you probably have bad code, too.
+This formula is for undocumented, uncommented LOC counts.  For documented code, multiply by about 2, for the number of lines you should have.   That is about the healthy ratio of code to comments/docs; that is, one to one.  If you have less comments/docs, you probably have bad code.  If you have more than that, you probably have bad code.
 
 But if your poorly architected code-base is 25M LOC, you should be able to reduce that to about 5,000 lines of documented code.  That's the difference between architecture and engineering -- two entirely different specializations, but each must use the other to make good software.  These numbers assume your OS is helping with your engineering, giving you record-locking, network scheduling, or whatever services would be used by many apps.  As a general rule, 
 
