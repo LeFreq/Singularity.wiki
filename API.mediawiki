@@ -1,10 +1,13 @@
 There is a single API for every object exercising four dimensions of interaction:
 
-# message flow: send/receive
-# proactive archictectual and economic scaffolding:  needs/requires (proactive or from above; i.e. enterprise computing, contractual computing)
-# immune system:  swear/implore (reactive or from below; i.e. peer2peer computing, exception handling)
-# identity:  NAME/state (single word limit...?)
+# '''message flow''': send/receive; >>, <<
+# '''identity''':  object NAME/get state (single word limit...?); CamelCase, ??Object or ?Object.
+
+Further there is a higher-level control flow syntax:
+# proactive architectural and economic scaffolding:  '''needs'''/'''requires''',
+# immune system:  '''swear'''/'''implore''' (reactive or from below; i.e. peer2peer computing, exception handling)
 
 The ecosystem itself provides clone-object/edit object abilities, and test/query-object (python's help) abilities.
 
-
+*Needs:  these could be runnable tests, telling other programmers what kind of object in the ecosystem is desired.
+*Requires:  These could also be runnable tests, or some kind of syntax for type testing, range testing, what else?
