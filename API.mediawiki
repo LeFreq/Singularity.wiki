@@ -12,5 +12,6 @@ There is a single API for every object exercising three dimensions of interactio
 
 The ecosystem itself provides edit/save object abilities, and test/query-object (python's help) abilities.
 
+NOTES:
 *Needs:  these could be runnable tests, telling other programmers what kind of object in the ecosystem is desired.
 *Requires:  These could also be runnable tests, or some kind of syntax for type testing, range testing, what else?
