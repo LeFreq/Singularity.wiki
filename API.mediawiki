@@ -1,6 +1,6 @@
 There is a single API for every object exercising three dimensions of interaction:
 
-#Data passing dimension:
+#Lateral, data-passing dimension:
 ## '''message flow''': send/receive; >>, <<
 ## '''identity''':  object NAME/get state (single word limit...?); CamelCase, ??Object or ?Object.
 #A high-level, control-flow dimension and syntax:
