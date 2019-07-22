@@ -3,14 +3,17 @@ There is a single API for every object exercising three dimensions of interactio
 #Lateral, data-passing dimension:
 ## '''message flow''': send/receive; >>, <<
 ## '''identity''':  object NAME/get state (single word limit...?); CamelCase, ??Object or ?Object.
-#A high-level, control-flow dimension and syntax:
-## proactive architectural and economic scaffolding:  '''needs'''/'''requires''',
-## immune system:  '''swear'''/'''implore''' (reactive or from below; i.e. peer2peer computing, exception handling)
+#A high-level, control-flow dimension and syntax, which could possibly replace exception handling:
+## '''swear''':  tells environment that result will be within expectations
+## '''implore''':  checks all inputs against object/method constraints (can be turned off when trust builds from application)
 #A low-level accessibility dimension:
 ## run (or call): '''1''', or '''RUN'''
 ##clone object:  '''%'''
 
 The ecosystem itself provides edit/save object abilities, and test/query-object (python's help) abilities.
+
+object APIs
+The ecosystem also creates a '''programmer economy''' with needs/requires statements.  These statements can be refined, much like pair programming can be used to build an application by erecting test harnesses that go up and down the architecture.
 
 NOTES:
 *Needs:  these could be runnable tests, telling other programmers what kind of object in the ecosystem is desired.
