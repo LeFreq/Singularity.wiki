@@ -12,7 +12,7 @@ There is a single API for every object exercising three dimensions of interactio
 
 The ecosystem itself provides edit/save object abilities, and test/query-object (python's help) abilities.
 
-object APIs
+STUB: regarding object APIs: Functions can have naked RETURNs, but objects should have SWEARs, giving close-ended documentation on the object's limits.
 The ecosystem also creates a '''programmer economy''' with needs/requires statements.  These statements can be refined, much like pair programming can be used to build an application by erecting test harnesses that go up and down the architecture.
 
 NOTES:
