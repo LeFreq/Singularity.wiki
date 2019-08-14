@@ -61,7 +61,7 @@ See below for the break-out...
 
 Keywords: LanguageAsAnOS, OSIsTheApplication, AllDataRelatesToOtherData, 3DCyberspaceVisualization.
 
-The high-level conceptual divisions for the OS are:  PROCESSING, PERSISTENCE, COMMUNICATIONS, and USER I/O.
+The high-level conceptual divisions for the OS are:  PROCESSING, PERSISTENCE, COMMUNICATIONS, USER I/O, and SECURITY.
 
 ===[[Kernel|PROCESSING]]:===
 
@@ -86,5 +86,9 @@ The OS is extensible and does not presume a keyboard input.  Interaction with th
 If all this is a bit much for you, steer back to the [[wiki:OneTruePath]].
 
 the Singularity?  Well, you could argue that this project will take you to the endpoint and goal of Computer Science ''itself'' AND Physics, too, by being the endpoint of [[fractal graph|data processing]] (of any kind), scaling to the planet, and in terms of being able to simulate a universe using [[Unified Object Model|object]] primitives.
+
+=== [[SECURITY]] ===
+
+Security is like the immune system of the OS.  Of the 10 commands or so, each one allows you to set who can do the same to your machine.
 
 Anyway, if this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  See [[acknowledgements]] for influencers of the project.  Thanks!
