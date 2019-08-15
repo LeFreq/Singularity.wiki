@@ -1,0 +1,23 @@
+Programming Language Design
+
+There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
+
+Four + 1 constructs necessary for Turing completeness(?)
+* storage: value assignments "X = 1"
+* processing: arithmetic operators
+* commications: while loop on condition, possibly with an initialization list of temporary variables
+* user i/o:  named subroutines with parameters
+* optional?:  syntax for op-codes directly. , an import ability to bring in groups of functionsi nto your namespace
+
+2 +2 constructs necerssary for scalable architecture
+* Storage: containers, denoted by simple symbols) holding arbitrary numbers of named items.
+* Processing: named objects of data+code
+* Communications:  message based architecture of communicating between objects
+* User i.o:  input and output points.
+* Security:  no one else accesses your data or changes your code
+
+For loop is an anonymous function taking three parameters, the last of which should be considered a lambda function:  a pointer to an arbitrary function “object” for making arbitrary, generalized, looping constructs.  In other words, for is not a keyword anymore.  Initialization lists can be comma-separated, arbitrarily long list of variables which will be thrown away after the condition is met.
+
+Compilers only really need to do these minimal tasks and then can translate any language into them.
+
+What are the mechanical engineering equivalents to these constructs, such that any machine can be built with a few basic primitives and abstractions?
