@@ -6,11 +6,11 @@ Four + 1 constructs necessary for Turing completeness(?)
 * storage: value assignments "X = 1"
 * processing: arithmetic operators
 * commications: while loop on condition, possibly with an initialization list of temporary variables
-* user i/o:  named subroutines with parameters
-* optional?:  syntax for op-codes directly. , an import ability to bring in groups of functionsi nto your namespace
+* user i/o:  named subroutines with (up to 4 + 1) parameters
+* Scalability:  an import ability to bring in groups of functions into your namespace
 
-2 +2 constructs necerssary for scalable architecture
-* Storage: containers, denoted by simple symbols) holding arbitrary numbers of named items.
+Four + 1 constructs necerssary for scalable architecture
+* Storage: containers holding arbitrary numbers of named items, denoted by symbols e.g.
 * Processing: named objects of data+code
 * Communications:  message based architecture of communicating between objects
 * User i.o:  input and output points.
