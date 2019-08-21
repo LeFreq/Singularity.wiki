@@ -1,0 +1,58 @@
+In the end, python may not be good enough for our perfected operating system.  The syntax is a little noisy and juvenile (using english words instead of tokens).
+
+So, taking a cue from the Forth programming language, we're going to start with the simplest programming language possible and add our more advanced constructs (named routines) on top of it.
+
+definition:
+  routine1
+  routine2
+  success/fail
+
+washer:
+  wash,
+  spin,
+  rinse,
+  spin.
+
+  The purpose of the computer language is to put the chatoic motions of getting things done for humans in a structured format that can be iunderstood, modified, and managed by others.  Those motions take the form of a graph, thile the structure of comptuer programs is to transform that complexity into a tree, and executable as a list (or sequentially) — prunable, observable for enjoyment of others, growable towards newer and higher aims
+
+A good computer program is like a good seedf: compact information that has distilled the complexity of the organism into a portable, transporrtable, whole.
+
+Containers, 
+133 000
+
+NEWPROCEDURE(para1, para2):  
+   WHILE((n=0, i=1)  (n<100 i>10)  n++) ITEM1(para1)?  
+    ITEM2(para2)?  
+SUCCESS / FAILURE.
+
+CONDITION?  >>“true” / >>“false”
+ >> “output string to console”
+<< node.personalname(“interned string to store data past reboots”)
+
+ITEM1:  
+
+cake:
+  a1,
+  a2 
+
+  b1,
+  b2,
+  b3.
+
+so items in a r
+NOTE:  concurrent items may be better treated as sequential rather than be blocked by the random processes of other scheduling.
+
+ordered vs. dont-care-ordering for syntax:  uses commas for ordered and spaces for don’t-care-ordering?
+
+Strings of items separated by only symbols are called expressions. NO: If those items have spaces around them, they are considered idempotent and commands. 100  means print “words” 100 times.XXX
+
+A supervisor (control from above) must manage all concurrent processing.  It cannot happen well from below, without forming unexpected blocks and arbitrarily-long delays.
+
+A numeric literal surrounded by spaces (like 42) is considered a repeat, so that 100 DOHICKEY repeats DOHICKEY 100 times.
+A character (word-sized) is considered a special considered as a condition check or part of a string
+A string literal  is considered an output respnose (no print function necessary) (what about expressions)
+
+ITEM1 without the parameters and without a colon, runs the item.  With parameter
+ITEM with parameters, creates the item?
+
+to run an object is as simple as typing the NAME and hitting return.  just like a complete sentence an object should have both VERBS and NOUNS.  Commands are reserved for the interpreter environmentl.
