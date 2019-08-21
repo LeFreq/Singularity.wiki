@@ -13,7 +13,7 @@ washer:
   rinse,
   spin.
 
-  The purpose of the computer language is to put the chatoic motions of getting things done for humans in a structured format that can be iunderstood, modified, and managed by others.  Those motions take the form of a graph, thile the structure of comptuer programs is to transform that complexity into a tree, and executable as a list (or sequentially) — prunable, observable for enjoyment of others, growable towards newer and higher aims
+The purpose of the computer language is to put the chatoic motions of getting things done for humans in a structured format that can be iunderstood, modified, and managed by others.  Those motions take the form of a graph, thile the structure of comptuer programs is to transform that complexity into a tree, and executable as a list (or sequentially) — prunable, observable for enjoyment of others, growable towards newer and higher aims
 
 A good computer program is like a good seedf: compact information that has distilled the complexity of the organism into a portable, transporrtable, whole.
 
