@@ -1,4 +1,4 @@
-In the end, python may not be good enough for our perfected operating system.  The syntax is a little noisy and juvenile (using english words instead of tokens).
+In the end, python may not be good enough for our perfected operating system.  The syntax is a little noisy and juvenile(?dont' get me wrong python is great, but we're aiming for perfection) (using english words instead of tokens).
 
 So, taking a cue from the Forth programming language, we're going to start with the simplest programming language possible and add our more advanced constructs (named routines) on top of it.
 
