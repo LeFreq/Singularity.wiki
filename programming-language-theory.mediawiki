@@ -4,6 +4,8 @@ If we're making the perfect operating system, we need the perfect programming la
 
 Like a building, symbols perform functions:  a door, a window, ventilation duct.  These are architecturally significant.  You don't go allowing these symbols anywhere just because you want to get from one place to another (like Perl).  No you're the architect:  you're designing the building (the software) for a '''purpose''', that may not be completely known to the general user, who just wants to get from their desk to the copier.
 
+Once the basic language structure is perfected, then user-programmers need only to learn how to make the perfect NAME for all of their routines.  Names might be UPPER-CASEed upon definition, but then lower-cased in nearly every other use, and Capitalized on meta-typing.
+
 There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  These could theoretically be designated by symbols rather than keywords and be better expressed as punctuation to the language.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
 
 Four + 1 constructs necessary for Turing completeness(?)
