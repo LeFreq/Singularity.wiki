@@ -2,20 +2,23 @@ Programming Language Design
 
 If we're making the perfect operating system, we need the perfect programming language.  The perfect programming language is inobtrusive, so that what you're trying to accomplish is evident.  Forth offers some good tips in syntax:  use symbols instead of keywords.
 
-There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
+Like a building, symbols perform functions:  a door, a window, ventilation duct.  These are architecturally significant.  You don't go allowing these symbols anywhere just because you want to get from one place to another (like Perl).  No you're the architect:  you're designing the building (the software) for a '''purpose''', that may not be completely known to the general user, who just wants to get from their desk to the copier.
+
+There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  These could theoretically be designated by symbols rather than keywords and be better expressed as punctuation to the language.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
 
 Four + 1 constructs necessary for Turing completeness(?)
-* storage: value assignments "X = 1"
-* processing: arithmetic operators
+* storage: value assignments:  =
+* processing: arithmetic operators: + - / *
 * commications: while loop on condition, possibly with an initialization list of temporary variables
-* user i/o:  get input and report outputs.  XXXnamed subroutines with (up to 4 + 1) parameters
-* Scalability:  XXXan import ability to bring in groups of functions into your namespace
+* user i/o:  get input "?" and report outputs "!".  
+* Scalability:  Named subroutines with parameters (up to 4 + 1):  :
+XXXan import ability to bring in groups of functions into your namespace
 
-Four + 1 constructs necerssary for scalable architecture
-* Storage: containers holding arbitrary numbers of named items, denoted by symbols e.g.
-* Processing: named objects of data+code
-* Communications:  message based architecture of communicating between objects
-* User i.o:  input and output points.
+Four + 1 constructs necerssary for scalable architecture:
+* Storage: containers holding arbitrary numbers of named items:  ordered <,>, unordered {,}, immutable ordered? (,), mutable memory-static containers [,]
+* Processing: named objects of data+code: & or #?
+* Communications:  message based architecture of communicating between objects >> <<
+* System i/o:  system input (serial lines, network, keyboard) and output (display, audio) points:  mystery yet
 * Security:  no one else accesses your data or changes your code
 
 For loop is an anonymous function taking three parameters, the last of which should be considered a lambda function:  a pointer to an arbitrary function “object” for making arbitrary, generalized, looping constructs.  In other words, for is not a keyword anymore.  Initialization lists can be comma-separated, arbitrarily long list of variables which will be thrown away after the condition is met.
