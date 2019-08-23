@@ -1,13 +1,15 @@
 Programming Language Design
 
+If we're making the perfect operating system, we need the perfect programming language.  The perfect programming language is inobtrusive, so that what you're trying to accomplish is evident.  Forth offers some good tips in syntax:  use symbols instead of keywords.
+
 There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
 
 Four + 1 constructs necessary for Turing completeness(?)
 * storage: value assignments "X = 1"
 * processing: arithmetic operators
 * commications: while loop on condition, possibly with an initialization list of temporary variables
-* user i/o:  named subroutines with (up to 4 + 1) parameters
-* Scalability:  an import ability to bring in groups of functions into your namespace
+* user i/o:  get input and report outputs.  XXXnamed subroutines with (up to 4 + 1) parameters
+* Scalability:  XXXan import ability to bring in groups of functions into your namespace
 
 Four + 1 constructs necerssary for scalable architecture
 * Storage: containers holding arbitrary numbers of named items, denoted by symbols e.g.
