@@ -11,16 +11,17 @@ Once the basic language structure is perfected, then user-programmers need only 
 There are just a few constructs necessary to handle every programming need, including readability, scalability, efficiency, expressivity.  These could theoretically be designated by symbols rather than keywords and be better expressed as punctuation to the language.  Like four codons of biology, they revolve around the [[Rule of Four]].  They are related to the four OS design quadrants (listed at the front of each list, both as a micro-design issue and a macro issue):
 
 Four + 1 constructs necessary for Turing completeness(?)
-* storage: value assignments:  =
-* processing: arithmetic operators: + - / *
-* commications: while loop on condition, possibly with an initialization list of temporary variables
-* user i/o:  get input "?" and report outputs "!".  
-* Scalability:  Named subroutines with parameters (up to 4 + 1):  :
+* variable assignments:  '''='''
+* arithmetic operators: '''+ - / *'''
+* '''while''' loop, possibly with an initialization list of temporary variables
+* conditional: '''(n>10)? true_response//false'''
+* user i/o:  get input? and report !outputs.  
+* Scalability:  Named subroutines with parameters (up to 4 + 1):   :
 XXXan import ability to bring in groups of functions into your namespace
 
 Four + 1 constructs necerssary for scalable architecture:
 * Storage: containers holding arbitrary numbers of named items:  ordered <,>, unordered {,}, immutable ordered? (,), mutable memory-static containers [,]
-* Processing: named objects of data+code: & or #?
+* Processing: objects (data+code): &
 * Communications:  message based architecture of communicating between objects >> <<
 * System i/o:  system input (serial lines, network, keyboard) and output (display, audio) points:  mystery yet
 * Security:  no one else accesses your data or changes your code: interpreter environment (RUN,  MSG, SET etc.)
