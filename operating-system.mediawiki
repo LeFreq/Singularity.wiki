@@ -4,3 +4,9 @@ Some examples:
 *easy addressability of files <-> finite hard disk space.
 *maximizing user experience <-> processor load
 *abstractions of logical network with physical architecture and bandwidth
+
+An operating system has to figure out how to balance four design goals:
+# computational efficiency:  not being wasteful or overusing resources
+#security:  ensuring continuity of data and users?
+# programming language expressivity:  how easily you can get the computer to do what you want (like RAD),
+#application expressivity:  how well you can express your computations and knowledge
