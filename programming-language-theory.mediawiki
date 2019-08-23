@@ -19,7 +19,7 @@ Four + 1 constructs necerssary for scalable architecture:
 * Processing: named objects of data+code: & or #?
 * Communications:  message based architecture of communicating between objects >> <<
 * System i/o:  system input (serial lines, network, keyboard) and output (display, audio) points:  mystery yet
-* Security:  no one else accesses your data or changes your code
+* Security:  no one else accesses your data or changes your code: interpreter environment (RUN,  MSG, SET etc.)
 
 For loop is an anonymous function taking three parameters, the last of which should be considered a lambda function:  a pointer to an arbitrary function “object” for making arbitrary, generalized, looping constructs.  In other words, for is not a keyword anymore.  Initialization lists can be comma-separated, arbitrarily long list of variables which will be thrown away after the condition is met.
 
