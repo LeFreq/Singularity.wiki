@@ -15,16 +15,22 @@ Four + 1 constructs necessary for Turing completeness(?)
 * arithmetic operators: '''+ - \ *'''
 * '''while''' loop, possibly with an initialization list of temporary variables
 * conditional: '''?''' true_response '''/''' false
-* user i/o:  get input? and report !outputs.  
-* Scalability:  Named subroutines with parameters (up to 4 + 1):   :
+* user i/o:  get '''?input1, input2''' and report '''output!'''s.  
+* Scalability:  Named subroutines with parameters (up to 4 + 1):   ''':'''
 XXXan import ability to bring in groups of functions into your namespace
+
+Formatting:
+* " " (CR) between method definitions
+* "," between separate items for input, containers, output
+* Capitals on objects (where you can pass data into and out)
+* Docstrings
 
 Four + 1 constructs necerssary for scalable architecture:
 * Storage: containers holding arbitrary numbers of named items:  ordered <,>, unordered {,}, immutable ordered? (,), mutable memory-static containers [,]
-* Processing: objects (data+code): &
-* Communications:  message based architecture of communicating between objects >> <<
+* Processing: objects (data+code): & (on prior line with one-liner docstring)
+* Communications:  doctests '''"""''' and message-based architecture of communicating between objects >> <<
 * System i/o:  system input (serial lines, network, keyboard) and output (display, audio) points:  mystery yet
-* Security:  no one else accesses your data or changes your code: interpreter environment (RUN,  MSG, SET etc.)
+* Interpreter environment to maintain and set security:  (SET commands on RUN,  MSG, SET etc.)
 
 For loop is an anonymous function taking three parameters, the last of which should be considered a lambda function:  a pointer to an arbitrary function “object” for making arbitrary, generalized, looping constructs.  In other words, for is not a keyword anymore.  Initialization lists can be comma-separated, arbitrarily long list of variables which will be thrown away after the condition is met.
 
