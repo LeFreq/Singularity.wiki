@@ -6,8 +6,12 @@ An operating system has to figure out how to balance four design goals:
 # language expressivity:  how easily you can get the computer to do what you want (like RAD),
 #application expressivity:  how well you can express your computations and knowledge
 
+This project maximizes 3 and 4, to facilitate [[RAD|rapid application development]] and useful tools being adopted in a widespread, distributed network of fellow object-writers who get paid for their efforts.
+
 [[STUB]]
 Some examples:
 *easy addressability of files <-> finite hard disk space.
 *maximizing user experience <-> processor load
 *abstractions of logical network with physical architecture and bandwidth
+
+See also [[programming language theory]].
