@@ -23,12 +23,12 @@ Formatting:
 * " " (CR) between method definitions
 * "," between separate items for input, containers, output
 * Capitals on objects (where you can pass data into and out)
-* Docstrings
+* Docstrings:  if the user doesn't supply a one-line docstring, an error or warning will occur on run.
 
 Four + 1 constructs necerssary for scalable architecture:
 * Storage: containers holding arbitrary numbers of named items:  ordered <,>, unordered {,}, immutable ordered? (,), mutable memory-static containers [,]
 * Processing: objects (data+code): & (on prior line with one-liner docstring)
-* Communications:  doctests '''"""''' and message-based architecture of communicating between objects >> <<
+* Communications:  doctests '''"""''' and message-based architecture of communicating between objects >> << (a registration object might be running on one machine sending >> nodename.data to another machine running a database object that checks all objects, etc....)
 * System i/o:  system input (serial lines, network, keyboard) and output (display, audio) points:  mystery yet
 * Interpreter environment to maintain and set security:  (SET commands on RUN,  MSG, SET etc.)
 
