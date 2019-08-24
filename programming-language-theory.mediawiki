@@ -12,9 +12,9 @@ There are just a few constructs necessary to handle every programming need, incl
 
 Four + 1 constructs necessary for Turing completeness(?)
 * variable assignments:  '''='''
-* arithmetic operators: '''+ - / *'''
+* arithmetic operators: '''+ - \ *'''
 * '''while''' loop, possibly with an initialization list of temporary variables
-* conditional: '''?''' true_response '''\''' false
+* conditional: '''?''' true_response '''/''' false
 * user i/o:  get input? and report !outputs.  
 * Scalability:  Named subroutines with parameters (up to 4 + 1):   :
 XXXan import ability to bring in groups of functions into your namespace
