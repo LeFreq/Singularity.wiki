@@ -1,12 +1,12 @@
 I will define an '''operating system''' as those procedures and protocols which mediate the relationship between ''design ideals'' and ''physical practicalities''.  
 
 An operating system has to figure out how to balance four design goals:
-# computational efficiency:  not being wasteful or overusing resources
+# computational vs. storage efficiency:  not being wasteful or overusing resources
 #security:  ensuring continuity of data and users?
 # language expressivity:  how easily you can get the computer to do what you want (like RAD),
 #application expressivity:  how well you can express your computations and knowledge
 
-This project maximizes 3 and 4, to facilitate [[RAD|rapid application development]] and useful tools being adopted in a widespread, distributed network of fellow object-writers who get paid for their efforts.
+This project maximizes 3 and 4, to facilitate [[RAD|rapid application development]] and useful tools being adopted in a widespread, distributed network of fellow object-writers who get paid for their efforts.  Ideals 1 and 4 can be achieved with this project for specialized applications like 3-d modeling (games, CAD) by sacrificing #2.
 
 [[STUB]]
 Some examples:
