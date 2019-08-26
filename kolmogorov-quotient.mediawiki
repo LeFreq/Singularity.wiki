@@ -16,7 +16,7 @@ But it could be implemented something like so: Pick a language "close to the mac
 
 '''KQuotient = (2/#_of_equivalent_programs) * (base_language_count / test_language_count) '''
 
-Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals in the base language. That means that #_of_equivalent_programs should be equal to 2.
+Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals in the base language. That means that #_of_equivalent_programs should be ''at least'' 2.
 
 Also, base_language should probably be machine code and the number of bytes generated, while test_language is the number of text (source) characters, also in probably in bytes.
 
