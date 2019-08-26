@@ -34,6 +34,8 @@ Four + 1 constructs necerssary for scalable architecture:
 
 For loop is an anonymous function taking three parameters, the last of which should be considered a lambda function:  a pointer to an arbitrary function “object” for making arbitrary, generalized, looping constructs.  In other words, for is not a keyword anymore.  Initialization lists can be comma-separated, arbitrarily long list of variables which will be thrown away after the condition is met.
 
-Compilers only really need to do these minimal tasks and then can translate any language into them.
+Compilers only really need to do these minimal tasks and then can translate any language into them, but this OS won't need compilers -- it's all done by the kernel, effectively, JIT.
+
+We shall call this language:  '''Prime'''.
 
 What are the mechanical engineering equivalents to these constructs, such that any machine can be built with a few basic primitives and abstractions?
