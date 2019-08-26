@@ -36,6 +36,6 @@ For loop is an anonymous function taking three parameters, the last of which sho
 
 Compilers only really need to do these minimal tasks and then can translate any language into them, but this OS won't need compilers -- it's all done by the kernel, effectively, JIT.
 
-We shall call this language:  '''Prime'''.
+We shall call this language:  '''[[Prime]]'''.
 
 What are the mechanical engineering equivalents to these constructs, such that any machine can be built with a few basic primitives and abstractions?
