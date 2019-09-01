@@ -82,9 +82,11 @@ The [[wiki:UnifiedDataModel|task]] of mastering the machine has been already sta
 # Your language designer already ''divided'' the problem of getting computers to do your bidding and you have learned how to command it. 
 # Secondly, the history of computing has already ''conquered'' the whole domain by separating I/O from Processing in order to make a [[wiki:GeneralPurposeComputer|General Purpose Computer]].  This is a giant help and saves you buttloads of time wiring I/O junctions to your panels. 
 # The document you have here is your path to ''optimize'' the process of utilizing the machine to it`s full potential.
-# Lastly, '''<u>you</u>''' could be the ''encapsulation'' who's going to make it happen!
+# Lastly, '''<u>you</u>''' could be the ''synthesis'' who's going to make it happen!
 
-Test-driven development with doctests is the [[TightCoupling|catalyst]] to glue these forces together to create a data/code ecosystem.  It is both a security blanket ''and'' documentation for others and yourself.  That blanket is helpful because of the large disconnect between your code and it`s results.  By getting rid of any ambiguity, you can move on with other tasks, allowing a faster cycle of:  coding -> running -> feedback -> re/architecting.  That is the essence of Agile and [[wiki:XtremeProgramming|eXtreme Programming]], by the way.  It will accelerate your progress towards the "insanely great".
+Test-driven development with doctests is the [[TightCoupling|catalyst]] to glue these forces together.  It is both a security blanket ''and'' documentation for others and yourself.  That blanket is helpful because of the large disconnect between your code and it`s results.  By getting rid of any ambiguity, you can move on with other tasks, allowing a faster cycle of:  coding -> running -> feedback -> re/architecting.  That is the essence of Agile and [[wiki:XtremeProgramming|eXtreme Programming]], by the way.  It will accelerate your progress towards the "insanely great".
+
+Well architected code saves 100 log<sub>2</sub> (unarchitected)LOC.  That's a huge savings.  The Gospel will help you achieve that, but ultimately you'll need this project, PositionOS, to see those results.  Do you understand?  Apps will take 10k of memory instead of 10M.
 
 === Power Up ===
 
