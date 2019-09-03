@@ -1,3 +1,3 @@
 OS architecture deals with how the software engineer will manage resources of the hardware and how they will present them to the user.
 
-There is no traditional compiler in the OS.  The [[Prime|language]] is [[komogorov quotient|perfected]] to not need it.  Any other language would be both superfluous and a distraction.  The OS compiles objects as needed and caches them (much like Python) so it won't waste effort on later runs.  Any changes to the object forces a recompile.
+There is no traditional compiler in the OS.  The [[Prime|language]] is [[kolmogorov quotient|perfected]] to not need it.  Any other language would be both superfluous and a distraction.  The OS compiles objects as needed and caches them (much like Python) so it won't waste effort on later runs.  Any changes to the object forces a recompile.
