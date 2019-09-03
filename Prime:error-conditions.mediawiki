@@ -1,3 +1,5 @@
+[[Prime]] computer language.
+
 Error categories:
 *Meta errors "problems from above" (memory unavailable), 
 *System errors or "problems from below" (integer overflow)
