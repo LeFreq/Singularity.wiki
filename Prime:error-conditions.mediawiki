@@ -8,5 +8,5 @@ Error categories:
 
 Because objects are limited in scope, there are only a few object error conditions to note:
 *Object initialization failure ("disk busy")
-*Pull data failure ("source had no data")
-*Push data failure ("couldn't write to device")
+*Pull data << failure ("source had no data")
+*Push data >> failure ("couldn't write to device")
