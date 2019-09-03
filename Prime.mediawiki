@@ -7,3 +7,5 @@ A graph could hold the current state of executions.  Each object or process is a
 XXXconsider: So rather than deal with a buffer in hardware, each object could have a buffer of, say, 4 words.  Objects that are higher up the change have access to theirs plus all other lower down to stash data.
 
 FUTURE:  If the action value of a node is negative, it is in a pull state and will query a hardware element for state data.
+
+See [[error conditions]].
