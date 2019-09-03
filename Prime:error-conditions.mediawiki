@@ -1,0 +1,10 @@
+Error categories:
+*Meta errors "problems from above" (memory unavailable), 
+*System errors or "problems from below" (integer overflow)
+*Object errors (see below)
+*User errors (input errors: "input out-of-range")
+
+Because objects are limited in scope, there are only a few object error conditions to note:
+*Object initialization failure ("disk busy")
+*Pull data failure ("source had no data")
+*Push data failure ("couldn't write to device")
