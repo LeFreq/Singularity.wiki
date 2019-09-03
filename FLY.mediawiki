@@ -6,7 +6,7 @@ A NETWORK is a graph of nodes and edges connected in some non-arbitrary way in o
 
 An open edge (connected to only one node rather than two) is either a SOURCE or a SINK.  If a series inside a "" or a () is not the same type as the others, a "non-homogeneous list" error is thrown and processing stopped.
 
-FLY allows queuing of multiple inputs of the same type using a comma-separated list inside () symbols or a non-comma separated list inside "" symbols.  Similarly, outputs can be given these forms and pushed out.  Meta-objects can use multiple inputs of ''different'' types.  This is encoded architectural wisdom from the Tao.
+FLY allows queuing of multiple inputs of the same type using a comma-separated list inside () symbols or a non-comma separated list inside "" symbols.  Similarly, outputs can be given these forms and pushed out.  Meta-objects can use multiple inputs of ''different'' types.  This is encoded architectural wisdom from the Tao into your computer language (see also the project JusticeLeague/wiki/Jedi).
 
 If all inputs of a processing node are subject to the same operation, then multiple inputs can be combined, such that a series of integers inside a () can be summed as if part of a multiple-input source on a node.
 
