@@ -9,5 +9,31 @@ XXXconsider: So rather than deal with a buffer in hardware, each object could ha
 FUTURE:  If the action value of a node is negative, it is in a pull state and will query a hardware element for state data.
 
 Most keywords are replaced with symbols to make the user code the object of understanding.  In fact, there is only one keyword:  while.  This, too, could be replaced in the future with curly braces to identify a looping block.
+----
+Prime syntax
 
+function_name:
+     statement1, related_statement2, [...],
+     statement3
+     asynchronous_statement // statements separated by commas are assumed to be executed sequentially, the prior line has no comma, ergo this statement is independent in execution of the others.
+
+&"one-line object docstring description"
+object_name:
+    ([[init_parameter1=default]][[, ...]]):  //init method
+        @.attribute=  ; could have anonymous 4-word attributes here?
+    operator>>(): ;
+    operator<<(): ;
+    operator?(): return_value_upon_success/ ;  // leaving no space between the exclusive operator means:  we don't expect any other result
+//empty line enforces object separation, though not strictly necessary.
+
+["this", "is", "an", "ordered", "container"]
+{"This", "not", "is", "container", "ordered"}
+
+----
+
+
+
+    
+    
+     
 See [[Prime:error conditions]].
