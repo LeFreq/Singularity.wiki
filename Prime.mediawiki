@@ -8,4 +8,6 @@ XXXconsider: So rather than deal with a buffer in hardware, each object could ha
 
 FUTURE:  If the action value of a node is negative, it is in a pull state and will query a hardware element for state data.
 
+Most keywords are replaced with symbols to make the user code the object of understanding.  In fact, there is only one keyword:  while.  This, too, could be replaced in the future with curly braces to identify a looping block.
+
 See [[Prime:error conditions]].
