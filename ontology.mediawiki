@@ -1,0 +1,6 @@
+An ontology is a relationship to the world.  Most OOP heirarchies are ad hoc and not epistemologically sound nor metaphysically complete, hence the need to constantly tear-down when used in other contexts due to this:  '''they were never quite right to begin with'''.
+
+So, how does one form an "epistemologically sound and metaphysically complete" system?  Welcome, [[Samurai Jack|programmer]].  Come sit by the fire and meditate.
+
+
+
