@@ -6,9 +6,9 @@ Few know that Samurai Jack was an elite coder.
 
 Samurai Jack was SO good, he once turned a O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes".  ("Will the simulated ball go into the simulated basket?")
 
-:Translation: Four parameters to a function are as many as you'll EVER need to ANY programming problem.  With the possible exception of meta-programs, like writing a compiler, where the answer is five.  /* hardware interface programs also count, where (if you're breaking down bit-values with their own names) you might need as many as your wordsize.*/
+:Translation: Four parameters to a function are as many as you'll EVER need to ANY programming problem -- with the possible exception of meta-programs, like writing a compiler, where the answer is five.  /* hardware interface programs also count, where (if you're breaking down bit-values with their own names) you might need as many as your wordsize.*/
 
-It is said that he was so good, he once transformed a whole OS and applications into a single ~200K executable, because "you didn't need to do all of that other stuff" and "everything can be distilled into its essence".  
+It is said that he was so good, he once transformed a whole OS and applications into a single ~100K executable, because "you didn't need to do all of that other stuff" and "everything can be distilled into its essence".  
 
 :Translation:  The nature of data is interconnected.  All data, apart from pseudo-random numbers ("logical chaos"), is related to the real world, so he defined a unified epistemological model and applied everything in the world to it.  Three dimensions of visualization was all that it took.
 
