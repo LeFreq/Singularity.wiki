@@ -15,3 +15,7 @@ A hash on each object name.
 Something like
 
 If we were storing naked data, we could use something like: LEFT$(name, 4) + XXXPOS$(name, LEN(name),XXX two more characters or so  + RIGHT$(name, 1).  But we can hand this problem off to another object that stores the data, perhaps in an encrypted form, perhaps on a linear device, perhaps on a random-access device.
+
+Hash domains for different sizes of object/files, since we know the size we can use that data to gain extra powers.  These domains allow contiguous storage of objects without collisions for large files/objects.
+
+Objects might store, as metadata, their Harddrive address.
