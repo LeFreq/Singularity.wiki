@@ -30,8 +30,9 @@ object_name:
 {"This", "not", "is", "container", "ordered"}
 
 ----
-
-
+Format for accessing hardware.  Hardware devices in all-caps.
+* AudioFile << HDD1
+* AudioFile >> SPEAKER0
 
     
     
