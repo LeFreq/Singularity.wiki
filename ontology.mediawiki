@@ -2,10 +2,10 @@ An ontology is a relationship to the world.  Most OOP heirarchies are ad hoc and
 
 So, how does one form an "epistemologically sound and metaphysically complete" system?  Welcome, [[Samurai Jack|programmer]].  Come sit by the fire and listen.
 
-Firstly, one must know the nature of data (the first-fold truth).  Secondly, one must know that all data relates to other data (the secondfold truth).  Thirdly, one must understand that everything has a perfect place in the universe, where it can acquiesce and call itself "home" -- otherwise it would be dead or non-existent.  
+#One must know the nature of data (the first-fold truth).  
+#One must know that all data relates to other data (the secondfold truth).  
+#One must understand that everything has a perfect place in the universe, where it can acquiesce and call itself "home" -- otherwise it would be dead or non-existent (the third-fold truth).
 
-Meditate on this.  Then, you will be ready for the [[Rule of Four|fourth-fold truth]].  The link is not this truth.
-
-
+Meditate on this.  Then, you will be ready for the [[Rule of Four|fourth-fold truth]].  
 
 
