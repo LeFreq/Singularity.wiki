@@ -5,4 +5,6 @@ EXtreme programming is a methodology of approaching software development.  It is
 # '''Test Driven Development''':  rapid usability by getting tests to run.
 # '''Refactor Mercilessly''':  redesigning the codebase until its architecture is a perfect reflection of the problem domain
 
+The result of this methodology is a rapid feedback loop of ideas >> tests >> results >> new ideas to drive the development process forward.
+
 This project is a result of this:  every structure was refactored until it could hold the ''world's'' data.  The result was the [[GOOP|Gospel of Object-Oriented Programming]].
