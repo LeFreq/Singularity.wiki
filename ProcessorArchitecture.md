@@ -5,6 +5,9 @@ Hardware should offload tasks to other processors
 * FPU:  optional floating point
 * UPU:  User I/O processing unit
 
+Words should have 4-bit flags to identify the TYPE of word:  mixed data/ins, int, object identifier, pointer, 
+
+
 Since energy consumption and processing efficiency are 
 
 RISC architecture consisting of the minimal instructions for general-purpose computation.  A second-level set of instructions that utilize these for higher-level computation, and probably a third set or fourth.
