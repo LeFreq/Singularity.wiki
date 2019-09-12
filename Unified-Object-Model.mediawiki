@@ -1,4 +1,4 @@
-A unified object model is a model to relate all objects to each other.  Instead of a forest of unrelated objects, you have a complete [[ontology]] starting at some abstract or data object.  A complete enough ontology would make a cybernetic organism (cyborg):  a set of interconnected parts that include input (the senses), output (voice and motor), processing (the brain/body), and object security (immune system).
+A unified object model is a model to relate all objects to each other.  Instead of a forest of unrelated objects, you have a complete [[ontology]] starting at some abstract or simple object.  A complete enough ontology would make a cybernetic organism (cyborg):  a set of interconnected parts that include input (the senses), output (voice and motor), processing (the brain/body), and object security (immune system).
 
 Python, for example, has an abstracted "object" object.  But for us, it needs to have a bit more form to be usable.  Just like the atom had to have the different elements to make chemistry.  It is exactly like that.
 
