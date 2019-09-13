@@ -1,0 +1,1 @@
+Biomimicry is the utilizing of biological analogs in man-made processes.  One does this to borrow some of the epic solutions that Nature has derived/evolved.
