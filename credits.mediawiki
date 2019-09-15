@@ -4,5 +4,11 @@ Proper credit for ideas presenting in this project:
 * Niklaus Wirth (modular programming)
 * Bjarne Stroustrup (inheritance, encapsulation)
 * Guido van Rossum (Python)
+* PLU Computer Center (VMS, Unix)
+* DECUS for conferences
+* Joe Marek, former boss and Director in the Computer Center
+* Chris Sanders, former boss and Director of Software Services and DB admin
 * MIT (Athena environment)
-
+* loads of tech articles on hardware (computer shopper, comp conferences,...) 
+* book writers on systems administration
+* Microsoft (DOS)
