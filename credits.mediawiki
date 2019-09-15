@@ -1,0 +1,8 @@
+Proper credit for ideas presenting in this project:
+
+* Pacific Lutheran University (undergrad B.S. Computer Engineering), with a nod to Moshe Rosenfeld OS instructor
+* Niklaus Wirth (modular programming)
+* Bjarne Stroustrup (inheritance, encapsulation)
+* Guido van Rossum (Python)
+* MIT (Athena environment)
+
