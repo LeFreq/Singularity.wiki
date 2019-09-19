@@ -1,0 +1,10 @@
+Different color should signify different things.  Colors should be separated into axiis.  The standard RYB axiis provides 3, and then black/white to differentiate local vs. general studies???
+
+*Red: Theory vs. Application
+*Blue: History vs. Biography
+*Green: Earth vs. Civilization
+*Black/White: World (white) vs. Local (black)
+
+From these, one can start to name and catalog all colors for whatever level of topical specificity.
+
+Information science.
