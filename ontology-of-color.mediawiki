@@ -7,5 +7,7 @@ Different color should signify different things.  Colors should be separated int
 
 From these, one can start to name and catalog all colors for whatever level of topical specificity one wants.  In between these, are particular databases or datasets (like botany data from the study of blueberry reproduction).  This forms 8 dimension to the data. Then, there's usage data: how many people have looked/edited the data.  This forms probably another 4.     
 
+Colors form the root keyword as explained in [[data environment]].
+
 XXXAll these topics form a data cloud with probably 20 dimensionsXXX
 Information science.
