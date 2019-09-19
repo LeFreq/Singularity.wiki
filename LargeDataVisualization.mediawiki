@@ -1,7 +1,7 @@
 So, to solve large data visualization, one has to conquer:
-* [[ontology|ontology schema]]
+* [[ontology|ontology schema]] to categorize your [[epistemology|knowledge and data]].
 * [[3D VISUALIZATION MODEL|visualization]] of [[data environment|several dimensions]] (beyond 3)
-* [[UnifiedObjectModel|object schema]]
+* [[UnifiedObjectModel|object schema]] to turn your data into a visualization or [[applications|relevant app]].
 * hardware architecture to hold the data efficiently (mostly completed)
 
 That's 3 large projects that this project has mostly solved.  Check the links, otherwise see also [[data environment]].
