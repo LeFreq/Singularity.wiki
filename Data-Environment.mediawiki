@@ -4,10 +4,10 @@ There are 10 commands for the operating system and probably 10 for the [[CyberSp
 
 There are only 8+2 commands to the OS prompt:  
 *RESTART (something akin to that), 
-*EDIT(&), 
-*RUN(1/), 
-*TEST(!), 
-*HELP(?), 
+*EDIT (&),  
+*RUN (1/), 
+*TEST (!), 
+*HELP (?), 
 *DIR($), 
 *CLONE(%), 
 *MSG(@), 
@@ -15,8 +15,9 @@ There are only 8+2 commands to the OS prompt:
 *SET (#) (NAME, HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), DIR (who can list the objects on your machine), CLONE (what to do if someone wants to clone your objects, like add GROUP),  TEST (who can test your objects)), and DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
 
 8+2 for the I/O environment:
-* 4 to set current search or operating parameters
-* 4 to navigate
+* 4 to set current search ("supra" or root keyword selecting the 3d window to the data 
+(or [[epistemology:color]]), two constraints, one "super" (or active) keyword) or operating parameters
+* 4 to navigate (3 dimensions, plus select ("click"))
 * select
 * return to prompt
 
