@@ -1,10 +1,10 @@
-What are applications in SingularityOS?  If [[EverythingIsAnObject]], then all apps are objects.  But all objects are also apps, so we have a cool little system of making sure every useful thing we can do has a NAME, making it re-usable and self-documenting.
+What are applications in [[Singularity]]OS?  If [[EverythingIsAnObject]], then all apps are objects.  But all objects are also apps, so we have a cool little system of making sure every useful thing we can do has a NAME, making it re-usable and self-documenting.
 
 First, sharply dilineate between data ''from the [[USERS|user]]'s perspective'' and the applications that will host, process, store, and share that data.  This latter is built up out of [[OBJECTS]].
 
 Object primitives for I/O can be dilineated between data for the user and meta-data for the user.
 
-SingularityOS, by design, does not dictate the method of communication to the user.  That is, a graphical windowing display is not assumed.  The object administrators can build complete text-only systems (that say fit in 1Mb) or elaborate graphical windowing systems.  
+[[Singularity]]OS, by design, does not dictate the method of communication to the user.  That is, a graphical windowing display is not assumed.  The object administrators can build complete text-only systems (that say fit in 1Mb) or elaborate graphical windowing systems.  
 
 For the sake of easier re-use, on-screen application objects can be inspected to identify the Object in use.  This inspection goes as deep as the user desires:  there are no proprietary applications.
 
