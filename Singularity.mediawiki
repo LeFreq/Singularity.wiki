@@ -1,6 +1,6 @@
 Singularity was the original title for this project: to unify all OS objectives into one single system.  That is think about the primary ways OSs are needed, make an OS for it, and specialty systems can be saved for others.
 
-Such a system would necessarily have a [[Unified Object Model]], [[3D DATA VISUALIZATION]], and a [[Killer User Interface]].
+Such a system would necessarily have a [[UnifiedObjectModel]], [[3D VISUALIZATION MODEL]], and a [[Killer User Interface]].
 
 Its name was traded for the present name due to concerns of trademark infringements with Microsfot.
 
