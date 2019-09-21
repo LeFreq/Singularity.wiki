@@ -1,3 +1,5 @@
+Note:  most of the ideas below have been scrapped.
+
 I conject that all commands in unix can and ''should'' be done in a [[Rule of Four]] fashion.  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
 
 One could consider trying to find a linguistic partitioning for each of these groups (verbs, nouns, adverbs? prepositions?, …)
@@ -38,3 +40,7 @@ Metaprocessing commands:
 * push/pop stack "]"= push, "[" = pop
 
 With these primitives, one can imagine very powerful abilities in simple commands like connecting a user to another process or hardware device.  Connecting to a remote terminal.  Processing log files.  I can hardly imagine all of it.
+---
+Unix attempts to approach the ideals utilized in PositionOS, but fails to achieve them due to the dominance of compiled applications.  User-editable text files are the best offered, yet without a unifying [[DATA ARCHITECTURE| architecture]] fall short of being universal.  
+
+Further, the dominance of apps, makes re-useability or adaptability unavailable in most cases, except by dedicated and specially-skilled users.
