@@ -12,6 +12,10 @@ Objects can be initialized to save time at object creation.  An object sent to t
 
 Some object don't need run?  Like a lock object to protect the contents of the object.
 
+==Polymorophism ==
+
+Polymorphism works like this.  Each object accepts one type, but big objects are composed of several smaller objects, so that the bigger object can delegate different inputs (>>) to its respective components (a switch/case type sieve).
+
 == Structure ==
 
 Objects have four functions and a single storage attribute (that could be a single, long string, for example for the text of Shakespeare)
