@@ -8,7 +8,7 @@ To see the OS as a meta-order of language itself.  What is the atomic unit of st
 
 ==Inheritance==
 
-Objects can be initialized to save time at object creation.  A String can be passed to a Book, to hold it`s contents.  Getstate returns the title of the book.  A set of functions can be surrounding the contents to encrypt, lock (so can't be written to).  Such a Book object, when run, outputs it's contents.
+Objects can be initialized to save time at object creation.  An object sent to the initializer should be nearly as complex as the object itself, as a general rule -- something that the object might have created, for example.  So a MP3Viewer object is. initialized. with an MP3Data object.  A String can be passed to a Book, to hold it`s contents.  Getstate returns the title of the book.  A set of functions can be surrounding the contents to encrypt, lock (so can't be written to).  Such a Book object, when run, outputs it's contents.
 
 Some object don't need run?  Like a lock object to protect the contents of the object.
 
