@@ -21,14 +21,17 @@ function_name:
 object_name:
     ([[init_parameter1=default]][[, ...]]):  //init method
         @.attribute=  ; could have anonymous 4-word attributes here?
-    operator>>(): ;
-    operator<<(): ;
-    operator?(): return_value_upon_success/ ;  // leaving no space between the exclusive operator means:  we don't expect any other result
+    >>: ;
+    <<: ;
+    ?: return_value_upon_success/ ;  // leaving no space between the exclusive operator means:  we don't expect any other result
 //empty line enforces object separation, though not strictly necessary.
 
 ["this", "is", "an", "ordered", "container"]
 {"This", "not", "is", "container", "ordered"}
 
+Inherited objects append parameters of subobjects to superobject in order of inclusion.
+
+Must think about function objects (verbs) vs. storage objects (nouns?)
 ----
 Format for accessing hardware.  Hardware devices in all-caps.
 * AudioFile << HDD1
