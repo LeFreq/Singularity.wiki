@@ -6,6 +6,8 @@ This model borrows from biology ([[biomimicry]]) and how multi-cellular, coopera
 
 To see the OS as a meta-order of language itself.  What is the atomic unit of storage and Although all expressions are composed of objects, like English, some "words" are verb objects and some nouns.  So that a text of a book, a video file, and so forth will be noun/data objects
 
+Types all have an identifier for parsing to subobjects.  A 128 bit identifier would allow enzyme-type identification if the object didn't know how to process an object.??? Why wouldn't it know?  Because structs don't have meta-data?
+
 ==Inheritance==
 
 Objects can be '''initialized''' with a struct-type object (akin to a file) to save time at object creation.  An object sent to the initializer should be nearly as complex as the object itself, as a general rule -- something that the object might have created, for example.  So a MP3Viewer object is. initialized. with an MP3Data object.  The initializer of that object, deconstructs the data into simpler data which is used in the initializer of the sub-object.   These should be automaticable, so that the noun-type struct has substructs, while the verb-type function switch/cases to subfunctions. 
