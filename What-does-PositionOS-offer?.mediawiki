@@ -8,6 +8,8 @@ The visualization allows viewing shared groups of affinity that one has permissi
 
 It invents a language called [[FLY]] that simplifies the approach to both the computer hardware and the user, using the sophistication of the graph and flow networks which allow multiple, simultaneous points of execution.
 
+As for built-in apps, see [[RESOURCES]].
+
 
 
   
