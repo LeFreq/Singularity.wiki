@@ -6,3 +6,6 @@ There should be a host of resources kept with the OS that can be useful for vari
 * a game of some kind
 * 32-channel demux for hardware enthusiasts
 * a digital audio waveform shaper and additizer for digital audio synthesis
+* large number calculator with scientfic functions and grapher
+* simple document notepad
+* financial bookkeeper
