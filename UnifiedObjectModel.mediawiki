@@ -10,7 +10,9 @@ Types all have an identifier for parsing to subobjects.  A 128 bit identifier wo
 
 ==Inheritance==
 
-Objects can be '''initialized''' with a struct-type object (akin to a file) to save time at object creation.  An object sent to the initializer should be nearly as complex as the object itself, as a general rule -- something that the object might have created, for example.  So a MP3Viewer object is. initialized. with an MP3Data object.  The initializer of that object, deconstructs the data into simpler data which is used in the initializer of the sub-object.   These should be automaticable, so that the noun-type struct has substructs, while the verb-type function switch/cases to subfunctions. 
+Objects can be '''initialized''' with a struct-type (or noun) object (like a file) to save time at object creation.  An object sent to the initializer should be nearly as complex as the object itself, as a general rule -- something that the object might have created, for example.  So a MP3Viewer object is. initialized. with an MP3Data object.  The initializer of that object, deconstructs the data into simpler data which is used in the initializer of the sub-object.   These should be automaticable, so that the noun-type struct has substructs, while the verb-type function switch/cases to subfunctions. 
+
+An application is a '''sentence''', composed of a subject-verb-object("User writes letter").
  STUB
 In Python, a dict containing type:object key:value pairs for delegation.
 
