@@ -2,7 +2,7 @@ Systems architecture is architecting a system to not only provide general purpos
 
 Good architecture reduces the complexity and size of your code base, partly by simply moving oft-used functions to the Operating System.   Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom in your architecture.  The formula is:
 
-Finished LOC = 100 log2([[LOC]]) (the equation is not recursive:  you cannot refactor endlessly)
+Finished LOC = 100 log2([[LOC]]) (the equation is not recursive:  you cannot refactor endlessly)<sup>**</sup>
 
 The reasoning of the equation is that you can roughly divide your monolithic code in '''two''' until you get to the cognitive structures which created it in the first place.  Engineers approach the problem from the other direction, but architects approach from the top.  Cognitive structures like a data table to hold records of a consistent form, a Rational object to hold precise numbers, a query language using NLP, etc. -- these high-level ideas are re-useable and can be placed outside the application in the larger data ecosystem.
 
@@ -19,6 +19,7 @@ Here's another piece of architecting wisdom.  There is no function or object whi
 Lastly, ''most'' code uses re-useable constructs -- that is what the formula above is about.  The estimated amount is about 50% of your code.  Most mathematical formula, for example, relates to something in the real world, allowing generalization of functions that might be embedded in your own.
 ----
 (*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC), because you go deeper to the core.
+(**) The simplicity of that equation might be misleading:  it is a revolution for Computer Science in itself.
 
 
 
