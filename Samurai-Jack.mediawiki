@@ -16,6 +16,6 @@ Once he transformed a hardware fault into a simple software fix.
 
 :Translation:  Sometimes you can *simulate* reality to solve a problem.
 
-When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
+When he was asked to create a data-sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
 
 :Translation:  The world is still looking to understand how it works.  ''...but workses it does....'' 
