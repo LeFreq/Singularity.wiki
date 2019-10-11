@@ -19,10 +19,3 @@ Once he transformed a hardware fault into a simple software fix.
 When he was asked to create a data sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
 
 :Translation:  The world is still looking to understand how it works.  ''...but workses it does....'' 
-
-/*Edit: See SingularityOS project here at github.*/
-
-That all I(who?) can get out for now about the myth and the legend.  Seriously, we are wasting a lot of time in this world.
-
-
-:Who wrote this?  This is me or my humor... WTF?  
