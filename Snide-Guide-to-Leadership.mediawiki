@@ -36,8 +36,8 @@ Now that you know the enemy and know the allies, there are four directions which
 The jewels are formed by two contradictory forces in tension.  You have to choose when to utilize each and learn as you go.  This is what will make you a leader.  The two contradictory forces are the ''walls'' of your crucible.  Take care not to limit yourself ''nor'' overextend yourself -- a delicate balance called "being aware".
 
 *'''Purity-of-Purpose''':  Your Personal Accomplishments vs. Making Community Successes
-*'''Decision-Maker''':  Being Decisive vs. Keeping Attentive
-*'''Delegator''':  Pushing the River vs. Going with the Flow
+*'''Decision-Maker''':  Being Decisive vs. Keeping Attentive 
+*'''Delegator''':  Pushing the River vs. Going with the Flow   (?)
 *'''Knowledge-Assembler''':  Data Drilling Precision vs. Avoiding Extraneous Noise
 
 A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you.  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one presents new challenges and opportunities.
