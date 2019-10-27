@@ -40,7 +40,7 @@ The jewels are formed by two contradictory forces in tension.  You have to choos
 *'''Delegator''':  Pushing the River vs. Going with the Flow
 *'''Knowledge-Assembler''':  Data Drilling Precision vs. Avoiding Extraneous Noise
 
-A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you.  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one present new challenges and opportunities.
+A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you.  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one presents new challenges and opportunities.
 
 Respective to the four directions above, you will master:
 *'''[[power|POWER]]''', rather than being vain or weak-willed, 
