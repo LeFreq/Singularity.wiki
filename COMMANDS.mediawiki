@@ -6,7 +6,7 @@ Definitions:
 Applications can be written with very high level concepts. 
 
 Commands:
- There are only 8+2 commands to the OS:  
+There are only 8+2 commands to the OS:  
 *'''EDIT'''(&):  Change on object's code
 *'''RUN'''(1/):  Run an object
 *'''TEST'''(!):  Test the doctests within an object
@@ -25,13 +25,13 @@ Commands:
 **DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
 
 What should these commands return?  
-*RUN -- nothing but a write to a log with the success value (if debug is true).  
-*EDIT:  An object with the new code. 
-*TEST:  How many successes and failures.
-*GROUP:  What nodes declines the group
-*MSG:  nothing
-*SET:  "Done." or ERROR result ("Name already on network").
-*HELP:  Outputs the knowledge of the object.
+*'''RUN''': nothing but a write to a log with the success value (if debug is true).  
+*'''EDIT''':  An object with the new code. 
+*'''TEST''':  How many successes and failures.
+*'''GROUP''':  What nodes declines the group
+*'''MSG''':  nothing, unless network not available
+*'''SET''':  "Done." or ERROR result ("Name already on network").
+*'''HELP''':  Outputs the knowledge of the object.
 
 a list of allows and declines?  Friends, foes.  But there are at least two dimensions of this.  Even friends may not get access to everything.  Everyone else:  ask.
 
