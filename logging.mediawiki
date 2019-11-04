@@ -4,5 +4,5 @@ Five logging levels:
 *INFO: "Application started."
 *WARN: "Data reads past warn amount."
 *ERRR: "Data write check produced error."
-*FATL: "Printer on fire."
+*FATL: Creates shutdown event:  "Printer on fire." 
 
