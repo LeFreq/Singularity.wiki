@@ -1,0 +1,8 @@
+Five logging levels:
+
+*DBUG
+*INFO
+*WARN
+*ERRR
+*FATL
+
