@@ -1,8 +1,8 @@
 Five logging levels:
 
-*DBUG
-*INFO
-*WARN
-*ERRR
-*FATL
+*DBUG: "Variable = "EXIT"."
+*INFO: "Application started."
+*WARN: "Data reads past warn amount."
+*ERRR: "Data write check produced error."
+*FATL: "Printer on fire."
 
