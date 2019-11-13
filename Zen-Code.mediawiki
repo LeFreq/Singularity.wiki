@@ -42,7 +42,7 @@ After many decades of wrestling with these enemies in the field, some powerful a
 Being somewhat independent of your personal thoughts, the allies are "crucibles" -- they exist in a complex contradiction that YOU as the programmer must resolve.  They are [[wikipedia:koans|koans]].  There is no set of rules in this terrain because you'll be forging the path yourself, with each problem.  But this is how you earn the title.  Meditate on them.
 
 #'''NameFu'''         ::        [[ClotheYourData]] <==> [[LeaveItNaked]]
-#'''LogicNinja'''    ::  [[DocumentingCode]] <==> [[Brevity]]|
+#'''LogicNinja'''    ::  [[CodeCorrectness]] <==> [[CodeCompactness]]
 #'''ModularityDojo''' :: [[ZeroSuperfluousNames]] <==> [[SeparabilityOfDomains]]
 #'''[[Wikipedia:Tears_in_rain_monologue|AikidoGate]]''' :: [[LessenMemoryFootprint|SaveMemory]] <==> [[MinimizeWork|MinimizeProcessing]].
 
