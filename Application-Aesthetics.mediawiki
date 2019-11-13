@@ -1,19 +1,40 @@
-Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?
+On [[Zen Code]], there are 8 crucibles which encode all of the aesthetics of the computer, they can be applied to the application, just as much as the code in which you write.  
 
-This page is about how to make your applications conform to a certain look and feel so that people feel familiar with your application, and don't tread into personal territory of the application programmer's personality.
+Unspoken in Zen Code, is the hidden aesthetic of '''uniformity''':  your application is being consistent as possible so the user doesn't have to decode idiosyncrasies.  To this end, applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.  So, for example, that you can send a file to your app using the >> operator.  It will also respond to getstate requests from the outer OS.
 
-Personality has it's place, but when you're seeking integration with the corpus of all other code/apps, there is a certain convergence of aesthetic that can be gained.
+=== LogicNinja ===  
+
+Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?  Just tell them.  I file this one under [[TightCoupling]]:  you are keeping your app close to the machine, while the user stays close to the data.
 
 Instead of:
 * Play again Y/n?
 * What is your name?
 
 Use something like:
-* Press ENTER to play again or Q to quit.  (Variant:  (Q)uit or ENTER to replay.)
+* Press ENTER to play again or Q to quit. 
 * Enter NAME:
 
-Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
+[[Brevity]] is another side of this aesthetic and crucible.  Computers have limited memory and CPU resources, so you have to argue with yourself about how much to say.  Why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb the user down to everything.
 
-Applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.
+This page is about how to make your applications conform to a certain look and feel so that people feel familiar with your application, and don't tread into personal territory of the application programmer's personality.
+
+Personality has it's place, but when you're seeking integration with the corpus of all other code/apps, there is a certain convergence of aesthetic that can be gained.
+
+=== NameFu ===
+
+Application names should be clear about what they do.  [[ClotheYourData]] says to try to give it the best look you can that tells you as much as you can without getting gaudy.  This is a special art.
+
+
+=== ModularityDojo ===
+[[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3DIMENSIONALVISUATION]] model and conform to existing color codes by Library of Congress or TAG ontologies.
+
+You application is composed of data from the computer's point of view, yet this is vastly different ''ontologically'' from the data that the user is making with your app.  Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
+
+
+=== AikidoGate ===
+
+The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own.
+
+[[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states, but each object can be given a pixel or character cell that shows entry into its object code.
 
 Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
