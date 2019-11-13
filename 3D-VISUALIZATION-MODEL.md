@@ -18,6 +18,7 @@ Notes on the visualization:
 * Each sphere may contain other '''sub-objects''' or spheres (its "organs" gained via inheritance) (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
 * '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
+*sphere shouldn't be labeled, per se -- let the user remember how to find things in the search space by it's visual signature relative to other objects.  Users can "mark" objects they like with their own color -- that's better than any label getting in the way.
 
 Questions remaining:  do we capitulate and allow data to be organized separately from objects?
 ----
