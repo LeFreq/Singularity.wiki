@@ -13,7 +13,7 @@ Instead of:
 * What is your name?
 
 Use something like:
-* Press ENTER to play again or Q to quit. 
+* Press ENTER to replay or Q to quit. 
 * Enter NAME:
 
 [[Brevity]] is another side of this aesthetic and crucible.  Computers have limited memory and CPU resources, so you have to argue with yourself about how much to say.  Why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb the user down to everything.
