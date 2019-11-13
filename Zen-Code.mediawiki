@@ -54,7 +54,7 @@ Those who put faith in abstractions have confused the path.  So let's get this s
 
 Also, don't lose sight of the fact that there aren't really any 1s and 0s running around in the machine.  Those are just helpful abstractions to develop consistent behaviors that can be pushed into computation.  They could have been made by red and blue lights -- whatever qualities pass the tests: disting'''0'''ishab'''1'''e, trans'''f(x)'''rmable, '''>'''passable'''>''', and '''STOR'''able -- the same things needed for defining a Turing Machine.  For ''our'' general-purpose computer, we need one more thing:  rep'''eee'''atable -- like a billions times.
 
-The major tools for writing your ''program'' are '''[[Divide]]''', '''[[Conquer]]''', '''[[Encapsulate]]''', and '''[[Optimize]]'''.  The word "conquer" should be considered in the sense of "ratiocination": the application of ''exact'' logic.  Apart from your programming environment (which should be a reflection of your relationship with these), there is nothing more.  Take the cross-product of each combination, and you have the complete toolkit (e.g. Divide x Optimize = Profiling). 
+The major tools for writing your ''program'' are '''[[Divide]]''', '''[[Conquer]]''', '''[[Encapsulate]]''', and '''[[Minimize]]'''.  The word "conquer" should be considered in the sense of "ratiocination": the application of ''exact'' logic.  Apart from your programming environment (which should be a reflection of your relationship with these), there is nothing more.  Take the cross-product of each combination, and you have the complete toolkit (e.g. Divide x Optimize = Profiling). 
 
 === The Outer Process ===
 
