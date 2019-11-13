@@ -74,7 +74,7 @@ Do you even know your problem domain to start tackling it, though?  This is wher
 
 With '''Encapsulate''', you're synthesizing lower-level commands and expressions into higher-level ''abstractions'' to make a ''referable concept''.  Each ''function'', ''routine'', ''class'', and ''object'', for example, presumably represents a solution and higher-order abstraction compared to what came before.  Most domains are complicated and in order to architect your code well, you need to learn how to see it from 100mi high.  This arena has rather peaked with the [[wiki:ObjectOrientedProgramming|ObjectOrientedProgramming]] paradigm, but the covert purpose of this manual is to [[Gospel of Object Oriented Programming|get beyond their plateau]].  The basic idea is eliminating duplication of code and move it to a single [[ClotheYourData|named]] object for their common purpose -- ''unless'' it is ''semantically'' separate.
 
-'''Optimize''' was also always there, but it went as a generally-unspoken value among the masters.  With high-level languages and web programming, optimization seems to have gone extinct, but it remains the sign of a genuine master.  In isolation, optimization is a false peak.  It is seductive because it's so concrete, so measurable.  But before you hone your code, hone the ''right'' code.  Are you conceiving of the problem correctly?  Learn [[Big O notation]]. 
+'''Minimize''' was also always there, but it went as a generally-unspoken value among the masters.  With high-level languages and web programming, optimization seems to have gone extinct, but it remains the sign of a genuine master.  In isolation, such optimization is a false peak.  It is seductive because it's so concrete, so measurable.  But before you hone your code, hone the ''right'' code.  Are you conceiving of the problem correctly?  Learn [[Big O notation]]. 
 
 But these four tools should be seen as mutual-aids and paired on two separate axiis.  Your program should be the circle that encloses them.  The four allies are related but stay on the outside "exerting the pressure".  Bonus credit if you find that the four allies and these four tools are related. 
 
@@ -86,7 +86,7 @@ The [[wiki:UnifiedDataModel|task]] of mastering the machine has been already sta
 
 Test-driven development with doctests is the [[TightCoupling|catalyst]] to glue these forces together.  It is both a security blanket ''and'' documentation for others and yourself.  That blanket is helpful because of the large disconnect between your code and it`s results.  By getting rid of any ambiguity, you can move on with other tasks, allowing a faster cycle of:  coding -> running -> feedback -> re/architecting.  That is the essence of Agile and [[wiki:XtremeProgramming|eXtreme Programming]], by the way.  It will accelerate your progress towards the "insanely great".
 
-Well architected code saves 100 log<sub>2</sub> (unarchitected)LOC.  That's a huge savings.  The Gospel will help you achieve that, but ultimately you'll need this project, PositionOS, to see those results.  Do you understand?  Apps will take 10k of memory instead of 10M.
+Well architected code saves 100 log<sub>2</sub> (unarchitected)LOC.  That's a huge savings.  The Gospel will help you achieve that, but ultimately you'll need this project, PositionOS, to see those results.  Do you understand the significance?  Apps will take 10k of memory instead of 10M as if you're on a DOS machine but you will be performing complexities equal to your windowed applications.
 
 === Power Up ===
 
