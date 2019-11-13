@@ -47,9 +47,12 @@ Mathematics uses domains, dimensionality, and number layout or concepts like "cl
 
 ''The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own.''
 
-[[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states, but each object can be given a pixel or character cell that shows entry into its object code.
+It's all data.  The app is processing kilobytes or more of data.  Your app is sending data to the user as a gateway from user to computer and vice versa, so make that data have meaning.  Like the perfectly chosen word, without wasting the user`s or the computer`s time.
 
-[[Minimize Memory]]
+[[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states (rotating wheels), but each object can be given a pixel or character cell that shows entry into its object code.  This allows the user to adapt their behavior to the app, to some degree
+
+[[Minimize Memory]] XXX less verbosity belongs here?  Functionality tends to gravitate towards its perfect form, yet words and prose tend to be imprinted into users brains, becoming territorial.  Words tend to be region-specific.  Focus all of your power on ONE word, like a brand logo.  Sometimes you have to make one up.  If you aren't a PhD, don't do this without talking to one.  They and poets have the leeway to make up words.
+
 ===Misc===
 
 Unspoken in Zen Code, is the hidden aesthetic of '''uniformity''':  your application is being consistent as possible so the user doesn't have to decode idiosyncrasies.  To this end, applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.  So, for example, that you can send a file to your app using the >> operator.  It will also respond to getstate requests from the outer OS.  While many OSs suggest conformity to a menu bar and other items.  This OS reduces it to the bare minimal data needed for the application to run and applies it ''fractally''.  
