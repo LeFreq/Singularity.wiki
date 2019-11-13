@@ -31,7 +31,7 @@ Application names should be clear about what they do.  [[ClotheYourData]] says t
 Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
 
 === ModularityDojo ===
-[[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3DIMENSIONALVISUATION]] model and conform to existing color codes by Library of Congress or TAG ontologies.
+[[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3D VISUALIZATION MODEL]] and conform to existing color codes by Library of Congress or TAG ontologies.
 
 You application is composed of data from the computer's point of view, yet this is vastly different ''ontologically'' from the data that the user is making with your app.  Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
 
