@@ -3,10 +3,10 @@ There is a single API for every object exercising three dimensions of interactio
 #Lateral, data-passing dimension:
 ## '''message flow''': send/receive; >>, <<
 ## '''identity''':  object NAME/get state (single word limit...?); CamelCase, ??Object or ?Object.
-#A high-level, control-flow dimension and syntax, which could possibly replace exception handling:
+#A high-level, control-flow dimension and syntax, which could possibly replace exception handling, going up and down:
 ## '''swear''':  tells environment that result will be within expectations
 ## '''implore''':  checks all inputs against object/method constraints (can be turned off when trust builds from application)
-#A low-level accessibility dimension:
+#A low-level system-control dimension:
 ## run (or call): '''1''', or '''RUN'''
 ##clone object:  '''%'''
 
