@@ -20,3 +20,8 @@ SOS HelloWorld(KeybIn,):
         
 ScreenSupervisor():
   operator <<(
+
+
+----
+See also:
+* [[Application Aesthetics]]
