@@ -9,7 +9,7 @@ Instead of:
 * What is your name?
 
 Use something like:
-* Press ENTER to play again or Q to quit.
+* Press ENTER to play again or Q to quit.  (Variant:  (Q)uit or ENTER to replay.)
 * Enter NAME:
 
 Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
