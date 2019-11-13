@@ -20,7 +20,7 @@ Use something like:
 
 [[Brevity]] is another side of this aesthetic and crucible.  
 
-''Computers have limited memory and CPU resources, so  why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb the user down to everything.''
+''Computers have limited memory and CPU resources, so  why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb themselves down to the user on everything.''
 
 This page is about how to make your applications conform to a certain look and feel so that people feel familiar with your application, and don't tread into personal territory of the application programmer's personality.
 
@@ -32,7 +32,9 @@ Application names should be clear about what they do.  [[ClotheYourData]] says t
 
 [[LeaveItNaked]] If you have data to display, do it, but don't glamorize it by adding excessive noise.
 
-''Computers like order.  Humans like simplicity, yet don't like losing control.  There should be hints that there is more under the covers that cannot be rendered.''  Apple computer tried the experiment that humans don't like having to know what's going on under the hood, yet this only works when everything is perfect.  The computer is an unbounded resource of creativity, not just work.  Let the balance be found by using little graphic hints, without words.
+''Computers like order.  Humans like simplicity, yet don't like losing control.  There should be hints that there is more under the covers that cannot be rendered.''  
+
+Apple computer tried the experiment that humans don't like having to know what's going on under the hood, yet this only works when everything is perfect.  It has resulted in monolithic, never re-useable applications, who's data isn't universal enough to be shared.  The computer is an unbounded resource of creativity, not just work.  Let the balance be found by using little graphic hints, without words.  These can be touched upon by the user to drill downward into the applications space and be customized.
 
 === ModularityDojo ===
 [[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3D VISUALIZATION MODEL]] and conform to existing color codes by Library of Congress or TAG ontologies.
@@ -40,6 +42,10 @@ Application names should be clear about what they do.  [[ClotheYourData]] says t
 You application is composed of data from the computer's point of view, yet this is vastly different ''ontologically'' from the data that the user is making with your app.  Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
 
 [[ZeroSuperflousNames]]
+
+''The computer has such a vast space of creation that it should be seen as infinite, just as math.  This puts a big task upon the systems administrator and programmer to apply meaning to it all.''
+
+Mathematics uses domains, dimensionality, and number layout or concepts like "closed objects" within geometry to keep items separate.  Try these.
 
 === AikidoGate ===
 
