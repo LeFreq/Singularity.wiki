@@ -6,7 +6,9 @@ When one has ingested this bit of wisdom, one has mastered the OS.
 
 === LogicNinja ===  
 
-Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?  Just tell them.  I file this one under [[TightCoupling]]:  you are keeping your app close to the machine, while the user stays close to the data.
+''Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?  Just tell them.''
+
+I file this one under [[TightCoupling]]:  you are keeping your app close to the machine, while the user stays close to the data.
 
 Instead of:
 * Play again Y/n?
@@ -16,7 +18,9 @@ Use something like:
 * Press ENTER to replay or Q to quit. 
 * Enter NAME:
 
-[[Brevity]] is another side of this aesthetic and crucible.  Computers have limited memory and CPU resources, so you have to argue with yourself about how much to say.  Why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb the user down to everything.
+[[Brevity]] is another side of this aesthetic and crucible.  
+
+''Computers have limited memory and CPU resources, so  why require typing or printing output excessively?  Don't make your messages overly verbose or prose-like.  The user can attempt to rise up to the level of the machine, too.  The application programmer doesn't have to dumb the user down to everything.''
 
 This page is about how to make your applications conform to a certain look and feel so that people feel familiar with your application, and don't tread into personal territory of the application programmer's personality.
 
@@ -28,7 +32,7 @@ Application names should be clear about what they do.  [[ClotheYourData]] says t
 
 [[LeaveItNaked]] If you have data to display, do it, but don't glamorize it by adding excessive noise.
 
-Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
+''Computers like order.  Humans like simplicity, yet don't like losing control.  There should be hints that there is more under the covers that cannot be rendered.''  Apple computer tried the experiment that humans don't like having to know what's going on under the hood, yet this only works when everything is perfect.  The computer is an unbounded resource of creativity, not just work.  Let the balance be found by using little graphic hints, without words.
 
 === ModularityDojo ===
 [[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3D VISUALIZATION MODEL]] and conform to existing color codes by Library of Congress or TAG ontologies.
@@ -39,7 +43,7 @@ You application is composed of data from the computer's point of view, yet this 
 
 === AikidoGate ===
 
-The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own.
+''The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own.''
 
 [[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states, but each object can be given a pixel or character cell that shows entry into its object code.
 
