@@ -24,12 +24,16 @@ Personality has it's place, but when you're seeking integration with the corpus 
 
 Application names should be clear about what they do.  [[ClotheYourData]] says to try to give it the best look you can that tells you as much as you can without getting gaudy.  This is a special art.
 
+[[LeaveItNaked]] If you have data to display, do it, but don't glamorize it by adding excessive noise.
+
+Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
 
 === ModularityDojo ===
 [[SeparabilityOfDomains]] is another aesthetic:  since computers can re-use common code and constructs, try to make applications which don't do anything that another application does.  These different domains should be color-tagged in the [[3DIMENSIONALVISUATION]] model and conform to existing color codes by Library of Congress or TAG ontologies.
 
 You application is composed of data from the computer's point of view, yet this is vastly different ''ontologically'' from the data that the user is making with your app.  Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
 
+[[ZeroSuperflousNames]]
 
 === AikidoGate ===
 
@@ -37,4 +41,4 @@ The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz
 
 [[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states, but each object can be given a pixel or character cell that shows entry into its object code.
 
-Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
+[[Minimize Memory]]
