@@ -1,0 +1,19 @@
+Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?
+
+This page is about how to make your applications conform to a certain look and feel so that people feel familiar with your application, and don't tread into personal territory of the application programmer's personality.
+
+Personality has it's place, but when you're seeking integration with the corpus of all other code/apps, there is a certain convergence of aesthetic that can be gained.
+
+Instead of:
+* Play again Y/n?
+* What is your name?
+
+Use something like:
+* Press ENTER to play again or Q to quit.
+* Enter NAME:
+
+Instead of File menu options, you send your file to the app and it displays it. Closing the application, automatically saves the file in its last known state.
+
+Applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.
+
+Computers like order.  Humans like readability, or in absence of the practicality of that, hints that there is more under the covers that cannot be rendered.
