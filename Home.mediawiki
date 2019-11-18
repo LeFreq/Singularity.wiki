@@ -1,6 +1,6 @@
 [[3D VISUALIZATION MODEL|obligatory screenshot]]
 
-Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of [[computer science]] and philosophy to make a whole new generation of Operating Systems.  This new plateau is based on several new breakthroughs and a couple of unexploited ones:
+Welcome to the PositionOS wiki, home of the OS [[CONVERGENCE]]!  This project opens up whole new areas of [[computer science]] and philosophy to make a whole new generation of Operating Systems.  This new plateau is based on several new breakthroughs and a couple of unexploited older ones:
 * [[Kolmogorov Quotient]] to quantify language succinctness.
 * [[SYSTEMS ARCHITECTURE|Code Formula]] that gives you a target [[LOC|code size]] for your traditional code bases that will be ''logarithmically'' smaller thanks to new [[epistemology]] built from this project and the [http://github.com/thePastor/Pangaia Pangaia project].
 * [[P2P NETWORKING]] built into the kernel, giving data redundancy and performance gains in unexpected ways and building a perfect community for knowledge sharing.
