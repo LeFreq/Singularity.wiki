@@ -1,3 +1,5 @@
 '''Lines Of Code'''
 
 A measure of your code base by number of lines.  This project doesn't count comments or docstrings.  But these can be grouped in a different metric.  Probably they should be close to 1:1.
+
+Raw assembly code (without macros) is the base measure for checking how much gain you can get with good architecture.  This is roughly 10x more than massaged code, containing subroutines or macros.  [[GOOP|Well architected objects]] get you another 10x. 
