@@ -56,3 +56,9 @@ ITEM1 without the parameters and without a colon, runs the item.  With parameter
 ITEM with parameters, creates the item?
 
 to run an object is as simple as typing the NAME and hitting return.  just like a complete sentence an object should have both VERBS and NOUNS.  Commands are reserved for the interpreter environmentl.
+----
+I'm putting this here until I remember where else I put these maxims.
+* If a function has more than 4 parameters, you're doing it wrong.  Unless you making a compiler.  In which case, the number is 5.
+* If your code is using double indirects, fine.  But if you're doing triple indirects, you're breaking the system and your idea of the problem is wrong.
+* If your code isn't using sound architecture, you'll be using up to 2<sup>n-1</sup> more code than necessary. 
+* If your code exists in isolation, you've lost your chance at immortality.  Join the PositionOS project (aka Singularity) and be saved.
