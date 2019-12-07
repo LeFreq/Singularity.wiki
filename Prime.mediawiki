@@ -1,4 +1,4 @@
-Prime is the language (potentially) used for PositionOS.  Consider it, perhaps, the endpoint of the mythical Python3000.  It is provably [[kolmogorov quotient|optimal]] within a small constant difference (provided no one implements a sub-byte programming language).
+Prime aims for a minimal syntax, without losing any expressivity, that is fully object-oriented.  It is the language (potentially) used for PositionOS.  Consider it, perhaps, the endpoint of the mythical Python3000.  It is provably [[kolmogorov quotient|optimal]] within a small constant difference (provided no one implements a sub-byte programming language).
 
 Basic objects all follow a simple, universal, [[GOOP|API]].  If an object tries to go beyond this limitation, a syntax error of sorts is raised:  you've violated the uniform architecture.
 
