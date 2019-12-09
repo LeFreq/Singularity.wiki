@@ -1,6 +1,6 @@
 ![cyberspace](https://a.fsdn.com/con/app/proj/pangaia/screenshots/323974.jpg)
 
-Finally, cyberspace`s dream come true:  navigate the complexity of the web with 3 dimensions, so that [higher orders of data and knowledge](gestalt) can emerge and be managible.  Data stewards will then arrange it with better and higher [ontologies](ontology).  If the universe can do it all in three dimensions, then you should be able to do it with your data.  Why?  Because that's all anyone can manage until Man evolves some superpower.
+Finally, cyberspace`s dream come true:  navigate the complexity of humanity's knowledge from the web with 3 dimensions, so that [higher orders of data and knowledge](gestalt) can emerge and be managible.  Data stewards will then arrange it with better and higher [ontologies](ontology).  If the universe can do it all in three dimensions, then you should be able to do it with your data.  Why?  Because that's all anyone can manage until Man evolves some superpower.
 
 Of course, there is more than one view through and into data.  So depending on the frame context, the data can arrange itself for different views, using probably [4 parameters](data architecture), like (keywords/tags) to do this.  For example, you might want to view author relationships vs. subject relationships.
 
