@@ -1,6 +1,8 @@
 Perfect software architecture requires mastery of [[epistemology]] -- the study of how we know things.  When software programmers are approaching a problem, they are approaching a megalith, of sorts -- an (often) giant system of order--the internals of which are unknown.  A programmer must grok the whole substructure of a problem, break it down, in order to master a given problem.  Once they know it, they have arrived at the '''perfect''' architecture for their program that embodies the underlying wisdom which made the ''original'' system of procedures in the physical world.  Until then, they must ''refactor mercilessly'' ([[eXtreme Programming]] maxim).
 
-Good architecture reduces the complexity and size of your code base, partly by simply moving oft-used functions to the Operating System.   Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture.  The formula is:
+Good architecture reduces the complexity and size of your code base, partly by simply moving oft-used functions to the Operating System.   
+
+Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture.  The formula is:
 
 '''Architected LOC = 100 log2(unarchitected_[[LOC]])''' (Note: the equation is not recursive:  you cannot refactor endlessly)<sup>**</sup>
 
