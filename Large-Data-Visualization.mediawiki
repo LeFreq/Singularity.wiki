@@ -11,6 +11,7 @@ Network management (inspired from the Matrix):
 * blinking cell for problem node:  requesting management
 
 CPU/Memory visualization (inspired from Star Wars and Atom IDE):
+* User ID in center
 * rings of apps
 * different users have different rings
 * thickness of ring:  initial memory size (until user given control)
@@ -19,4 +20,7 @@ CPU/Memory visualization (inspired from Star Wars and Atom IDE):
 * rotation direction is input bound (and output to disk) vs. (visual) output bound *OR* starting up vs. closing down
 * composition dependent on memory usage
 * color of ring is app type
+* color of user ID is type of user (student, professor, business office, etc.)
+* ID blinks when problem occurs (idle time too long, security triggers, etc.)
+* position of rings can be related to TYPE of user or geolocation or login time
 * system processes can have simple line with %ages or bar graph (no animation)
