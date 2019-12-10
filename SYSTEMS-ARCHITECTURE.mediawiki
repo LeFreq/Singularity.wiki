@@ -1,5 +1,7 @@
 Systems architecture is architecting a system to not only provide general purpose computing, but natural constructs for building complex systems.  
 
+Consider:  A square inch can hold about 24 characters of readable data.  Translated into physical space a 96Gb machine would be like a chalkboard a square-mile large.
+
 ---
 See also:
 * [[SoftwareArchitecture]]
