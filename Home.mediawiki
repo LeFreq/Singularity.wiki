@@ -1,4 +1,4 @@
-[[3D VISUALIZATION MODEL|obligatory screenshot]]
+Click here for [[3D VISUALIZATION MODEL|obligatory screenshot]]...
 
 Welcome to the PositionOS wiki, home of the [[CONVERGENCE|new plataeu]]!  This project opens up whole new areas of [[computer science]] and philosophy to make a whole new generation of Operating Systems.  This new plateau is based on several new breakthroughs and a couple of unexploited older ones (redlinks:  search around the wiki--I simply haven't gotten all the names right):
 * [[Kolmogorov Quotient]] to quantify language succinctness (or expressivity).
