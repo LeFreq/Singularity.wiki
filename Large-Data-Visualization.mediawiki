@@ -12,6 +12,7 @@ Network management (inspired from the Matrix):
 
 CPU/Memory visualization (inspired from Star Wars and Atom IDE):
 * rings of apps
+* different users have different rings
 * thickness of ring:  initial memory size (until user given control)
 * space between rings could be related to time between apps initial execution.
 * speed of rings rotation, tells how much CPU time is used.
