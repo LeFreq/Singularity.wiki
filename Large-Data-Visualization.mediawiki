@@ -12,7 +12,13 @@ Network management (inspired from the Matrix):
 * sysadmin can "zoom" onto cell and see histograms of a particular node
 ** different traffic stats (different network traffic NetBios, IP, etc.)
 ** different types of traffic (printer jobs, port 80, port 23, etc.)
-
+** rings (like below) coudl show ''present'' traffic and rates
+*** distance from center dependent on how many hops to origin/correspondent
+*** length of ring is duty cycle of traffic (%age in a given second, minute)
+*** direction of ring rotation is input vs. output
+*** several categories and ring groups:  dependent on layer 2 protocols (assuming all ethernet, but could break it down into layer 1 protocols:  wireless vs. wired traffic)
+*** color of ring is traffic type in a given category
+ 
 Process visualization (inspired from Star Wars and Atom IDE):
 * User ID in center
 * rings of apps
