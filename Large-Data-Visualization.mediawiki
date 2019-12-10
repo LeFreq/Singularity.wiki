@@ -33,3 +33,4 @@ Process visualization (inspired from Star Wars and Atom IDE):
 * ID blinks when problem occurs (idle time too long, security triggers, etc.)
 * position of rings can be related to TYPE of user or geolocation or login time
 * system processes can have simple line with %ages or bar graph (no animation) OR switch to SYSTEM view and all process get shown.
+* black background.  core processes have subtle colors deep in this darkness.
