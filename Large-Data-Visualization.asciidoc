@@ -1,1 +1,17 @@
-We got it.  Large data can be visualized roughly with log4 n categories (n data).
+We got it.  Large data can be visualized with log4(n) categories (n data) or at most log2(n).
+----
+Some visualizations ideas here...
+
+Network management:
+* a character ''cell'' for each ''node'' on the network.
+* cell blinks on with '''traffic'''
+* cell (ascii) character encodes '''type''' of node (printer, windows 95, linux 2, etc...)
+* cell color says '''traffic type'''
+* cell position related to IP assignment OR geographic position
+
+CPU/Memory visualization:
+* rings of apps
+* speed of rings rotation, tells how much CPU time is used.
+* rotation direction is input bound vs output bound?
+* composition dependent on memory usage
+* color of ring is app type
