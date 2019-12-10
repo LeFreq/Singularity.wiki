@@ -9,6 +9,9 @@ Network management (inspired from the Matrix):
 * cell color says '''traffic type'''
 * cell position related to IP assignment OR geographic position
 * blinking cell for problem node:  requesting management
+* sysadmin can "zoom" onto cell and see histograms of a particular node
+** different traffic stats (different network traffic NetBios, IP, etc.)
+** different types of traffic (printer jobs, port 80, port 23, etc.)
 
 Process visualization (inspired from Star Wars and Atom IDE):
 * User ID in center
