@@ -16,6 +16,6 @@ CPU/Memory visualization (inspired from Star Wars and Atom IDE):
 * thickness of ring:  initial memory size (until user given control)
 * space between rings could be related to time between apps initial execution.
 * speed of rings rotation, tells how much CPU time is used.
-* rotation direction is input bound (and output to disk) vs visual output bound?
+* rotation direction is input bound (and output to disk) vs. (visual) output bound *OR* starting up vs. closing down
 * composition dependent on memory usage
 * color of ring is app type
