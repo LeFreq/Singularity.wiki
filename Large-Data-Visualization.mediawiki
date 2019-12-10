@@ -19,3 +19,4 @@ CPU/Memory visualization (inspired from Star Wars and Atom IDE):
 * rotation direction is input bound (and output to disk) vs. (visual) output bound *OR* starting up vs. closing down
 * composition dependent on memory usage
 * color of ring is app type
+* system processes can have simple line with %ages or bar graph (no animation)
