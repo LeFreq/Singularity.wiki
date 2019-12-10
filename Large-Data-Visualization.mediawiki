@@ -2,7 +2,7 @@ We got it.  Large data can be visualized with log4(n), hand-inputted categories 
 ----
 Some visualizations ideas here...
 
-Network management:
+Network management (inspired from the Matrix):
 * a character ''cell'' for each ''node'' on the network.
 * cell blinks on with '''traffic'''
 * cell (ascii) character encodes '''type''' of node (printer, windows 95, linux 2, etc...)
@@ -10,9 +10,11 @@ Network management:
 * cell position related to IP assignment OR geographic position
 * blinking cell for problem node:  requesting management
 
-CPU/Memory visualization:
+CPU/Memory visualization (inspired from Star Wars and Atom IDE):
 * rings of apps
+* thickness of ring:  initial memory size
+* space between rings could be related to time between apps initial execution.
 * speed of rings rotation, tells how much CPU time is used.
-* rotation direction is input bound vs output bound?
+* rotation direction is input bound (and output to disk) vs visual output bound?
 * composition dependent on memory usage
 * color of ring is app type
