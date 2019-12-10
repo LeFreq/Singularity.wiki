@@ -8,6 +8,7 @@ Network management:
 * cell (ascii) character encodes '''type''' of node (printer, windows 95, linux 2, etc...)
 * cell color says '''traffic type'''
 * cell position related to IP assignment OR geographic position
+* blinking cell for problem node:  requesting management
 
 CPU/Memory visualization:
 * rings of apps
