@@ -1,4 +1,4 @@
-We got it.  Large data can be visualized with log4(n), hand-inputted categories (n data) or at most log2(n).
+We got it.  Large data can be visualized with log4(n), hand-inputted categories (n data, single application) or at most log2(n) -- a multi-purpose OS like this one.
 ----
 Some visualizations ideas here...
 
