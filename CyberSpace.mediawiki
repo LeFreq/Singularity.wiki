@@ -2,7 +2,7 @@ So, of course, the ultimate OS needs an EQUALLY ultimate visualization system an
 
 It can be proven that 3D (or more) is the ONLY way to do [[LargeDataVisualization]].  (It takes roughly log<sub>2</sub> n categorizations to make it work for any kind of real-world data.  To perfect it in the context of a data ecosystem takes ''half'' of that (log4).), because most of your categorization has already been done.  This essentially creates Hermann Hesse's GlassBeadGame.
 
-The desktop as a metaphor works when you see the computer as a utility, like something you get WORK out of.  But it is MUCH more capable than that.  It a '''universal simulator''', capable of transcending the laws of physics inside of digital logic.  Sticking with the observable universe, that means it is capable of the diversity and utility that the universe itself has created.
+The desktop as a metaphor works when you see the computer as a utility, like something you get WORK out of.  But it is MUCH more capable than that.  It a '''universal simulator''', capable of transcending the laws of physics inside of digital logic.  Sticking with the observable universe, that means it is capable of the diversity and utility that the [[metaphysics|universe itself has created]].
 
 The key points to making it work are eliminating spurious non-data, like visual flourishes that mean nothing (most of your windowing icons).  Think Ed Tufte on Visualizing Data.  Each shape and color will be tied to something meaningful, maximizing correspondence to the actual world, making it easier for people to learn.  Nothing spurious or arbitrary.
 
