@@ -1,6 +1,6 @@
 Proper credit for ideas presenting in this project:
 
-* Pacific Lutheran University (undergrad B.S. Computer Engineering), with a nod to Moshe Rosenfeld OS instructor
+* Pacific Lutheran University (undergrad B.S. Computer Engineering) and all of their computer science, math, and engineering instructors, with a nod to Moshe Rosenfeld (CS333 OS)
 * Niklaus Wirth (modular programming)
 * Bjarne Stroustrup (inheritance, encapsulation)
 * Guido van Rossum (Python)
