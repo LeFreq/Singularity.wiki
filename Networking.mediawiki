@@ -3,3 +3,4 @@ In the broadest sense, this category is used to convey "communicating between or
 
 Networking extends the personal computer past it`s physical bounds and virtualizes the entire network, just like the multi-user systems simulated a computer for each user, each peer gets to see the entire network as part of it`s system.
 
+With a peer-to-peer model of say, 4 peers, you have complete connectivity to a 1,000,000+ nodes with only a 10 hops, but only have to track 4 peers.
