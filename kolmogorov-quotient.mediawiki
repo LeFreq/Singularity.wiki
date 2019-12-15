@@ -1,6 +1,6 @@
 Quantifying language expressivity (or succinctness) or "Ending the Language Wars":
 
-Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to reduce the complex via it`s language constructs.
+Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to reduce the complexity of a task via it`s language constructs.
 
 We'll define this idea of "simplification" as a factor of '''text-wise reduction''' (fewer characters needed to express a complex concept, à la [[Algorithmic Information Theory]]) and another, less easy-to-quantify concept of '''maintainability'''. 
 
