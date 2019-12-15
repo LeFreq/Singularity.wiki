@@ -2,6 +2,6 @@ Algorithmic Information Theory is a neat concept whereby you quantify the ''know
 
 Obviously, this means more than simple copying the data, smartass.
 
-The highest conceived stream of data is called the '''Omega number''', imagined by Gregory Chaitin.  Take all possible turing machines (iterating on the most simple turing machine and going upwards), and print a 1 if it halts and a 0 if it doesn't it.
+The highest conceived stream of data is called the '''Omega number''', imagined by Gregory Chaitin.  Take all possible turing machines (iterating on the most simple turing machine and going upwards), and print a 1 if it halts and a 0 if it doesn't it.  This becomes the Omega number.
 
-This number is considered to have the highest theoretical algorithmic complexity possible.  That means it is more unpredictable than best random number stream.
+This number is considered to have the highest theoretical algorithmic complexity possible.  That means it is more unpredictable than best pseudo-random number stream.
