@@ -8,8 +8,6 @@ Fleshing out this latter concept, it is clear it has to do with how easily one c
 
 I will define the '''Kolmogorov Quotient''' so that higher numbers for a given language denote a ''reduction'' in the complexity of solving the problem in the given language.
 
-The metric for "text-wise reduction" should incorporate a constant factor based on (non-identifier) symbols used in the language and source text. These factors will be the same across all languages implemented (i.e. designed) for a given architecture (e.g. [[wiki:VonNeumannArchitecture|VonNeumannArchitecture]] vs. Symbolics) and will be a measure of the significance of the symbol; i.e. the topology of the language tokens. (These terms, alas, will also need to be fleshed out and defined.)
-
 Once the basic premise and a methodology above is agreed to, it is only a matter of a rough constant of difference for any specific implementation/architecture. That is, as long as the architecture is the same across all measurements, the number should be valid and comparable between languages.
 
 But it could be implemented something like so: Pick a language "close to the machine", like C or Assembly, and measure the amount of bytes of machine code it used to implement a standard suite(*) of common, non-threaded programming tasks (''base_language_count''). Then code the exact same functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code (''test_language_count'').
@@ -30,3 +28,7 @@ The first ratio should always be greater than 1.0. I suppose one could ''game'' 
 * GUI suite (computation towards the user)
 
 The purpose of this idea is to end the tiring '''language wars''' about whose language is the best. By giving a quantitative metric, people can at least argue better.
+----
+The metric for "text-wise reduction" should incorporate a constant factor based on (non-identifier) symbols used in the language and source text. These factors will be the same across all languages implemented (i.e. designed) for a given architecture (e.g. [[wiki:VonNeumannArchitecture|VonNeumannArchitecture]] vs. Symbolics) and will be a measure of the significance of the symbol; i.e. the topology of the language tokens. (These terms, alas, will also need to be fleshed out and defined.)
+----
+The concept assumes that the source language and machine language are using equal word-size of 8 bits.  If not, the formula needs adjusted to maintain the ideal of a 1:1 comparison between machine language and source text approximate equivalency of "chunk" size.
