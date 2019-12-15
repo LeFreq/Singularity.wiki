@@ -8,3 +8,5 @@ With a [[peer-to-peer]] model of say, 6 peers, you have complete connectivity to
 Nodes without their 6 peers can broadcast their available slot and wait for a new node to come by, making an interesting community of co-sharing partners.
 
 Data trying to reach a node has to keep track of which nodes it has visited and the OS makes sure that they don't go back to any such previous system.
+
+A NODE can limit the transferrence of packets based on message size, say a fraction of how much memory the NODE has.  Larger messages can be harder to send than smaller messages to ensure network sensitivity and build community based on efficient, terse messaging.
