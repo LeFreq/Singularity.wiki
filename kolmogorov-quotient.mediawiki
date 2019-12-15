@@ -33,8 +33,7 @@ The first ratio should always be greater than 1.0. I suppose one could ''game'' 
 
 The purpose of this idea is to end the tiring '''language wars''' about whose language is the best. By giving a quantitative metric, people can at least argue better.
 
-DISCUSSION:
-Will all languages eventually converge into the same language (apart from a few syntactical flourishes)?  My analysis is yes, for a given computational architecture (like VonNeumann).  This language I have called [[Prime]], but it could probably be done in assembly with parametized macros (replicating functions in languages), so perhaps is better called the architecture on which it runs:  "VonNeumann".
+Will all languages eventually converge into the same language (apart from a few syntactical flourishes)?  My analysis is yes, for a given computational architecture (like VonNeumann).  This language I have called [[Prime]], but it could probably be done in assembly with parametized macros (replicating functions in languages), so perhaps it's better to call it the architecture it's made for:  "VonNeumann".
 ----
 The metric for "text-wise reduction" should incorporate a constant factor based on (non-identifier) symbols used in the language and source text. These factors will be the same across all languages implemented (i.e. designed) for a given architecture (e.g. [[wiki:VonNeumannArchitecture|VonNeumannArchitecture]] vs. Symbolics) and will be a measure of the significance of the symbol; i.e. the topology of the language tokens. (These terms, alas, will also need to be fleshed out and defined.)
 ----
