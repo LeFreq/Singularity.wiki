@@ -10,7 +10,7 @@ I will define the '''Kolmogorov Quotient''' so that higher numbers for a given l
 
 Once the basic premise and a methodology above is agreed to, it is only a matter of a rough constant of difference for any specific implementation/architecture. That is, as long as the architecture is the same across all measurements, the number should be valid and comparable between languages.
 
-But it could be implemented something like so: Pick a language "close to the machine", like C or Assembly, and measure the amount of bytes of machine code it used to implement a standard suite(*) of common, non-threaded programming tasks (''base_language_count''). Then code the exact same functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you wish to measure (''test_language_count'').
+But it could be implemented something like so: Pick a language "close to the machine", like C or Assembly, and measure the amount of bytes of machine code it used to implement a standard suite(*) of common, non-threaded programming tasks ('''base_language_count'''). Then code the exact same functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you wish to measure ('''test_language_count''').
 
 '''KQuotient = (2/#_of_equivalent_programs) * (base_language_count / test_language_count) '''
 
