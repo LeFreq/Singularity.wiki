@@ -12,7 +12,7 @@ Once the basic premise and a methodology above is agreed to, it is only a matter
 
 But it could be implemented something like so: Pick a language "close to the machine", like C or Assembly, and measure the amount of bytes of machine code (i.e. the compiler or assembler) outputted from a standard suite(*) of common, non-threaded programming tasks ('''base_language_count'''). Then code the exact same functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you wish to measure ('''test_language_count''').
 
-'''KQuotient = (2/#_of_equivalent_programs) * (base_language_count / test_language_count) '''
+'''KQuotient = 1/2 * #_of_equivalent_programs * (base_language_count / test_language_count) '''
 
 Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals in the base language. That means that #_of_equivalent_programs should be ''at least'' 2.
 
