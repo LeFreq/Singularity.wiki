@@ -1,4 +1,4 @@
-Peer-to-peer networking is a cool concept that really exploits the full power of the Internet as a revolutionary tool.  Rather than monolithic, client-server relationship, each peer or node is an equal in it`s ability to push (or pull) data.
+Peer-to-peer networking is a cool concept that really exploits the full power of the Internet as a revolutionary tool.  Rather than monolithic, client-server relationships, each peer or node is an equal in it`s ability to push (or pull) data.
 
 Rather than:  
               Server
