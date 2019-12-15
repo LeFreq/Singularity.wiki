@@ -1,10 +1,10 @@
 Quantifying language expressivity (or succinctness) or "Ending the Language Wars":
 
-Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to reduce the complexity of a task via it`s language constructs.
+Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to make the complex ''simpler'' via it`s language constructs.
 
 We'll define this idea of "simplification" as a factor of '''text-wise reduction''' (fewer characters needed to express a complex concept, à la [[Algorithmic Information Theory]]) and another, less easy-to-quantify concept of '''maintainability'''. 
 
-Fleshing out this latter concept, it is clear it has to do with how easily one can establish programmer consensus for the given task; i.e. how many programmers of the language would put it back the same way you've expressed it or otherwise agree on the best implementation between different implementations of the same problem.
+Fleshing out this latter concept, it is clear it has to do with how easily one can establish programmer consensus for the given task; i.e. how many programmers of the language would put it back the same way you've expressed it or otherwise agree on the best implementation between different implementations of the ''same'' problem.
 
 I will define the '''Kolmogorov Quotient''' so that higher numbers for a given language denote a ''reduction'' in the complexity of solving the problem in the given language.
 
