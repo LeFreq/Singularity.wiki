@@ -1,6 +1,6 @@
 Click here for [[3D VISUALIZATION MODEL|obligatory screenshot]]...
 
-Welcome to the PositionOS wiki, home to the [[CONVERGENCE|terminus of computer science]]!  How?  It quantifies ''language theory'' (how to tell computers to do your bidding most efficiently) and ''operating system theory'' (how to organize the computer most efficiently for generic computation and applications''.  
+Welcome to the PositionOS wiki, home to the [[CONVERGENCE|terminus of computer science]]!  How?  It quantifies ''language theory'' (how to tell computers to do your bidding most efficiently) and ''operating system theory'' (how to organize the computer most efficiently for generic computation and applications''.  These are two of the primary topics (and, historically, AI) of the science, the rest is engineering or simply application use.
 
 This project opens up whole new areas of [[computer science]] and philosophy to do so.  This plateau is based on several new breakthroughs and a couple of unexploited older ones (redlinks:  search around the wiki--I simply haven't gotten all the names right):
 * [[Kolmogorov Quotient]] to quantify language succinctness (or expressivity).
