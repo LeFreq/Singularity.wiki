@@ -14,7 +14,7 @@ But it could be implemented something like so: Pick a language "close to the mac
 
 '''KQuotient = (#_of_equivalent_programs/2) * (base_language_count / test_language_count) '''
 
-You can probably shave off extra bytes on your keywords, down to 1 byte per keyword, but if you have more than the letters of the alphabet, you might have to count 2 bytes per keyword, etc.
+You could probably shave off extra bytes on your keywords so as not to be penalized by making your language readable, down to 1 byte per keyword (if you have more than the letters of the alphabet, you might have to count 2 bytes per keyword, etc.).  But then, should you be rewarded for wordy keywords?  Isn't PROC and equal and unambiguous substitute for PROCEDURE?
 
 Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals in the base language. That means that #_of_equivalent_programs should be ''at least'' 2.
 
