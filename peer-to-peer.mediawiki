@@ -12,5 +12,7 @@ So this re-makes the internet.  The Application layer and the Session layer in t
 
 In this OS, a peer standard of 4-7 nodes can be chosen, such that the node always tries to seek this connectivity and form ad-hoc, mesh networks.  This gives access to millions of nodes in less than 10 hops.
 
+Once a path is found, the packet should come back with the path, so that the network isn't deluged with seeking paths.  Each path that returns successfully should be recorded.  These paths are used for all subsequent packets, until a failure occurs.
+
 [[STUB]]
 
