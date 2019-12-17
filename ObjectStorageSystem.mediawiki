@@ -19,3 +19,12 @@ If we were storing naked data, we could use something like: LEFT$(name, 4) + XXX
 Hash domains for different sizes of object/files, since we know the size we can use that data to gain extra powers.  These domains allow contiguous storage of objects without collisions for large files/objects.
 
 Objects might store, as metadata, their Harddrive address.
+----
+Consider, all storage space as one, then what coordinate system could you use as a hash.  That is, consider a hash using three or four variables which have been squeaked out of the object universe.  What are these variables?
+
+* type 
+* name
+* hierarchy position
+* object creation date
+
+With this, one should be able to locate any object, possibly...  This would pave the way for a [[structured query langauge]], if desired (but why?  AIs roving outside the OS).
