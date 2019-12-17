@@ -12,7 +12,7 @@ If a tree is used, block size can go downwards -- just like the branches of a tr
 
 A hash on each object name.
 
-Something like
+Something like the NEXT SECTION.
 
 If we were storing naked data, we could use something like: LEFT$(name, 4) + XXXPOS$(name, LEN(name),XXX two more characters or so  + RIGHT$(name, 1).  But we can hand this problem off to another object that stores the data, perhaps in an encrypted form, perhaps on a linear device, perhaps on a random-access device.
 
