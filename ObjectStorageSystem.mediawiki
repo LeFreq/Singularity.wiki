@@ -24,7 +24,7 @@ Consider, all storage space as one, then what coordinate system could you use as
 
 * type 
 * name
-* hierarchy position
+* hierarchy position; objects which are related should stay together
 * object creation date
 
 With this, one should be able to locate any object, possibly...  This would pave the way for a [[structured query langauge]], if desired (but why?  AIs roving outside the OS).
