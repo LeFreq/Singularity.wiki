@@ -4,3 +4,11 @@ This project has created new computer science which create another ''era'' of co
 * [[programming language theory]] and [[Kolmogorov quotient]]: programming language expressivity can be compared to get a measure of your computer ''language''.  This allows computer language designers to create the minimal computer language that is still readable.
 * [[gospel of data ecologies]]:  A complete, elegant answer to the OOP paradigm-- meeting all of its criteria, including modularity, re-useability, encapsulation, etc.
 * When your code-base is over a million LOC for hardware (drivers, for example), then your hardware needs re-architected.  Making proper standards for all I/O and interhardware communications, for example. There are also new ideas of [[geometric processing]] that allow better performance, for example, ''in hardware''.  
+----
+Two binary operators:  the NOT operator and the PAIR operator compose the basic primitives for all other operations.  NOT transforms the input into its opposite, PAIR outputs true when both match (logically equivalent to a NXOR, but not transistor equivalent).
+
+PAIR:
+00 -> 1
+01 -> 0
+10 -> 0
+11 -> 1
