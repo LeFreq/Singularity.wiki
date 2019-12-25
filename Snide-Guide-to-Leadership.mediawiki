@@ -34,18 +34,18 @@ Now that you know the enemy and know the allies, there are four directions which
 
 The jewels are formed by two contradictory forces in tension.  You have to choose when to utilize each and learn as you go.  This is what will make you a leader.  The two contradictory forces are the ''walls'' of your crucible.  Take care not to limit yourself ''nor'' overextend yourself -- a delicate balance called "being aware".
 
-*'''Purity-of-Purpose''':  Your Personal Accomplishments vs. Making Community Successes
+*'''Knowledge-Assembler''':  Data Miner vs. Avoiding Noise
 *'''Decision-Maker''':  Being Decisive vs. Being Attentive 
 *'''Delegator''':  Pushing the River vs. Going with the Flow  
-*'''Knowledge-Assembler''':  Data Miner vs. Avoiding Noise
+*'''Purity-of-Purpose''':  Your Personal Accomplishments vs. Making Community Successes
 
 A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you.  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one presents new challenges and opportunities.
 
 Respective to the four directions above, you will master:
-*'''[[power|POWER]]''', rather than being vain or weak-willed, 
+*'''RATIONALITY''', rather than being merely ''logically'' consistent or ''self''-righteous, 
 *'''DESICIVENESS''', rather than being negligent or passive, 
 *'''INTEGRITY''', rather than being obsequious or friendly, and
-*'''RATIONALITY''', rather than being merely ''logically'' consistent or ''self''-righteous.  
+*'''[[power|POWER]]''', neither weak-willed nor vain.
 
 These are the jewels to claim on the path of '''success'''.
 
@@ -56,6 +56,6 @@ True leaders have a foundation to stand on.  It is not easy to come by [[Enlight
 Once you defeat the first enemy, you become a ''person-of-action'' whom people are willing to put their full confidence into because you're no longer compensating for ignorance or a lack of ideas.<br>
 When you defeat the second, you become a ''respected authority'' to the community, knowing that life is too precious and fleeting to waste on comforts and ego.
 
-Finally, at the end of this path, you've found the precise balance between too much order and too little to maintain virtues like '''Truth''', '''Justice''', '''Beauty''', '''Harmony''' -- corresponding to these four masteries above.  Together these create '''value''' -- the wealth of the nation.  You're the Captain and will find endless possibility awaits to make a better world.  Go to it:  children's futures and the Earth and in peril and there are too few people trying.
+Finally, at the end of this path, you've found the precise balance between too much order and too little to maintain virtues like '''Truth''', '''Beauty''', '''Justice''', '''Harmony''' -- corresponding to these four masteries above.  Together these create '''value''' -- the wealth of the nation.  You're the Captain and will find endless possibility awaits to make a better world.  Go to it:  children's futures and the Earth and in peril and there are too few people trying.
 ===Acknowledgements===
 With respect to don Juan, the Yaqui indian sorcerer, who helped forge these documents.  Also, to Rush Limbaugh for sharing his story of failure and former bosses who helped me see the right and wrong ways to lead.
