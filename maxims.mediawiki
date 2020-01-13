@@ -5,10 +5,10 @@ Programming architecture maxims:
 # encapsulation: don't duplicate code:  put it in a function
 
 mapping of outer world to virtual world.
-management: divide 
-construction: conquer
-architecture: synthesis/encapsulate
-engineering: optimize
+*management: divide 
+*construction: conquer
+*architecture: synthesis/encapsulate
+*engineering: optimize
 
 Software Engineering maxims:
 * endo-dimension: use no more than 4 parameters to a function.  In case of meta-programs, like complilers this limit is 5.
