@@ -1,8 +1,14 @@
 Programming architecture maxims:
-# architecture your program first, so that other coders can understand your engineering
+# management: architecture your program first, so that other coders can understand your engineering
+# construction: understand the problem you're trying to solve before codng it
 # hard-code constants as little as possible:  lookup the values, ask user, derive from other objects (and cache as necessary)
-# don't duplicate code:  put it in a function
-# understand the problem you're trying to solve before codng it
+# encapsulation: don't duplicate code:  put it in a function
+
+mapping of outer world to virtual world.
+management: divide 
+construction: conquer
+architecture: synthesis/encapsulate
+engineering: optimize
 
 Software Engineering maxims:
 * endo-dimension: use no more than 4 parameters to a function.  In case of meta-programs, like complilers this limit is 5.
