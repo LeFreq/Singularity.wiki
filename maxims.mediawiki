@@ -6,7 +6,7 @@ Programming architecture maxims:
 
 Software Engineering maxims:
 * endo-dimension: use no more than 4 parameters to a function.  In case of meta-programs, like complilers this limit is 5.
-* exo-dimension: if you're keeping more than 20 variables in play at any time, the complexity of your problem is probably over your head.
+* exo-dimension: if you're keeping more than 20 variables in play at any time, the complexity of your problem is over your head.  Get a team.
 
 Data ecosystem maxims:
 # Build everything up from the machine types:  ints, floats, sequential data arrays (strings)
