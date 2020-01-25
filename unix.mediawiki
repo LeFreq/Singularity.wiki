@@ -1,7 +1,10 @@
-Note:  most of the ideas below have been scrapped.
+Note:  many of the ideas below have been scrapped.
+Note2:  some of the idea below have been updated to more interesting.
 
 I conject that all commands in unix can and ''should'' be done in a [[Rule of Four]] fashion.  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
 
+
+XXX this is mostly wrong:  must think in tgerms of applications, not admin.
 Sysadmin commands:
 * adduser
 * show processes
