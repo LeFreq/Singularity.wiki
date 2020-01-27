@@ -10,9 +10,11 @@ IRQ's interrupt the CPU with whatever it's doing and are limited in number. Diff
 
 Start up your machine and '''enter the BIOS setup''' screen.  Note the vendor and version of your BIOS. '''Check all settings''' to ensure that they match your hardware sheet and are at their optimum for performance.  The BIOS is the "operating system" before the real [[wiki:OperatingSystem|OperatingSystem]] is loaded. 
 
-'''Install GNU/Linux''' [without the new GNOME v3] on your machine. Keep a partition of 100MB for DOS/Windows and one for SWAP that is equal to the size of your RAM (RAM x (1 + #_of_users) if your making a multi-user machine). Use LILO if you can, which is entirely sufficient for the task, but GRUB is fine.  Command line is going to be your best friend, your ''lover''.  You are going to become the [[wiki:MasterOfTheMachine|]] -- you will make something designed to do computation become nearly ''sentient''.
+'''Install GNU/Linux''' [without the new GNOME v3] on your machine. Keep a partition of 100MB for DOS/Windows and one for SWAP that is equal to the size of your RAM (RAM x (1 + #_of_users) if your making a multi-user machine). Use LILO if you can, which is entirely sufficient for the task, but GRUB is fine.  Command line is going to be your best friend, your ''lover''.  You are going to become the [[wiki:MasterOfTheMachine|]] -- you will make something designed to do computation become ''omnipotent''.  Why?  To distinguish yourself as the '''master race''', of course.
 
-Firstly, imagine and design every shell command to accept input from other shell commands.  The key is to fine-tune your shell-script '''name'''.  It should be as potent as can be, compact yet full of meaning.
+Firstly, you have to start from the right beginnings.  You need four core functionalities to do everything:  menu and user i/o processing, file processing, and OS processing (processes, users, disk, network, etc), and machine status.
+
+Imagine and design every shell command to accept input from other shell commands.  The key is to fine-tune your shell-script '''name'''.  It should be as potent as can be, compact yet full of meaning.
 STUB being rewritten.
 understand the shell-line commands, built-in to Unix.  
 
@@ -24,7 +26,7 @@ The OS sits at a layer above your hardware, while your applications sit above th
 
 When you see the difference between the kernel and the rest of the operating system running in [[wiki:UserSpace|UserSpace]], '''customize your kernel''' ($make menucmonfig) and '''compile it to your exact hardware'''. You can find procedures under the linux HOWTO's. This is called ''treating your hardware well''. You want to be tight: you can't do that with the generic kernel which will also soak up more precious RAM than you want.
 
-'''Find what programs/daemons are started after boot.''' Understand what they do. '''Remove everything you don't need or use.''' Check your free memory to see how much progress you're making with each removal ("ps" and "top" are your friends), so you can get a sense of how intensive various tasks are. This is called ''respecting memory.'' No one's impressed by hogging core (that's an old school word for memory).
+'''Find what programs/daemons are started after boot.''' Understand what they do. '''Remove everything you don't need or use.''' Check your free memory to see how much progress you're making with each removal ("ps" and "top" are your friends), so you can get a sense of how intensive various tasks are. This is called ''respecting memory.''
 
 '''Now you are worthy of programming the computer.''' First learn C (gcc on linux). C translates into machine code quite cleanly. You don't have to suffer through assembly anymore. Your Operating System is written in it. Make a program to list all prime numbers < 100000, then make one without the screen output.  Learn to use a [[Big O notation|ProfilerTool]], so you understand what makes good code (from the hardware point of view) and what doesn't and what costs CPU time (screen I/O, for example) and what doesn't. These tools are readily and freely available. Use them, they will train your mind not to be mediocre. The computer gives you unbiased feedback -- there's no bullshit.
 
