@@ -1,0 +1,7 @@
+'''Information science''' is the science of meaningful categorizations of data.  It is distinct from computer science, though computers are often employed to make the best use of it.
+
+The basic idea is that all data represents knowledge and knowledge can be categorized for ease of re-use by others and better understanding by individuals creating data.
+
+These categorizations can take the form of subject headings, like in the Library of Congress, or by different axiis of color, like this project will employ.
+
+Information science allows a simplification of the complexity of the world by an order Omega(log n).
