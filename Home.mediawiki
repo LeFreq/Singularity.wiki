@@ -30,7 +30,7 @@ An OS can optimize any three of them in a uniform way, otherwise one must resort
 
 From the README.  Core philosophies that dictate design aesthetics:
 # There are '''two core [[RELATIONSHIPS]]''' to the machine:  application user and Data administrator.  Hiding these two necessities makes either users or developers dumb. (-ChromeOS/Surface/Windows10)
-# One can get better performance by using '''better hardware and software [[ARCHITECTURE]]''' rather than requiring MORE hardware/memory. (-Linux/Microsoft/Apple)
+# One can get better performance by using '''better hardware/software [[ARCHITECTURE]]''' rather than requiring MORE hardware/memory. (-Linux/Microsoft/Apple)
 # [http://wiki.c2.com/?AllDataRelatesToOtherData AllDataRelateToOtherData] (wikiwikiweb), so '''make everything an object''' and make application "mashups" from simpler primitives that relate to that data in all the ways users want, much like unix commands did w/pipes. (-Python, +GPL/POSIX)
 # '''[http://wiki.c2.com/?TheNetworkIsTheComputer TheNetworkIsTheComputer]''' (Sun Microsystems), so integrate [[P2P]] architecture directly in the OS and make a data/app ecosystem.  (-Javascript, -file hierarchies)
 #  All objects exist in a [[UnifiedDataModel]], so all apps draw on these objects re-useing them in many ways.  Each app primitive is inspectable.  There are no proprietary apps.  (+GPL)
