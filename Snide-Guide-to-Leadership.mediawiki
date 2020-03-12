@@ -67,3 +67,5 @@ Four sectors of business:
 * [[Product]]:  defining your business to yourself and making quality
 * [[Facilities]]:  the environment to facilitate the rest.
 * [[Branding]]:  defining your business to others and ensuring that your purpose is clear to the marketplace.
+
+The +/- on this is the business charter (or definition) and the immune system of the company.
