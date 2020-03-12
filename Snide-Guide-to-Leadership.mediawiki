@@ -63,7 +63,7 @@ Finally, at the end of this path, you've found the precise balance between too m
 With respect to don Juan, the Yaqui indian sorcerer, who helped forge these documents.  Also, to Rush Limbaugh for sharing his story of failure and former bosses who helped me see the right and wrong ways to lead.
 ----
 Four sectors of business:
-* Finances:  tracking flows of money and keeping it the black
-* Product:  defining your business to yourself and making quality
-* Facilities:  the environment to facilitate the rest.
-* Branding:  defining your business to others and ensuring that your purpose is clear to the marketplace.
+* [[Finances]]:  tracking flows of money and keeping it the black
+* [[Product]]:  defining your business to yourself and making quality
+* [[Facilities]]:  the environment to facilitate the rest.
+* [[Branding]]:  defining your business to others and ensuring that your purpose is clear to the marketplace.
