@@ -26,6 +26,10 @@ File or document-processing commands (processing ''inside'' the file -- paramete
 * remap(input dictionary, outputdictionary)
 * "meta": bindump(bitwise processing: taking a fixed struct and splitting into fields, for example)
 
+Shell:
+* menu command
+* query command (uses getinput command which takes a range of valid inputs), which fills out a field (struct) of data.
+
 These are as by symbols for standardizing interactions
 *"|": interaction between commands 
 *"<": pushing data up (towards user input) 
