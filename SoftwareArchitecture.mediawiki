@@ -4,7 +4,7 @@ Perfect software architecture requires mastery of [[epistemology]] -- the study 
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture.  The formula is:
 
-'''Architected LOC = 100 log2(unarchitected_[[LOC]])''' (Note: the equation is not recursive:  you cannot refactor endlessly)<sup>**</sup>
+'''Architected LOC = 100 log2(unarchitected_[[LOC]])''' (Note: the equation is not recursive:  you cannot [[Shannon limit|refactor endlessly]])<sup>**</sup>
 
 The reasoning of the equation is that you can roughly divide your monolithic code in '''two''' until you get to the cognitive structures which created it in the first place.  Engineers approach the problem from the other direction, but architects approach from the top.  Cognitive structures like a data table to hold records of a consistent form, a Rational object to hold precise numbers, a query language using NLP, etc. -- these high-level ideas are re-useable and can be placed outside the application in the larger data ecosystem.
 
