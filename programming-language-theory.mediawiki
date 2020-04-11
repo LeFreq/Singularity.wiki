@@ -2,7 +2,7 @@ Programming Language Design
 
 If we're making the perfect operating system, we need the perfect programming language.  The perfect programming language is inobtrusive, so that what you're trying to accomplish is evident.  Forth offers some good tips in syntax:  use symbols instead of keywords to differentiate variables from functional language elements.
 
-How does programming language theory evolve?  The theory of languages is like the development of raw substrate of the cosmos (difference) into:
+How does programming language theory evolve?  The theory of languages is like the development of raw substrate of the [[epistemology|cosmos]] (difference) into:
 # number and symbol, 
 # arithmetic and logic, 
 # functions (to module-files and program sets), data structures, 
