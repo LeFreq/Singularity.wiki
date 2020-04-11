@@ -8,7 +8,7 @@ How does programming language theory evolve?  The theory of languages is like th
 # functions (to module-files and program sets), data structures, 
 # objects, containers for objects,   
 # object architecture [[GOOP]]
-# modular or file-divisions of code flow
+# modular and file-divisions of process flow
 # unknown levels beyond
 
 Starting with symbols.
