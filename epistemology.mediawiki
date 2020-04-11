@@ -1,4 +1,4 @@
-'''Epistemology''' is the study of how we ''know''.  I've used the term as a way to understand and categorize different (mainly 4) ways general-purpose computers are used.
+'''Epistemology''' is the study of how we ''know'' the world.  I've used the term as a way to understand and categorize different (mainly 4) ways general-purpose computers are used.
 
 Most computer programs after the invention of functions, but before the advent of [[Object-oriented programming]] belong here.  Functions allowed the abstraction of computation, allowing functions calling other functions in complex ways to develop complex and sophisticated computation.  Consider it like a graph.  Each function is a node in the graph and the output of the function serves as the input into the next.  
 
