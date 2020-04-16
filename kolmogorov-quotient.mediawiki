@@ -15,9 +15,6 @@ Once the basic premise and a methodology above is agreed to, it is only a matter
 But it could be implemented something like so: Pick a language "close to the machine", like C or Assembly, and measure the amount of bytes of machine code (i.e. the compiler or assembler) outputted from a standard suite(*) of common, non-threaded programming tasks ('''base_language_count'''). Then code the exact same functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you wish to measure ('''test_language_count''').
 
 '''KQuotient = (#_of_equivalent_programs/2) * (base_language_count / test_language_count) '''
-
-You could probably shave off extra bytes on your keywords so as not to be penalized by making your language readable, down to 1 byte per keyword (if you have more than the letters of the alphabet, you might have to count 2 bytes per keyword, etc.).  But then, should you be rewarded for wordy keywords?  Isn't PROC and equal and unambiguous substitute for PROCEDURE?
-
 Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals in the base language. That means that #_of_equivalent_programs should be ''at least'' 2.
 
 Also, base_language should probably be machine code and the number of bytes generated, while test_language is the number of text (source) characters, also probably in bytes.
@@ -37,6 +34,8 @@ Will all languages eventually converge into the same language (apart from a few 
 
 The perfected language, then, for any particular architecture, should be called its "prime" language.  An asynchronous architecture would have a different prime language than a VonNeumann one, etc.
 ----
-The metric for "text-wise reduction" should incorporate a constant factor based on (non-identifier) symbols used in the language and source text. These factors will be the same across all languages implemented (i.e. designed) for a given architecture (e.g. [[wiki:VonNeumannArchitecture|VonNeumannArchitecture]] vs. Symbolics) and will be a measure of the significance of the symbol; i.e. the topology of the language tokens. (These terms, alas, will also need to be fleshed out and defined.)
+The metric for "text-wise reduction" should incorporate a constant factor based on (non-identifier) symbols used in the language and source text. These factors will be the same across all languages implemented (i.e. designed) for a given architecture (e.g. [[wiki:VonNeumannArchitecture|VonNeumannArchitecture]] vs. Symbolics) and will be a measure of the significance of the symbol; i.e. the topology (homology?) of the language tokens. (These terms, alas, will also need to be fleshed out and defined.)
 ----
 The concept assumes that the source language and machine language are using equal word-size of 8 bits.  If not, the formula needs adjusted to maintain the ideal of a 1:1 comparison between machine language and source text approximate equivalency of "chunk" size.
+____
+You could probably shave off extra bytes on your keywords so as not to be penalized by making your language readable, down to 1 byte per keyword (if you have more than the letters of the alphabet, you might have to count 2 bytes per keyword, etc.).  But then, should you be rewarded for wordy keywords?  Isn't PROC an equal and unambiguous substitute for PROCEDURE?
