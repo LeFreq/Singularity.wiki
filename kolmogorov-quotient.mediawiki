@@ -1,6 +1,6 @@
 Quantifying language expressivity (or succinctness) or "Ending the Language Wars", based on work by Andre Kolmogorov who invented the field of '''Algorithmic Information Theory'''.  The basic idea is that you can ''quantify'' the complexity of something by measuring how ''big'' a computer program you need to perform the function or operation.
 
-Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to make the complex ''simpler'' via it`s language constructs.  Then you can use Algorithmic Information Theory to measure the expressivity of your language:  how well it reduces the complexity of your code.
+Let's say you want to explore the notion of ''quantifying'' the amount of elegance a programming language provides. That is, the amount a high-level language is able to make the complex ''simpler'' via it`s language constructs.  Then you can use Algorithmic Information Theory to measure the succintness of your language:  how well it reduces the complexity of your code.
 
 Proper expressivity means more than a host of sophisticated constructs for common operations, but also a reduction of ambiguity in what is happening, so that a glance can lead the reader to understand what the programmer was saying.
 
