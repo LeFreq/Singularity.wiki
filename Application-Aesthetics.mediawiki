@@ -39,7 +39,7 @@ You application is composed of data from the computer's point of view, yet this 
 
 [[ZeroSuperflousNames]]
 
-''The computer has such a vast space of creation that it should be seen as infinite, just as math.  This puts a big task upon the systems administrator and programmer to apply meaning to it all.''
+''The computer has such a vast space of creation that it should be seen as infinite, just as math.  This puts a big task upon the systems administrator and programmer to apply meaning to it all.  Do not create more problems by adding superfluous visual noise or dialogs.''
 
 Mathematics uses domains, dimensionality, and number layout or concepts like "closed objects" within geometry to keep items separate.  Try these.
 
