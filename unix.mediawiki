@@ -3,8 +3,10 @@ Note2:  some of the idea below have been updated to more interesting.
 
 Unix already partly implements the concepts of the GOOP for a data ecosystem.  If shell scripts are considered the "objects with a name", then it has a uniform API with pipe operators and input> and output< flows.
 
+
 I conject that all commands in unix can and ''should'' be done in a [[Rule of Four]] fashion.  Everything else should build from there allowing customization, understandability, community improvement, and ease of maintenance (due to self-documenting nature).
 
+Thereby, four levels of order:  lateral (using pipes), hierarchical (using < and > or similar), parameters (on the command itself), and function NAMEs (each object/app has a different name, describing it`s purpose and becoming part of the language like Forth).
 
 XXX this is mostly wrong:  must think in tgerms of applications, not admin.
 Sysadmin commands:
