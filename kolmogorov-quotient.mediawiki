@@ -39,3 +39,5 @@ The metric for "text-wise reduction" should incorporate a constant factor based 
 The concept assumes that the source language and machine language are using equal word-size of 8 bits.  If not, the formula needs adjusted to maintain the ideal of a 1:1 comparison between machine language and source text approximate equivalency of "chunk" size.
 ____
 You could probably shave off extra bytes on your keywords so as not to be penalized by making your language readable, down to 1 byte per keyword (if you have more than the letters of the alphabet, you might have to count 2 bytes per keyword, etc.).  But then, should you be rewarded for wordy keywords?  Isn't PROC an equal and unambiguous substitute for PROCEDURE?
+----
+The formula will ultimately gravitate towards an architecture's [[prime]] language.
