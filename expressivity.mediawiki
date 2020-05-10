@@ -17,4 +17,13 @@ The expressivity of your language, then is '''base_language_count / test_languag
 
 This value should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly.
 
+One should also record, for discussion, number of "equal programs". By which I mean, the number of programs fluent programmers of the language agree that are the best and equivalent solutions to the problem. (further: "equivalent solutions" are those who's output is the same for every input.) Languages which have a large number of equal programs say something interesting the programming language or the types of programmers the language attracts. 
+
+(*) "standard suite of common programming tasks...": I see two main categories:
+
+* Data-processing suite, limited to simple text I/O (computation towards the machine)
+* GUI suite (computation towards the user)
+
+The purpose of this idea is to end the tiring language wars about whose language is the best. By giving a quantitative metric, people can at least argue better.
+
 Once you've made an expressive or higher-''level'' language, you can move onto [[elegance]].
