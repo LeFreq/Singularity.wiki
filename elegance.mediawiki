@@ -6,7 +6,7 @@ Elegance can be calculated thusly: '''2/#_of_equivalent_programs'''.
 
 The closer this is to 1.0, the closer code is to its '''ideal elegance'''.
 
-One should also discuss what is meant by "equal programs". By equal programs, I mean the number of programs whose output is the same for every input, with no gratuitous code.  Languages which have a large number of equal programs say something interesting about either the programming language or the types of programmers the language attracts. What it says, I don't know.... :^/
+One should also discuss what is meant by "equal programs". By equal programs, I mean the number of programs whose output is the same for every input, with no gratuitous code.  Languages which have a large number of equal programs say something interesting about either the programming language or the types of programmers the language attracts.
 ----
 Side-talk for the newbies...
 
