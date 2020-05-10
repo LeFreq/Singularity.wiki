@@ -1,1 +1,7 @@
-The elegance of a ''program'' is a factor of bytes of code, completeness, 
+The '''elegance''' of a program is a factor of bytes of code and completeness.  (Software engineers often include something like "precision of thought", but this is already included in the concept of completeness.)
+
+Since the number of bytes of code is dependent on the language constructs that the programming environment provides, it is dependent upon and related to your language's ''expressivity''.
+
+Elegance can be calculated thusly: (2/#_of_equivalent_programs). 
+
+The closer this is to 1.0, the closer it is to its ideal elegance.
