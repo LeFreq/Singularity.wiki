@@ -11,3 +11,6 @@ One should also discuss what is meant by "equal programs". I mean, the number of
 Side-talk for the newbies...
 
 There is always at least two equivalent programs to a given programming task:  one that optimizes space and one that optimizes time.  Hence, the numerator is 2.  
+----
+See also:
+* [[wiki:KolmogorovQuotient]]
