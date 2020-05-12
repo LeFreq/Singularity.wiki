@@ -1,6 +1,6 @@
 For any specific architecture, there is only one ''prime'' language: the language that expresses and maps the physical limitations of the hardware onto the optimal lexical architecture (not regarding a few cosmetic, syntactical flourishes).
 
-It's entirely possible that such a language might start with assembly or machine-code mneumonics, and then continue to add structures, like macros, parameterized macros (functions), self-contained encapsulations of functions with data (codons? essentially "objects" in assembly)], and so forth, to add more structure to your language.
+It's entirely possible that such a language might start with assembly or machine-code mneumonics, and then continue to add structures, like macros, parameterized macros (functions), self-contained encapsulations of functions with data (genes? essentially "objects" in assembly)], and so forth, to add more structure to your language.
 
 XXX What follows is out-of-date.
 
