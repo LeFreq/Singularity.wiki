@@ -5,3 +5,5 @@ For example, an OS for developing a simulation engine (for CAD or 3-d graphics) 
 It might be that were in a nascent area of digital computing where one-size-fits-all approach is used because of an absence of real computer architecture to understand how to build efficient machines for mundane tasks.
 
 An ASIC, for example, could be all one will ever need to perform secretarial duties and the rest of the GUI and such is really a distraction and source of technical difficulties.
+
+A system like Unix, for example, is good for building apps.  But most computer use involves using just a handful of them.
