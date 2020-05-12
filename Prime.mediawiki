@@ -1,5 +1,7 @@
 For any specific architecture, there is only one ''prime'' language: the language that expresses and maps the physical limitations of the hardware onto the optimal lexical architecture (not regarding a few cosmetic, syntactical flourishes).
 
+It's entirely possible that such a language might start with assembly or machine-code mneumonics, and then continue to add structures, like macros, parameterized macros (functions), self-contained encapsulations of functions with data (codons? essentially "objects" in assembly)], and so forth, to add more structure to your language.
+
 XXX What follows is out-of-date.
 
 A prime aims for a minimal syntax, without losing any expressivity, that is fully object-oriented.  It is the language (potentially) used for PositionOS.  Consider it, perhaps, the endpoint of the mythical Python3000.  It is provably [[kolmogorov quotient|optimal]] within a small constant difference (provided no one implements a sub-byte programming language).
