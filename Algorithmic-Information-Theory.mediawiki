@@ -1,4 +1,5 @@
 Algorithmic Information Theory is a neat concept whereby you quantify the ''knowledge'' in a stream of data, by how small you can make the algorithm to ''reproduce'' that stream.   The bigger the algorithm to create the stream, the higher the "algorithmic information" or ''complexity'' contained in the data.
+
 The highest conceived complexity of data is called the '''Omega number''', imagined by Gregory Chaitin.  Take all possible turing machines (iterating on the most simple turing machine and going upwards), and print a 1 if it halts and a 0 if it doesn't it.  This becomes the Omega number.
 
 This number is considered to have the highest theoretical algorithmic complexity possible.  That means it is more unpredictable than best pseudo-random number stream.
