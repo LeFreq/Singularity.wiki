@@ -2,6 +2,8 @@ For any specific architecture, there is only one ''prime'' language: the languag
 
 It's entirely possible that such a language might start with assembly or machine-code mneumonics, and then continue to add structures, like macros, parameterized macros (functions), self-contained encapsulations of functions with data (a "nucleus":  essentially "objects" in assembly)], and so forth, to add more structure to your language.
 
+One might ask, then, is there one idealized operating system for a given architecture?  Sorta.  It goes deeper into [[metaphysics]] and transcends the machine:  data.  You're building machines to either simulate the universe or to manipulate data and build knowledge.  This project focusses on the latter.  So one might say there are two equal systems:  singularity and simulators.
+
 XXX What follows is out-of-date.
 
 A prime aims for a minimal syntax, without losing any [[expressivity]], that is fully object-oriented.  It is the language used for PositionOS.  It is provably [[kolmogorov quotient|optimal]] within a small constant difference (provided no one implements a sub-byte programming language).
