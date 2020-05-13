@@ -17,6 +17,8 @@ The expressivity of your language, then is '''base_language_count / test_languag
 
 This value should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly.
 
+Program test size should be large enough to make keyword choices negligible.  Or one could consider replacing function names and keywords with a minimal identifier/symbol as substitute for the purpose of measuring.
+
 One should also record, for discussion, number of "equal programs". By which I mean, the number of programs fluent programmers of the language agree that are the best and equivalent solutions to the problem. (further: "equivalent solutions" are those who's output is the same for every input.) Languages which have a large number of equal programs say something interesting the programming language or the types of programmers the language attracts. 
 
 (*) "standard suite of common programming tasks...": I see two main categories:
