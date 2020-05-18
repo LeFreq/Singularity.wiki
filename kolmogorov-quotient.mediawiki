@@ -19,9 +19,6 @@ The '''expressivity''' of your language, then is '''base_language_count / test_l
 Since we're adding maintainability into the mix, we have to define a second factor.
 
 The '''elegance''' of your code, related and dependent on the ''expressivity'' of your language, is '''(2/#_of_equivalent_programs)'''.  The closer this is to 1.0, the closer it is to its '''ideal elegance'''.
-
-Since time vs. space is equal in importance (or "tradeoff value"), the equation must deal with two possible implementation ideals. That means that #_of_equivalent_programs should be ''at least'' 2.  This has not yet been evaluated in hardware architectures (beyond von Neumann?) which may have some other tradeoff.
-
 The kolmogorov quotient then combines these:
 
 '''KQuotient''' = '''elegance * expressivity''' = '''(2/#_of_equivalent_programs)*(base_language_count/test_language_count)''
