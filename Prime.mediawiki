@@ -44,7 +44,8 @@ Must think about function objects (verbs) vs. storage objects (nouns?)
 Format for accessing hardware.  Hardware devices in all-caps.
 * AudioFile << HDD1
 * AudioFile >> SPEAKER0
-
+----
+Note, that this concept applies equally to human languages:  that eventually all languages, for a given species of Man (like the architecture of a machine), will gravitate towards '''one language'''.
     
     
      
