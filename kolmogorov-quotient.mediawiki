@@ -1,4 +1,4 @@
-XXX This text is out of date.  Separate into [[expressivity]] and [[elegance]].
+XXX This text is out of date.  It has been separated into [[expressivity]] and [[elegance]] and only combined in the Kquotient as an experiment whose utility is unknown.
 
 Quantifying language expressivity (or succinctness) or "Ending the Language Wars", based on work by Andre Kolmogorov who invented the field of [[Algorithmic Information Theory]].  The basic idea is that you can ''quantify'' the complexity of something by measuring how BIG a computer program you need to ''reproduce'' the complexity of it.
 
