@@ -17,7 +17,7 @@ The expressivity of your language, then is '''base_language_count / test_languag
 
 This value should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly.
 
-Program test size should be large enough to make keyword choices negligible.  Or one could consider replacing function names and keywords with a minimal identifier/symbol as substitute for the purpose of measuring.
+Program test size should be large enough to make keyword choices negligible.  Or one could also consider replacing function names and keywords with a minimal identifier/symbol as substitute for the purpose of measuring.
 ----
 Out of date:
 (*) "standard suite of common programming tasks...": I see two main categories:
