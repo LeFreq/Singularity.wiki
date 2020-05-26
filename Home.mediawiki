@@ -98,3 +98,7 @@ the Singularity?  Well, you could argue that this project will take you to the e
 Security is like the immune system of the OS.  Of the 10 commands or so, each one allows you to set who can do the same to your machine.
 
 Anyway, if this sounds interesting to you, click "watch" and follow the project or add a star so others may find it.  See [[acknowledgements]] for influencers of the project.  Thanks!
+----
+NOTE:  This initiative has perhaps been superseded.  The Unix architecture can be slightly updated and perform all of these architectural design goals.  Pipes communicate across objects laterally (friends), while < and > communicate upwards and downwards to parents and siblings.  A third dimension of order arises from allowing the abstraction of data to go from atomic elements (single numbers) to containers of such items and processed iteratively.  These containers can be homogenous and delineated with a special symbol set (), while heterogenous containers can be delineated with another [].
+
+This pretty much encodes the whole wisdom of order for this universe--three dimensions of data transference, plus the operations in Time.  You may be seated.
