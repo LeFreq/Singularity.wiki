@@ -67,6 +67,15 @@ An '''assembler''' is partly a low-level compiler in this definition, because it
 So that's the stack.  Now what do you do?
 
 === Gathering the Four Forces ===
+/* To be integrated:
+ What are the main components to master a domain vis. software?
+
+1. Investigate all corners of applicability:  have you covered every use case and interveiwed all participants?  Expertise of domain. (Divide)  Until this you cannot conceivably grok the problem to get to the next step (you have not digested the problem).
+2. Categorization: Compartmentalization into domains of order.  Find the proper “crystalization” of the parameters by comparing your idealized understanding working in your head to the non-software ordering of their domain in the world:  which is the better fit until you get to the perfect one.  (Encapsulate)
+3. Implemenation.  How to structure the problem best, given the tools you have available, like databases, graphical APIs, etc. and limits of hardware (save for last cycle)?  Engineering (Conquer)
+4. User interface.  You;ve made something new.  You have to figure out how to interface your data back-end to the users.  Coordination. Minimize (Optimize returns to #1)
+
+For pair programming, consider a 1,3,2,4 ordering, like a discrete combustion piston engine.  This leads to the question of monolithic software applications.  Should we be writing applications like this?  No.  That's what this project (Singularity) is for.*/
 
 '''Divide''' and '''Conquer''' you know by now and are the basics of every computer science course.  Basically, instead of tackling the large problem, you break it down into smaller problems that you ''can'' solve and conquer ''that''.  So to understand the other two....  What does OOP get you, for example?  ''Modularity''.  This is what I'm calling "encapsulate".  This was previously gained by named functions (and files).  Include data with your functions and you have ''encapsulation''.  Put a name on it and you have an ''object''.  OOP begins there.  The idea is to have everything relevant to the task travel around with some handle in which it can be referenced.
 
