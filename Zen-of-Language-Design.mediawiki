@@ -64,3 +64,4 @@ I'm putting this here until I remember where else I put these maxims.
 * If your code is using double indirects, fine.  But if you're doing triple indirects, you're breaking the system and your idea of the problem is wrong.  
 * If your code isn't using sound architecture, you'll be using up to 0.01*2<sup>n-1</sup> more [[LOC|code]] than necessary.  Learn about the [[GOOP]].
 * If your code exists in isolation, you've lost your chance at immortality.  Join the PositionOS project (aka Singularity) and be saved.
+* Your language should use keywords and names only for architectural structure (including variable names on the latter, but of course:  functions, objects, modules, files).  The ambiguity of looping shows that it is possibly the wrong architecture.
