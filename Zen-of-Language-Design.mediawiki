@@ -2,11 +2,11 @@ In the end, python may not be good enough for our perfected operating system.  T
 
 First of all, distinguish between engineering and architecture.  Engineering focuses on hardware parsimony, while architecture focuses on constructs or structures for conceptualizing the problem.  Both come together to make the [[prime|perfect language]].
 
-Next, compare to human language.  You don't need to invent a new language because you learned new things and want to express new things.  However, sometimes you need precision for engineering things down at the root level.  In English this is math or predicate calculus.  In software, this is the CPU instruction set.
+Next, compare to human language.  You don't need to invent a new language because you learned new things and want to express new things.  However, sometimes you need precision for engineering things down at the root level.  In English this is math or predicate calculus.  But this is too much work for general communications, where we share enough knowledge to communicate with higher-level ideas.  In computers, the CPU instruction set forms the basis of this low-level communications.
 
-Consider the issue about an architecture's [[prime]] language:  that there is every one perfect language for a given architecture that all languages will pine for or converge to.
+Consider the issue about an architecture's [[prime]] language:  that there is every one perfect language to which all languages "experiments" will yearn or converge on a given architecture, absent a few cosmetic differences.
 
-Then, know that keywords are to stand for these architectural tools, while symbols should be used for the engineering hardware.  A distinct type is an architectural tool at the user level, although an engineering element, so these need special-cased (as perhaps all boundary cases), like having their own keyword ("type" in C).  So what keywords have been misused in languages?
+Then, know that keywords are to stand for these architectural tools, while symbols should be used for the engineering hardware.  This is to match the aesthetic of the true nerd:  concise and precise.  A distinct type is an architectural tool at the user level, although an engineering element, so these need special-cased (as perhaps all boundary cases), like having their own keyword ("type" in C).  So what keywords have been misused in languages?
 
 *if:  should you use words for this?  No, use ternary symbols for if/then/else and switch/case for larger groups beyond ~2.
 * maybe arbitrary higher-level groupings keyword "group", capable of taking 1-4 parameters:  function, module, package, application.  These should be anonymized and have constructs for adding arbitrary levels of grouping code.  But, you don't group these for execution order, you do it for conceptual and architectural order.
