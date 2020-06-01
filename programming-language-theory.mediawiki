@@ -4,6 +4,8 @@ If we're making the perfect operating system, we need the perfect programming la
 
 XXXthis text out-of-date, see [[prime]] language discussion.
 
+Language should have automatic construct to send items to "standard error" and "keyboard in".
+
 How does programming language theory evolve?  The theory of languages is like the development of raw substrate of the [[epistemology|cosmos and the nature of <i>difference</i>]] into:
 # number and symbol, 
 # arithmetic and logic, 
