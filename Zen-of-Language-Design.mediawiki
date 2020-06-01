@@ -2,6 +2,8 @@ In the end, python may not be good enough for our perfected operating system.  T
 
 First of all, distinguish between engineering and architecture.  Engineering focuses on hardware parsimony, while architecture focuses on constructs or structures for conceptualizing the problem.  Both come together to make the [[prime|perfect language]].
 
+Next, know that keywords are to stand for these architectural tools, while symbols should be used for the engineering hardware.
+
 So besides assignment, basic math operators, looping construct, and a conditional, which gives us any computable function (Turing machine, or about FORTRAN level), we can go further and make a universal Turing machine by adding named functions (getting us to something like C).  After this is encapsulation (OOP and Python or C++) and then peer-to-peer based, message-passing models (Prime and PositionOS).  Pass this, no one's imagined, but the visualization will allow rapid experimentation and navigating the search space for interesting new directions quickly.
 
 XXSo, taking a cue from the Forth programming language, we're going to start with the simplest programming language possible and add our more advanced constructs (like named routines) on top of it.
