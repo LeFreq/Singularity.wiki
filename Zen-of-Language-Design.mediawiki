@@ -1,5 +1,7 @@
 In the end, python may not be good enough for our perfected operating system.  The syntax is a little noisy and juvenile (don't get me wrong; python is great, but we're aiming for perfection), like using english words instead of tokens.
 
+First of all, distinguish between engineering and architecture.  Engineering focuses on hardware parsimony, while architecture focuses on constructs or structures for conceptualizing the problem.
+
 So besides assignment, basic math operators, looping construct, and a conditional, which gives us any computable function (Turing machine, or about FORTRAN level), we can go further and make a universal Turing machine by adding named functions (getting us to something like C).  After this is encapsulation (OOP and Python or C++) and then peer-to-peer based, message-passing models (Prime and PositionOS).  Pass this, no one's imagined, but the visualization will allow rapid experimentation and navigating the search space for interesting new directions quickly.
 
 XXSo, taking a cue from the Forth programming language, we're going to start with the simplest programming language possible and add our more advanced constructs (like named routines) on top of it.
