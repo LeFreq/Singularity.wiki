@@ -2,6 +2,6 @@
 
 A measure of your code base by number of lines.  This project doesn't count comments or docstrings.  But these can be grouped in a different metric.  Probably they should be close to 1:1.
 
-Raw assembly code (without macros) is the base measure for checking how much gain you can get with good architecture.  I'd guess that this is roughly 10x more than massaged code, containing subroutines or macros. 
+Raw assembly code (without macros) is the base measure for checking how much gain you can get with good architecture.  I'd guess that this is roughly 10x more than massaged code, containing subroutines or macros. See [[]].
 
 BTW, you should pay your programmers ~20-50% more if you require them to document code to this standard.  You're asking them to give you their mind.
