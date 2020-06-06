@@ -1,6 +1,6 @@
 For any specific hardware architecture, I claim that there is only one ''prime'' language: the language that expresses and maps the physical limitations of the hardware onto the optimal lexical architecture (not regarding a few cosmetic, syntactical differences).  (See also [[kolmogorov quotient]].)  That is, the "vanishing point" for computer languages (where they ultimately head off to) is/was to get computers to *efficiently* do stuff (the engineering) as *elegantly* as possible (the architecture).  This "prime conjecture", I'll call it, says these are the only two concerns for programming language design and, further, that you only need one language to do this (which would save the industry $''billions'').
 
-Do you have to change to a language other than English when you want to express engineering vs. religion, say?    Human language will probably also converge eventually to it`s "prime" expression, at least for a given species/origin.
+Do you have to change to a language other than English when you want to express science vs. religion, say?    Human language, by the way, will probably ''also'' converge into it`s "prime" expression, at least for a given species/origin, like speaking Esperanto.
 
 It's entirely possible that such a language might start with assembly or machine-code mneumonics, and then continue to add structures, like macros, parameterized macros (functions), self-contained encapsulations of functions with data (a "nucleus":  essentially "objects" in assembly)], and so forth, to add more structure to your language.
 
