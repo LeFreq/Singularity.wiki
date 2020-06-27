@@ -30,6 +30,17 @@ So to clear up some long-standing confusion: a "class" is a "type" until it's in
 
 If all this is a bit much for you, steer back to the [[OneTruePath]].   If it's not, get ready for the next [[Zen Code|Object Revolution]]!
 
+If '''Objects''' are the right architecture for a data ecosystem and complex data architectures, then ''constraints'' are the right engineering.  '''Asserts''' can be repurposed to accept object conditions and delegate to other objects to attempt to meet the constraint and fail if and when the object(s) in the condition 
+
+Also, the keyword "in" and concept of set membership is a generalizable construct transcends any data or application
+
+membrane:  
+# for -- to, 
+# function - assign, 
+# data in- dataout, 
+#input in-print out.
+# math operations (the -1)
+
 Here endeth the lesson.  Please return to your [[Zen Code#The Chill-out Lounge|seats]].
 ----
 See also:
