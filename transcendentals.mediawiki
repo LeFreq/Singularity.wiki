@@ -13,15 +13,15 @@ Some new domains for meta-philosphy (?):
 * The domain of the Internet and computer screen is I, imaginary/virtual; I, robot.
 * The domain of the objects in the real world (?) is D.
 
-The domain of (human?) thought is T.  It's predicates, expressions, statements may or may not be spoken, written, expressed.
-The domain of sentential logic is P.  It may or may not be written.
-The domain of predicate calculus (or whatever domain for robotics thought): B.  It may or may not be revealed.
+*The domain of (human?) thought is T.  It's predicates, expressions, statements may or may not be spoken, written, expressed.
+*The domain of sentential logic is P.  It may or may not be written.
+*The domain of predicate calculus (or whatever domain for robotics thought): B.  It may or may not be revealed.
 
 *The number 1 is transcendental in Q.
 *The symbol pi is transcendental in A.
 *The transcendental number e transcendental in R.
 *The transcendental number i in C.
-* 0 transcends them all
+* 0 transcends all numerical domains.
 * nodes dots and edge lines are transcendental in O.
 
 *0 is the meaningful intersection between R and C.
