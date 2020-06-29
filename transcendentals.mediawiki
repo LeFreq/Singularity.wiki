@@ -11,6 +11,7 @@ Some new domains for meta-philosphy (?):
 * a vertex and an edge are transcendental in domain O?Huegonot:  Geoff Chessire?.
 * The realm of a robots mind is Y.
 * The domain of the Internet and computer screen is I, imaginary/virtual; I, robot.
+* The domain of the objects in the real world (?) is D.
 
 The domain of (human?) thought is T.  It's predicates, expressions, statements may or may not be spoken, written, expressed.
 The domain of sentential logic is P.  It may or may not be written.
