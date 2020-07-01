@@ -6,4 +6,9 @@ Given that, we'll assume that the boot CPU has loaded and executing our kernel i
 
 minimal OS: Pc
 
-I'm going to wait until THERE'S MORE FUCKING ORDER to AMERICA.
+I'm going to wait until THERE'S MORE FUCKING ORDER to AMERICA.  Done...
+
+Okay. What is the proper op-code or instruction set for a processor on a [[general purpose machine]]?
+
+The general-purpose machine requires... [[STUB]]
+
