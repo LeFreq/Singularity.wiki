@@ -1,4 +1,6 @@
 [[STUB]]
+Much of the former content here has been moved to the [[GOOP]].
+
 The computer is generally a serial-access, Turing machine accessing a single datum at once, so the presence of an array is already a signal that a poor architecture is in place, because no computer and few programs use data in such a way at the engineering level.  Even a database table hardly is the natural form of interaction, other than data that is integrated like an excel spreadsheet where numbers are added together between rows.
 
 NewStudent >> UniversityRegister
