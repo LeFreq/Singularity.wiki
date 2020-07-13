@@ -1,0 +1,3 @@
+C++ gets my adulations for really developing the concept of '''encapsulation''' and inventing the idea of '''inheritance'''.  Where it went wrong is polymorphism.  
+
+It`s other weakness is the delineation of private vs public members.  A better solution can be seen from biology and cellular interaction.  There are only a few ways data goes in and out of a cell and interacts with the whole.  Four main divisions are noted:  hierarchical interactions, lateral interactions, containers, and immune system.
