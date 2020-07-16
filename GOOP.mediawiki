@@ -45,6 +45,10 @@ membrane:
 
 Here endeth the lesson.  Please return to your [[Zen Code#The Chill-out Lounge|seats]].
 ----
+Rise:
+
+Your data and programming environment should provide standard ways in which to inspect objects (outside the objects knowledge) and also get a handle, probably from the higher app, in which to connect to an inner objects data-in stream.
+----
 See also:
 * [[Gospel of Data Ecologies]]
 ----
