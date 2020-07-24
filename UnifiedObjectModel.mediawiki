@@ -22,9 +22,12 @@ Some object don't need run?  Like a lock object to protect the contents of the o
 
 ==Polymorophism ==
 
+Polymorophism is generally an suboptimal solution.
 Polymorphism works like this.  Each object accepts one type, but big objects are composed of several smaller objects, so that the bigger object can delegate different inputs (>>) to its respective components (a switch/case type sieve).
 
 == Structure ==
+
+There are at least 4 object types dilineated by a keyword:  self or meta object which can query other objects and inspect them, container objects which can hold other objects, security or sentinal objects which can access hardware, ...
 
 Objects have four functions and a single storage attribute (that could be a single, long string, for example for the text of Shakespeare)
 
