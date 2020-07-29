@@ -10,3 +10,5 @@ Nodes without their 6 peers can broadcast their available slot and wait for a ne
 Data trying to reach a node has to keep track of which nodes it has visited and the OS makes sure that they don't go back to any such previous system.
 
 A NODE can limit the transferrence of packets based on message size, say a fraction of how much memory the NODE has.  Larger messages can be harder to send than smaller messages to ensure network sensitivity and build community based on efficient, terse messaging.
+
+Update:  if the device isn't mobile, 4 consistent nodes will do.  For mobile devices, one can work with 8 peers and still complete the whole.  
