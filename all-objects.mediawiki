@@ -1,0 +1,8 @@
+"All objects" (from front page) is perhaps a bit of a misnomer.  The [[epistemology]] of the OS calls for 4? different object-types, each with their own 
+API.
+
+* '''standard''' objects, mentioned in the [[GOOP]], having 4 functions.
+* '''container''' objects, adding indexing and size.
+* '''self''' objects, which can inspect other objects.
+* '''hardware''' objects, which can access privileged services of the OS.
+
