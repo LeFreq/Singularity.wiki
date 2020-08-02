@@ -1,0 +1,7 @@
+'''Containers''' are objects that hold other objects (sometimes I called them meta-objects, since one hardly uses them directly) get all of the methods of [[standard objects]], plus 2 to 4 additional methods: 
+
+* the index operator[],
+* or containment test (in)
+
+This is a preliminary exploration.  It may be that more methods will be necessary, like size or a test for non-zero, yet I believe these can be accommodated with get_state.... [[STUB]] 
+
