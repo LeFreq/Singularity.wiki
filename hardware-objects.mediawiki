@@ -1,0 +1,7 @@
+Hardware objects all the data ecosystem to be ''hardware independent''.
+
+API follows standard objects:
+* byte-type or word-type << myHardware
+* myHardware >> (stream of data)
+* clone object for other apps to use the device
+* getstate? 
