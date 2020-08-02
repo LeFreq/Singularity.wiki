@@ -6,4 +6,4 @@
 * [[hardware objects]], which can access privileged services of the OS,
 * [[numeric objects]], which have standard math operators and comparisons.
 
-Q:  Is it the case that any sufficiently-sophisticated OS has to allow the possibility of a viral takeover?
+Q:  Is it the case that any sufficiently-sophisticated OS will allow the possibility of a viral takeover?
