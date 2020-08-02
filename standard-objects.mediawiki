@@ -15,7 +15,5 @@ All objects are subservient to super classes and are not allowed to pester their
 
 Each object should have a piece of canonical data returned from the object when it is used in an expression, like a variable. This should be affiliated with the object`s SWEAR contract.  It could be the cursor position of a database object or properties of a window object, etc.  (Python users:  This is their REPR data, which differentiates itself from the STR data which might be output with the run method.)
 
-
-# Meta-objects (''containers'') get 2 to 4 additional methods: the index operator[], containment test, count (How many objects are in the container?), and non_zero (is it empty?). 
 # All objects should contain '''metadata''' to store: point_of_origin (an Internet address to get new versions), version, PayPal_ID. 
 # ???'''Object initialization''' can take any serial data stream (like reading a file), and whip it into the construct the data was designed for (a video, for example):  VideoMP4("\marshalled\media\myvideo.mp4") will load and initialize the object.  That construct can then be interacted with through the special five methods.  >> might allow you to add frames to the video, for example (frameData >> myvideoobject), or maybe the object is a player and will queue up the item.  '''Metaclasses''' take any other ''type'' and spit out another ''class''.???  This was to make use of optimizations available at object creation, but may be irrelevant.
