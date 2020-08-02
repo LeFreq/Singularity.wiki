@@ -1,9 +1,9 @@
-"All objects" (from front page) is perhaps a bit of a misnomer.  The [[epistemology]] of the OS calls for 4? different object-types, each with their own 
-API.
+"All objects" (from front page) is perhaps a bit of a misnomer.  The [[epistemology]] of the OS calls for 5 different object-types, each with their own API.
 
 * [[standard objects]], mentioned in the [[GOOP]], having 4 functions.
 * [[container objects]], adding indexing, containment, and possibly others.
 * [[self objects]], which can inspect other objects and access their data.  (methods:  giveid, anchor
-* [[hardware objects]], which can access privileged services of the OS.
+* [[hardware objects]], which can access privileged services of the OS,
+* [[numeric objects]], which have standard math operators and comparisons.
 
 Q:  Is it the case that any sufficiently-sophisticated OS has to allow the possibility of a viral takeover?
