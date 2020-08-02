@@ -1,4 +1,4 @@
-'''''NOTE:  Needs updated:  numeric types won't conform to anything but number.'''
+'''''NOTE:  Needs updated:  numeric types won't conform to anything but number, for example.  But the essence remains:  [[all objects|all types]] should conform to a [[all objects|few forms]].'''
 
 OOP has gotten very confused.  Besides reaching a plateau of "everything is an object" and templating systems to re-use code in different contexts, it has never reached even it`s noble goals of re-useable code.  ''That'' had been one of the goals of OOP, not theoretical purity or saving code, although that it can achieve as well.  This document creates a new level of understanding through the application of ''philosophy'', namely [[epistemology]] and [[metaphysics]], answering problems with [[ontology|object hierarchies]] to make a ''loosely-coupled'', ''modular'', ''re-useable system'' of objects.
 
