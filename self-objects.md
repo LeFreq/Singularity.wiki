@@ -1,0 +1,1 @@
+Self objects are for inspecting objects, checking on their behavior perhaps, or variables used.  They could be security objects for example.
