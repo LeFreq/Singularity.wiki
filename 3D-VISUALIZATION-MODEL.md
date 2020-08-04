@@ -20,7 +20,5 @@ Notes on the visualization:
 * '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 *sphere shouldn't be labeled, per se -- let the user remember how to find things in the search space by it's visual signature relative to other objects.  Users can "mark" objects they like with their own color -- that's better than any label getting in the way.
-
-Questions remaining:  do we capitulate and allow data to be organized separately from objects?
 ----
 If a programmer combines (composits) two objects together, creating a new, higher-level object, s/he has conjoined two different parts of the ecosystem and the data visualization holding the two, formerly disparate objects, move together.  Such a use represents new epistemological order.  This rule creates galaxies of linked schools of thought.
