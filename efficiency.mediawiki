@@ -1,0 +1,6 @@
+There are four different kinds of efficiency with regard to the computer:
+
+* [[software efficiency]]
+* [[hardware efficiency]]
+* [[user-interface efficiency]]
+* [[data efficiency]]
