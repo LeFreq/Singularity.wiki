@@ -7,4 +7,6 @@ The main systemic premise is to reduce superfluous information on screen while m
 Apple's display-writeable keys are an interesting solution to the key-symbol-function mapping problem.  One still has to try to divine the best symbols to use....
 
 ----
-All terminal input should speak in computer-neutral imperative logic.  Instead of "What is your name?", the computer should print "Enter name:" (if there is no earlier dialog explaining what the input is for).  Instead of "Would you like to play again Y/n?", the smart programmer says "Press ENTER to play again, or Q for quit".  This makes the relationship between user and computer less fraudulent:  the computer is not trying to imitate a human (where questions are normal--the computer has NO questions), it is gathering the data in order for the program to function.
+All terminal input should speak in computer-neutral imperative logic.  
+*Instead of "What is your name?", the computer should print "Enter name:" (if there is no earlier dialog explaining what the input is for).  *Instead of "Would you like to play again Y/n?", the smart programmer says "Press ENTER to play again, or Q for quit".  This makes the relationship between user and computer less fraudulent:  the computer is not trying to imitate a human (where questions are normal--the computer has NO questions), it is gathering the data in order for the program to function.
+*
