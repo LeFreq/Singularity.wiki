@@ -5,5 +5,3 @@
 * [[self objects]], which can inspect other objects and access their data.  
 * [[hardware objects]], which can access privileged services of the OS,
 * [[numeric objects]], which have standard math operators and comparisons.
-
-Q:  Is it the case that any sufficiently-sophisticated OS will allow the possibility of a viral takeover?
