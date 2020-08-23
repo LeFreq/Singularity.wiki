@@ -1,4 +1,4 @@
-Hardware objects all the data ecosystem to be ''hardware independent''.
+Hardware objects allow all of the other objects in the data ecosystem to be ''hardware independent''.
 
 
 Hardware objects will probably have a special language syntax to attach to other (standard) objects.
