@@ -1,3 +1,5 @@
+A note from the future:
+
 AI, as envisioned from this project, is like a query engine, perhaps from remote droids, that might wish to access the store of knowledge organized within the OS.
 
 A query might come in, in some [[structured query language]]....
