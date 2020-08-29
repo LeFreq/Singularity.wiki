@@ -1,5 +1,7 @@
 "All objects" (from front page) is perhaps a bit of a misnomer.  The [[epistemology]] of the OS calls for 5 different object-types, each with their own API.
 
+The traditional "API" of objects is completely wrong.  If you want encapsulation, you don't have an API at all.  So Singularity and the [[GOOP]] standardize "API"s into +/- 5 object types:
+
 * [[standard objects]], mentioned in the [[GOOP]], having 4 functions.
 * [[container objects]], adding indexing, containment, and possibly others.
 * [[self objects]], which can inspect other objects and access their data.  
