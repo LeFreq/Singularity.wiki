@@ -5,7 +5,7 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 * receive >>, 
 * send <<, 
 * query-object ?, 
-* whoami outputs a response when the object is used in an expression (repr in python).
+* whoami outputs a response when the object is used in an expression (str in python).
 
 A way to address parents or super classes above?
 
