@@ -1,4 +1,6 @@
-An ontology is a relationship to the world.  Most OOP heirarchies are ad hoc and not epistemologically sound nor metaphysically complete, hence the need to constantly tear-down when used in other contexts (like someone else's code) due to this:  '''they were never quite right to begin with'''.
+An ontology is a relationship to the world.  Most OOP heirarchies are ad hoc and not epistemologically sound nor metaphysically complete, hence the need to constantly tear-down when used in other contexts (like someone else's code) due to this:  '''they were never [[all objects|quite right]] to begin with'''.
+
+The ontology of the system has to be considered 1/4 of the total system, along with the software design, hardware design, and UI design.  The ontology is what allows all data to relate to all other data, so that you can have perfect sharing and re-useability.
 
 So, you may ask, how does one form such an "epistemologically sound and metaphysically complete" system?  
 
