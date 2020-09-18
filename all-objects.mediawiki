@@ -4,6 +4,6 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 
 * [[standard objects]], mentioned in the [[GOOP]], needing to bring data in and out, processing it in some cognitively-complete, simple fashion. 
 * [[container objects]], adding indexing, containment, and possibly others.
-* [[self objects]], which can inspect other objects and access their data.  
+* [[self objects]] (thanks Python!), which can inspect other objects and access their data.  
 * [[hardware objects]], which can access privileged services of the OS,
 * [[numeric objects]], which have standard math operators and comparisons.
