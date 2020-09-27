@@ -2,7 +2,7 @@ One day, a bizarre mediation went something like this:
 
 Samurai Jack was trapped in the future until some mean wizard Apu let him go.
 
-Few know that Samurai Jack was an elite coder.
+Few know that Samurai Jack was an elite coder, but Apu knew, and wanted him to create something with his skillz.
 
 Samurai Jack was SO good, he once turned a O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes".  (Something like:  "Will this simulated ball go into the simulated basket?")
 
