@@ -2,7 +2,7 @@ Perfect software architecture requires mastery of [[epistemology]] -- the study 
 
 [[STUB]]Good architecture reduces the complexity and size of your code base, partly by simply moving oft-used functions to the Operating System.  Things like record-locking (keeping other processes or threads from accessing the same part of a storage device), network queuing, writing to a screen.
 
-Taking a note from Shannon's information theory, we can turn the formula of entropy around and quantify ''knowledge''.  After all, what the program represent is '''knowledge''':  mastery of the problem such that you can quantify every minute detail. We just have to get rid of the negative sign.  
+Taking a note from Shannon's information theory, we can turn the formula of entropy around and quantify ''knowledge''.  After all, what the program represent is '''knowledge''':  mastery of the problem such that you can quantify every minute detail into a working program. We just have to get rid of the negative sign.  
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture (not the engineering, mind you).  The formula is:
 
