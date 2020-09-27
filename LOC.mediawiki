@@ -6,4 +6,4 @@ A line of code would count every line with a semicolon in C.
 
 Raw assembly code (without macros or function calls) is the base measure for checking how much gain you can get with [[SoftwareArchitecture|good architecture]] -- a Turing Machine.
 
-BTW, you should pay your programmers ~20-50% more if you require them to document code to this standard.  You're asking them to give you their mind.
+BTW, you should pay your programmers ~50-100% more if you require them to document code to this standard.  You're asking them to give you their mind.
