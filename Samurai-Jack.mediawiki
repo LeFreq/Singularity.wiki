@@ -10,7 +10,7 @@ Samurai Jack was SO good, he once turned a O(n<sup>4</sup>) problem into a O(1) 
 
 It is said that he was so good, he once transformed a whole OS and applications into a single ~100K executable, because "you didn't need to do all of that other stuff" and [[Metaphysics|"everything can be distilled into its essence"]].  
 
-:Translation:  The nature of data is interconnected.  All data, apart from pseudo-random numbers, is related to the real world, so he defined a [[epistemology|unified epistemological model]] and applied everything in the world to it.  [[CYBERSPACE|Three dimensions]] of visualization was all that it took.
+:Translation:  The nature of data is interconnected.  All data, apart from simulations, is related to the real world, so he defined a [[epistemology|unified epistemological model]] and applied everything in the world to it.  [[CYBERSPACE|Three dimensions]] of visualization was all that it took.
 
 Once he transformed a hardware fault into a simple software fix.  
 
