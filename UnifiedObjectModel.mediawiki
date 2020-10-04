@@ -39,7 +39,7 @@ A graphical window, for example might be composed of a text buffer object, menu 
 
 The only thing not directly part of the unified model is hardware input and output.  For this UPU (user io processors) might send in a complex data structure:  FrameObject << MOUSEIN.  This struct would be composed of a mouseevent (mousedown) and coordinates (x,y).  Actual tracking of cursor and moving it on the screen would all be handled by the UPU and not bother the objects.
 
-One could consider trying to find a linguistic partitioning for object groups (verbs, nouns, adverbs? prepositions?, …), much like human language.   Objects are generally the nouns and the operators the verbs.  Then what are the adjectives and adverbs, respectively?
+One could consider trying to find a linguistic partitioning for [[all objects|object groups]] (verbs, nouns, adverbs? prepositions?, …), much like human language.   Objects are generally the nouns and the operators the verbs.  Then what are the adjectives and adverbs, respectively?
 ----
 Two dimensions of interaction:
 * upwards/downwards:  str() to get identity or ?getstate, gives scalars.
