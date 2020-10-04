@@ -42,6 +42,6 @@ The only thing not directly part of the unified model is hardware input and outp
 One could consider trying to find a linguistic partitioning for [[all objects|object groups]] (verbs, nouns, adverbs? prepositions?, …), much like human language.   Objects are generally the nouns and the operators the verbs.  Then what are the adjectives and adverbs, respectively?
 ----
 Two dimensions of interaction:
-* upwards/downwards:  str() to get identity or ?getstate, gives scalars.
-* in/out:  >> and << 
+* host environment, giving upwards/downwards:  the apps identity itself (outside view) identifiable by the host environment (perhaps used as a title bar heading) and (?:)getstate (inside view) which gives some kind of scalar to the programmer (not necessarily another object).
+* inter-object message-passing, giving in/out:  >> and << 
 * 
