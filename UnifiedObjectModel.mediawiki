@@ -43,5 +43,5 @@ One could consider trying to find a linguistic partitioning for [[all objects|ob
 ----
 Two dimensions of interaction:
 * host environment, giving upwards/downwards:  the apps identity itself (outside view) identifiable by the host environment (perhaps used as a title bar heading) and (?:)getstate (inside view) which gives some kind of scalar to the programmer (not necessarily another object).
-* inter-object message-passing, giving in/out:  >> and << 
+* inter-object message-passing, giving in/out:  >> and <<.  360 >> factors >> out:(1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, ...)
 * 
