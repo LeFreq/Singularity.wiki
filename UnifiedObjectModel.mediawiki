@@ -27,9 +27,9 @@ Polymorphism works like this.  Each object accepts one type, but big objects are
 
 == Structure ==
 
-There are at least 4 object types dilineated by a keyword:  self or meta object which can query other objects and inspect them, container objects which can hold other objects, security or sentinal objects which can access hardware, ...
+There are at least 4 [[all objects|object types]] dilineated by a keyword:  self or meta object which can query other objects and inspect them, container objects which can hold other objects, security or sentinal objects which can access hardware, ...
 
-Objects have four functions and a single storage attribute (that could be a single, long string, for example for the text of Shakespeare)
+Standard objects have four functions and a single storage attribute (that could be a single, long string, for example for the text of Shakespeare)
 
 So our fundamental object will have some methods:  << (get), >> (put), ? (query-state), and % (clone) or 1/ (run)XXX.  Add compositing (adding objects together to create larger objects, called "mashups") and you have a complete system for building hierarchies of loosely-coupled, modular, unified, and universally re-useable components -- reuseable because there's no programmer-specific mini domain language.
 
