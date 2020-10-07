@@ -8,7 +8,7 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * [[hardware objects]], which can access privileged services of the OS,
 * [[numeric objects]], which have standard math operators and comparisons.
 
-[[STUB]]...Four dimensions of object interaction influence/pressure (will: a request to process (or modulate?) that doesn't violate any constraint), osmosis/design (an agreement by design), hierarchy/law/contracts (government: set of rules made by the app written as contract or inside the function/object), archictecture, processing:
+[[STUB]]...Four dimensions of object interaction influence/pressure (will: a request to process (or modulate?) that doesn't violate any constraint), feeding (an agreement by design, single parameter), law and control (government: set of rules made by the app written as contract or inside the function/object), reactions to external events:
 * '''influence:'''  Hierarchies, through inheritance of type
 * '''processing:'''Parameters, taking direct inputs
 * in/out, modulating of functions, and the direct input of standard objects.
