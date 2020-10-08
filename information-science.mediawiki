@@ -4,4 +4,4 @@ The basic idea is that all data represents knowledge and knowledge can be catego
 
 These ''categorizations'' can take the form of subject headings, like in the Library of Congress.  Or one can employ meaningful uses of color, like this project.
 
-Information science allows a simplification of the n-count complexity of the world by an order Omega(log n).
+Information science, through good categorization, allows a simplification of the (n) complexity of the world by an order Omega(log n).
