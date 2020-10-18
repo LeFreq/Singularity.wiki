@@ -1,6 +1,6 @@
 Definitions:
 
-*node:  A machine running PositionOS.
+*node:  A machine running SingularityOS.
 *group:  A group of nodes with a name.
 
 Applications can be written with very high level concepts. 
