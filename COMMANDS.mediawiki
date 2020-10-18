@@ -11,7 +11,7 @@ There are only 8+2 commands to the OS:
 *'''RUN'''(1/):  Run an object
 *'''TEST'''(!):  Test the doctests within an object
 *'''HELP'''(?):  Print the help contents of an object
-*'''DIR'''($):  Show the namespace directory within an object
+*'''DIR'''($):  Show the objects within a [[namespace]]
 *'''CLONE'''(%):  Clone an object, can be shallow or deep
 *'''MSG'''(@):  Send a message to another node
 *'''GROUP'''("()"): Define a group
