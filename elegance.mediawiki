@@ -1,4 +1,4 @@
-The '''elegance''' of a program is a factor of '''bytes of code''', '''completeness''', and '''respect for the underlying hardware'''. 
+The '''elegance''' of a program is a factor of '''bytes of code''' (shorter the better), '''completeness''' (does it handle corner cases?), and '''respect for the underlying hardware''' (shouldn't be thrashing the hardware).  "Readability" is another, arguable, component, yet most elite programmers will probably agree, that if you can't understand it, but it passes all of the other tests, the problem of readability is ''yours''.
 
 Since the number of bytes of code is dependent on the language constructs that your programming environment provides, it is dependent upon and related to your language's [[expressivity]].
 
