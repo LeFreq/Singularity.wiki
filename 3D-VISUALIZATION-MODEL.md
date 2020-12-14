@@ -17,8 +17,17 @@ Notes on the visualization:
 * A '''rectilinear''' shape represents data without an object framework holding it.
 * The '''atmosphere''' (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).  Just as objects contain other objects, one can click on the atmosphere and all associated objects light up, connected with a link-line.
 * Each sphere may contain other '''sub-objects''' or spheres (its "organs" gained via inheritance) (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
-* '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.
+* '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.  Four axiis for color tags, plus an ambient color:
+** Red - Green;  serve/cultivate  <-spirit and community -> appreciate (NOTE: reversed for Jupiter system such that negative side is appreciation); cultural-spirtual axis
+** Yellow - Purple; learn <- knowledge and theory -> teach; education axis
+** Blue - Orange; buy/trade, acquire <-business and application -> make; business sector
+** ambient color:  Black - White; remember <- reason and order > new growth/reazch;  civic sector
+* Every tag/color (unique tags have a unique color)
+
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 *sphere shouldn't be labeled, per se -- let the user remember how to find things in the search space by it's visual signature relative to other objects.  Users can "mark" objects they like with their own color -- that's better than any label getting in the way.
 ----
 If a programmer combines (composits) two objects together, creating a new, higher-level object, s/he has conjoined two different parts of the ecosystem and the data visualization holding the two, formerly disparate objects, move together.  Such a use represents new epistemological order.  This rule creates galaxies of linked schools of thought.
+--- 
+* Spheres which touch are connected by name-semantics.  Spheres which have an inner join share some common object?  
+* The 3 + 1 dimensions can be named, allowing a possibility of non-arbitrary placement upon the axis, with 0 representing "don't care":  knowledge (tag?), business, education, reason.
