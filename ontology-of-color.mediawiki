@@ -1,5 +1,7 @@
 Different color should signify different things.  Colors should be separated into axiis.  The standard RYB axiis provides 3, and then black/white to differentiate local vs. general studies???
 
+
+NOTE:  This is now out-of-date.  Copy content from [[3D VISUALIZATION MODEL]].
 *Red: Theory vs. Application
 *Blue: History vs. Biography
 *Green: Earth vs. Civilization
