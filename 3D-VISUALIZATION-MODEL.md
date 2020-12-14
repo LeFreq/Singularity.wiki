@@ -18,10 +18,10 @@ Notes on the visualization:
 * The '''atmosphere''' (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).  Just as objects contain other objects, one can click on the atmosphere and all associated objects light up, connected with a link-line.
 * Each sphere may contain other '''sub-objects''' or spheres (its "organs" gained via inheritance) (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
 * '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.  Four axiis for color tags, plus an ambient color:
-** Red - Green;  serve/cultivate  <-spirit and community -> appreciate (NOTE: reversed for Jupiter system such that negative side is appreciation); cultural-spirtual axis
-** Yellow - Purple; learn <- knowledge and theory -> teach; education axis
-** Blue - Orange; buy/trade, acquire <-business and application -> make; business sector
-** ambient color:  Black - White; remember <- reason and order > new growth/reazch;  civic sector
+* * Red - Green;  serve/cultivate  <-spirit and community -> appreciate (NOTE: reversed for Jupiter system such that negative side is appreciation); cultural-spirtual axis
+* * Yellow - Purple; learn <- knowledge and theory -> teach; education axis
+* * Blue - Orange; buy/trade, acquire <-business and application -> make; business sector
+* * ambient color:  Black - White; remember <- reason and order > new growth/reazch;  civic sector
 * Every tag/color (unique tags have a unique color)
 
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
