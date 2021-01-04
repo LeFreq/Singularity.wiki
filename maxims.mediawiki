@@ -1,3 +1,12 @@
+The [[Software Architecture|ideal code size]] says that there is a minimal size for your program or application that is ideal.  The challenge is to find the right divisions of your programming problem until you reach it.
+
+The following are some maxims for getting there:
+
+1.  Ideal duplication of effort:  anything that your application does more than three times, put it in a named function.  If you do it only twice, think about whether there is a category of general functionality and create it.
+2. Continue this for the operating system.  If more than three applications use a service of your hardware, make it an OS call.  If more than two, consider whether there is a general category and make an OS call for it.
+3.  When your code size is still too big to fit in the equation, step back and try to understand more generally what your trying to do and whether there is a general idea you are getting at.  Nearly no one can tell you how to ideally make the application they paying you for.  They can give good hints on the architecture of your program (from however much time the need was served before a software solution was available), but you need to assess how much expertise they actually have at their own problem domain.
+
+
 Programming architecture maxims:
 # management: architecture your program first, so that other coders can understand your engineering
 # construction: understand the problem you're trying to solve before codng it
