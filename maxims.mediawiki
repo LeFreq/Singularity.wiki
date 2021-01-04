@@ -2,9 +2,10 @@ The [[SoftwareArchitecture|ideal code size]] says that there is a minimal size f
 
 The following are some maxims for getting there:
 
-1.  Ideal duplication of effort:  anything that your application does more than three times, put it in a named function.  If you do it only twice, think about whether there is a category of general functionality and create it.
-2. Continue this for the operating system.  If more than three applications use a service of your hardware, make it an OS call.  If more than two, consider whether there is a general category and make an OS call for it.
-3.  When your code size is still too big to fit in the equation, step back and try to understand more generally what your trying to do and whether there is a general idea you are getting at.  Nearly no one can tell you how to ideally make the application they paying you for.  They can give good hints on the architecture of your program (from however much time the need was served before a software solution was available), but you need to assess how much expertise they actually have at their own problem domain.
+#  When your code size is still too big to fit in the equation, step back and try to understand what generality that you're missing and make a function for it.  Nearly no one can tell you how to ideally make the application they're paying you for.  They can give good hints on the architecture of your program (from however much time the need was served before a software solution was available and their own mastery of that history), but you need to assess how much expertise they actually have of their problem domain.
+# Ideal abstraction:  If more than three applications use the same service of your hardware, make it an OS call.  If more than two, consider whether there is a general category and make an OS call for it.
+# Continue this all the way downwards:  Anything that your application does more than three times, put it in a named function.  If you do it only twice, think about whether there is a category of general functionality and create it.  Same goes for the same function in multiple files:  push them upwards into the more general code-space. 
+# Return to step 1.  Following this path will lead you to the Enlightenment. 
 
 
 Programming architecture maxims:
