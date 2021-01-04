@@ -9,7 +9,7 @@ The following are some maxims for getting there:
 
 
 Programming architecture maxims:
-# management: architecture your program first, so that other coders can understand your engineering
+# management: architect your program first, so that other coders can understand your engineering
 # construction: understand the problem you're trying to solve before codng it
 # hard-code constants as little as possible:  lookup the values, ask user, derive from other objects (and cache as necessary)
 # encapsulation: don't duplicate code:  put it in a function
