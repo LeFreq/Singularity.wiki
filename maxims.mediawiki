@@ -1,4 +1,4 @@
-The [[SoftwareArchitecture|ideal code size]] says that there is a minimal size for your program or application that is ideal.  The challenge is to find the right divisions of your programming problem until you reach it.
+The [[SoftwareArchitecture|ideal code size]] says that there is a minimal size for your program or application that is ideal.  This minimum is based on the divisions of problem scope that can be answered logarithmically.  The challenge is to find the right divisions of your programming problem until you reach this minimum (100 log2([[LOC]])).
 
 The following are some maxims for getting there:
 
