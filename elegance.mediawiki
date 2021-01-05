@@ -4,7 +4,7 @@ Since the number of bytes of code is dependent on the language constructs that y
 
 Elegance can be calculated thusly: '''2/#_of_equivalent_programs'''. 
 
-The closer this is to 1.0, the closer code is to its '''ideal elegance'''.
+The closer this is to 1.0, the closer code is to its '''maximum elegance'''.
 
 One should also discuss what is meant by "equal programs". I mean, the number of programs fluent programmers of the language agree that are the good and equivalent solutions to the problem.  Whether the output should be the same for every input is untested (there may be good solutions that don't include every extreme case).  Languages which have a large number of equal programs say something interesting about either the programming language or the types of programmers the language attracts.
 ----
