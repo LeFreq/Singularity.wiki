@@ -6,7 +6,7 @@ Taking a note from Shannon's information theory, we can turn the formula of entr
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture (not the engineering, mind you).  The formula is:
 
-'''Ideal/Architected LOC = 100 log<sub>2</sub>(unarchitected_[[LOC]])''' (Note: the equation is not recursive:  you cannot [[Shannon limit|refactor endlessly]]. You refactor until you get to the perfect size.)<sup>**</sup>
+'''Ideal/Architected LOC = 100 log<sub>2</sub>(unarchitected_[[LOC]])''' (Note: the equation is not recursive:  you refactor until you get to the perfect size.)<sup>**</sup>
 
 The reasoning of the equation is that you can roughly divide your monolithically-engineered code in '''two''' until you get to the cognitive structures which created the original problem.  Engineers approach the problem from the other direction, but architects approach from the top -- this is the only way to show true mastery of the problem.  Oftentime engineers are doing ad hoc architectures, creating structures like a data table to hold records of a consistent form, or even a Rational object to hold precise numbers, with enough time in the wild these evolve to become common tropes, reused for many problems.  But real architecture decides you need a query language, for example, to interface to a database.  All of these high-level ideas are re-useable and can be placed outside the application in the larger data ecosystem.
 
