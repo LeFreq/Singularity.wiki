@@ -1,1 +1,1 @@
-#REDIRECT [[Computer Security]]
+#REDIRECT [[ComputerSecurity]]
