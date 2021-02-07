@@ -2,10 +2,13 @@ Different color should signify different things.  Colors should be separated int
 
 
 NOTE:  This is now out-of-date.  Copy content from [[3D VISUALIZATION MODEL]].
-*Red: Theory vs. Application
-*Blue: History vs. Biography
-*Green: Earth vs. Civilization
-*Black/White: World (white) vs. Local (black)
+OS color schema, or knowledge hierarchy is a passive color ontology made for people browsing, based on complementary colors on 4 dimensions:
+* red-green;  community vs. spirit; XX historical records vs. biography/people
+* yellow-purple:  data vs. theory; XXlow-level knowledge/applications and engineering vs. theory and discussion
+* blue-orange:   product vs. method; XX cosmos/earth/godly vs man
+* black-white;  local vs global interest
+
+On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.
 
 From these, one can start to name and catalog all colors for whatever level of topical specificity one wants.  In between these, are particular databases or datasets (like botany data from the study of blueberry reproduction).  This forms 8 dimension to the data. Then, there's usage data: how many people have looked/edited the data.  This forms probably another 4.     
 
