@@ -1,1 +1,3 @@
 Security of the p2p, open system is handled by data redundancy (a la FreeNet) and snapshots of the system:  what objects are present and the version number of the object.  For user data, data is stored like a cache elsewhere on behalf of everyone, compressed/encrypted with a datetime stamp or version number, do that you can do 95% recovery or more with a little effort.
+
+See also [[ComputerSecurity]].
