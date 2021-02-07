@@ -4,4 +4,6 @@ Being open still means, that like a house, one still shuts the door, but you don
 
 So, security is attained, not by crypto or complex authentication mechanisms, but through redundancy and radical openness where many eyes get to see everything.  You see, it's already socially engineered for people's desires to be connected to one another, make cool things, and be ''loved''.
 
+Of course, we'll still rely on crypto for monetary transactions via Paypal or some similar agent, but let them worry about it.  We'll get to make the better world.
+
 Isn't that cool?  Lolzzzzzz.
