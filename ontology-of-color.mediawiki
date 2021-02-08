@@ -1,9 +1,9 @@
 Different color should signify different things.  Colors should be separated into axiis.  The standard RYB axiis provides 3, and then black/white to differentiate local vs. general studies???
 
 OS color schema, or knowledge hierarchy is a passive color ontology made for people browsing, based on complementary colors on 4 dimensions:
-* Social:  red-green:  society vs. spirit
-* Knowledge:  yellow-purple:  data vs. theory
-* Business:  blue-orange:   product vs. method
+* Personal, who you are:  red-green:  society vs. spirit
+* Knowledge, what you know:  yellow-purple:  data vs. theory
+* Business, what you make:  blue-orange:   product vs. method
 * Specificity: black-white:  local vs global interest
 
 On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.  See also content from [[3D VISUALIZATION MODEL]] which shows a scheme for dynamic relationship to colors.
