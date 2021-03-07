@@ -5,7 +5,7 @@ Networking extends the personal computer past it`s physical bounds and virtualiz
 
 With a [[peer-to-peer]] [[mesh network|model]] of say, 6 peers, you have complete connectivity to a 1,000,000+ nodes with roughly 7 hops, but only have to track 6 slots as peers.  XXX Four peers will get you on the network, while 8 is ideal.
 
-Nodes without their 6 peers can broadcast their available slot and wait for a new node to come by, making an interesting community of co-sharing partners.
+Nodes without their 4 peers can broadcast their available slot and wait for a new node to come by to create a community of co-sharing partners.  To show that you're part of the TEAM.
 
 Data trying to reach a node has to keep track of which nodes it has visited and the OS makes sure that they don't go back to any such previous system.
 
