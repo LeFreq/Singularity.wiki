@@ -1,6 +1,6 @@
 Click here for [[3D VISUALIZATION MODEL|obligatory screenshot]]...
 
-Show dominance with [[mesh networking|adhoc mesh networking]], [[p2p storage]], a [[unified object model]], and [[cyberspace visualization]].
+Show dominance with [[Networking|adhoc mesh networking]], [[ObjectStorageSystem|p2p storage]], a [[UnifiedObjectModel|unified object model]], and [[CYBERSPACE|cyberspace visualization]].
 
 Welcome to the Singularity wiki, home to the [[CONVERGENCE]]!  How/What?  It quantifies [[Prime|language theory]] (how to tell computers to do your bidding most efficiently to the machine and to the programmer) and [[OS theory|operating system theory]] (how to structure the execution process most efficiently for generic computation/data processing), plus how to [[UnifiedDataModel|organize data]] and [[CYBERSPACE|visualize it]] perfectly.  The former are the primary topics of the (computer) science, the rest is [[engineering]], [[information science]], application management, or even [[Metaphysics|philosophy]].
 
