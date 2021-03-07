@@ -8,6 +8,8 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * '''hardware''':  [[hardware objects]], which can access privileged services of the OS,
 * '''number''':  [[numeric objects]], which have standard math operators and comparisons.
 
+The first class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  
+
 [[STUB]]...Four dimensions of object interaction influence/pressure (will: a request to process (or modulate?) that doesn't violate any constraint), feeding (an agreement by design, single parameter), law and control (government: set of rules made by the app written as contract or inside the function/object), reactions to external events:
 * '''influence:'''  Hierarchies, through inheritance of type
 * '''processing:'''Parameters, taking direct inputs
