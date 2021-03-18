@@ -8,15 +8,15 @@ Samurai Jack was SO good, he once turned a O(n<sup>4</sup>) problem into a O(1) 
 <br>
 :Translation/after-effect: Four parameters to a function are as many as you'll EVER need -- with the possible exception of meta-functions, like a compiler or recursion, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, your problem probably isn't more complicated. 
 
-It is said that he was so good, he once transformed a whole OS and applications into a single ~40K executable, because "you didn't need to do all of that other stuff" and [[Metaphysics|"everything can be distilled into its essence"]].  
+It is said that once when he was in supreme harmony with the Tao, he transformed a whole OS and it`s applications into a single ~40K executable, because "you didn't need to do all of that other stuff" and [[Metaphysics|"everything can be distilled into its essence"]].  
 <br>
 :Translation:  The nature of data is interconnected.  All data, apart from simulations, is related to the real world, so he defined a [[epistemology|unified epistemological model]] and applied everything in the world to it.  [[CYBERSPACE|Three dimensions]] (plus one of color) of visualization was all that it took.
 
-Once he transformed a hardware fault into a simple software fix.  
+Once, his zen was so pure, he transformed a hardware fault into a simple software fix.  
 <br>
 :Translation:  Sometimes you can *simulate* reality to solve a problem.
 
-His zen was so good, he submitted a rocket-control, guidance system of 100000 lines and it had 0 bugs in it.  No one needed to measure it.
+While it is said that all programs have bugs, Samurai Jack coded a general, integral solver for calculus while meditating and it had 0 bugs in it.  No one needed to measure it.
 
 :Translation: Bug-free code is possible, but you have to be a master.
 
