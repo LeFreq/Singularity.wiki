@@ -6,9 +6,9 @@ Few know that Samurai Jack was an elite coder, but Apu knew, and wanted him to c
 
 Samurai Jack was SO good, he once turned a O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes".  (Something like:  "Will this simulated ball go into the simulated basket?")
 <br>
-:Translation/after-effect: Four parameters to a function are as many as you'll EVER need to ANY programming problem -- with the possible exception of meta-programs, like writing a compiler, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, you should too.  If you're making a simulation though, you may need 10.
+:Translation/after-effect: Four parameters to a function are as many as you'll EVER need -- with the possible exception of meta-functions, like a compiler or recursion, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, your problem probably isn't more complicated. 
 
-It is said that he was so good, he once transformed a whole OS and applications into a single ~100K executable, because "you didn't need to do all of that other stuff" and [[Metaphysics|"everything can be distilled into its essence"]].  
+It is said that he was so good, he once transformed a whole OS and applications into a single ~40K executable, because "you didn't need to do all of that other stuff" and [[Metaphysics|"everything can be distilled into its essence"]].  
 <br>
 :Translation:  The nature of data is interconnected.  All data, apart from simulations, is related to the real world, so he defined a [[epistemology|unified epistemological model]] and applied everything in the world to it.  [[CYBERSPACE|Three dimensions]] (plus one of color) of visualization was all that it took.
 
