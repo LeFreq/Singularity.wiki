@@ -20,6 +20,6 @@ While it is said that all programs have bugs, Samurai Jack coded a general, inte
 
 :Translation: Bug-free code is possible, but you have to be a master.
 
-When he was asked to create a data-sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
+Though he was never asked to create a data-sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
 <br>
-:Translation:  The world is still looking to understand how it works, but this (Singularity) project has worked it out. 
+:Translation:  The world is still looking for the problem, but this (Singularity) project has the answer. 
