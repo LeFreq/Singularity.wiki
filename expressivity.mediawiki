@@ -10,7 +10,7 @@ I will define the Kolmogorov Quotient so that higher numbers for a given languag
 
 Once the basic premise and a methodology above is agreed to, it is only a matter of a rough constant of difference for any specific implementation/architecture. That is, as long as the architecture is the same across all measurements, the number should be valid and comparable between languages.
 
-But it could be implemented something like so: Implement a language that maps machine op-codes to mneumonics (like Assembly) and measure the amount of bytes of machine code to perform a standard suite(*) of common, non-threaded programming tasks (call it: base_language_count). Then code that exact functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you used (call it: test_language_count).
+But it could be implemented something like so: Implement a language that maps machine op-codes to mneumonics (like Assembly) and measure the amount of bytes of machine code to perform a standard suite(*) of common, non-threaded programming tasks (call it: machine_language_count). Then code that exact functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you used (call it: test_language_count).
 
 The expressivity of your language, then is '''machine_language_count / test_language_count'''.
 
