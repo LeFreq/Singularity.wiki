@@ -16,8 +16,7 @@ The expressivity of your language, then is '''machine_language_count / test_lang
 
 This value should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly.
 
-One might consider replacing keywords and function names with a minimal symbol/identifier as substitute for the purpose of measuring and not getting caught up in particular naming choices.  However, one eventually sees that naming and keywords ''are'' a significant source of ''expression'', and therefore '''expressivity''', and that the only other item really being measured is a language's <u>architectural tools</u>, provided over assembly, like parametrized functions, objects, containers, type safety vs. runtime choices (an interesting boundary between engineering and architecture that can't probably be answered, like form vs. function in building architecture/engineering), etc.
-
+One might consider replacing keywords and function names with a minimal symbol/identifier as substitute for the purpose of measuring and not getting caught up in particular naming choices.  However, one eventually sees that naming and keywords ''are'' a significant source of ''expression'', and therefore '''expressivity''', and that the only other item really being measured is a language's <u>architectural tools</u>, provided over assembly, like parametrized functions, objects, containers, type safety vs. runtime choices.  The answer to the former is to fine-tune your spoken language into shorter forms, not sacrifice readability.
 
 * also Credit to Chaitin, Gregory
 ----
