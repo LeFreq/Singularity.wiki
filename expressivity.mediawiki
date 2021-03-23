@@ -1,4 +1,4 @@
-Quantifying language '''expressivity''' (or "Ending the Language Wars") is based on work by Andre Kolmogorov who invented the field of Algorithmic Information Theory.  The idea is that you can quantify the complexity of something by measuring how BIG a computer program you need to reproduce the complexity of that thing.  In this case, we'll be doing the inverse:  measuring the simplicity.  How small can your language make your code?
+My take on quantifying language '''expressivity''' ("Ending the Language Wars") is derived from work by Andre Kolmogorov who invented the field of Algorithmic Information Theory.  The idea is that you can quantify the complexity of something by measuring how BIG a computer program you need to reproduce the complexity of that thing.  In this case, we'll be doing the inverse:  measuring the ''simplicity''.  How small can your language make your code?
 
 Proper expressivity means more than a host of sophisticated constructs for common operations, but also a reduction of ambiguity in what is happening, so that a glance can lead the reader to understand what the programmer was saying.
 
