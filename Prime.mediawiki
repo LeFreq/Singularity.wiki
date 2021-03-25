@@ -1,4 +1,4 @@
-Computer language theory.
+Computer Language Theory.
 
 For any specific hardware architecture, I claim that there is only one ''prime'' language: the language that [[expressivity|expresses]] and maps the physical limitations of the hardware onto the optimal lexical architecture (not regarding a few cosmetic, syntactical distinctions).  (See also [[kolmogorov quotient]].)  That is, the "vanishing point" for computer languages (where they ultimately head off to) is/was to get computers to things ''efficiently'' (the engineering), and as ''[[expressivity|elegantly]]'' as possible (the architecture).  This "prime conjecture", I'll call it, says these are the only these two concerns for programming language design and, further, that you only need one language to do this (which would save the industry $''billions'').
 
