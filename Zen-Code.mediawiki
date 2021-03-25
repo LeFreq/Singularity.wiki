@@ -1,7 +1,7 @@
 Samurai Jack was an elite coder from the future who was trapped by an evil wizard, Apu.  These are his legends.
 
 * Samurai Jack was so good, he once turned a hardware fault into a simple software fix.
-* The Samurai coder was so good he turned an O(n^4) problem into a O(1) problem.  The answer was simply "yes".
+* The Samurai coder was so good he turned a problem posed as a O(n^4) complexity into a O(1) problem.  The answer was simply "yes".
 * Once, under pressure from Apu, he was asked to debug their 1,000,000 line program.  He turned it around and submitted a small OS with all their functionality into a 40K executable.  It ran twice as fast and took much less memory.  "Truth makes everything simpler," he said.  "Everything is interconnected and everything can be distilled downto it`s essence."
 
 == Audience ==
