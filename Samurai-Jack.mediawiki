@@ -21,3 +21,5 @@ While it is said that all programs have bugs, Samurai Jack coded a general, inte
 Though he was never asked to create a data-sharing system for the planet's exabytes of data, he turned in a program consisting of interconnected objects containing the [[Rule of Four|same 4 functions]].  Those functions took only one piece of data.  
 <br>
 :Translation:  The world is still looking for the problem, but this (Singularity) project has the answer. 
+
+Once, Master Jack was asked "How do you refactor so mercilessly?".  Samurai Jack paused for a moment and said "Every problem can be divided until there is nothing left, much like the game of 20 questions.  The master knows which questions to ask, that is all."
