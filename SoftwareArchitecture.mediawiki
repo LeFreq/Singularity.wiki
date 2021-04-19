@@ -6,7 +6,7 @@ Taking a note from Shannon's information theory, we can turn the formula of entr
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture (not the engineering, mind you).  The formula is:
 
-'''Ideal_LOC = MLOC/highestabstrction log<sub>2</sub>(M[[LOC]])''' (Note: the equation is not recursive:  you refactor until you get to the perfect size.)<sup>**</sup> <sub>2</sub>100 means divide by 2 until you get to 1 (won) x/x.
+'''Ideal_LOC = MLOC/highestabstrction log<sub>2</sub>(M[[LOC]])''' (Note: the equation is not recursive:  you refactor until you get to the perfect size.)<sup>**</sup> <sub>2</sub>100 means divide by 2 until you get to the unit of the base (two).
 
 If you don't have an OS, but are on an application-specific computer, you can't move functions towards the OS.  so how does this
 
