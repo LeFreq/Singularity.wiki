@@ -22,4 +22,4 @@ Though he was never asked to create a data-sharing system for the planet's exaby
 <br>
 :Translation:  The world is still looking for the problem, but this (Singularity) project has the answer. 
 
-Once, Master Jack was asked "How do you refactor so mercilessly?".  Samurai Jack paused for a moment and said "Every problem can be divided until there is nothing left, much like the game of 20 questions.  The master knows which questions to ask, that is all."
+Once, Master Jack was asked "How do you refactor so mercilessly?".  Samurai Jack paused for a moment and said "Every problem can be divided until there is nothing left.  Much like the game of 20 questions can sort through a million possibilities.  One must know which questions to ask, that is all."
