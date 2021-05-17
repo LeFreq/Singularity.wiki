@@ -28,7 +28,7 @@ Respective to the two enemies, there are two ''allies'' to help you defeat these
 
 These two might be your only friends along your journey, as others try to compete or knock you down, so keep them by your side at all times.  It's not that others are evil, they just haven't read this guide.
 
-If you allow failure to defeat you, if you FEAR failure (or ignore it), instead of use it as an ally, you will never claim the jewels of success that are listed below.  So keep that in mind, no matter how high you're trying to climb or how low that you've fallen.
+If you FEAR failure (or ignore it), instead of use it as an ally, you will never claim the jewels of success that are listed below.  So keep that in mind, no matter how high you're trying to climb or how low that you've fallen.
 
 === A Spiral of Waypoints... ===
 
@@ -41,7 +41,7 @@ The jewels are formed by two contradictory forces in tension.  You have to choos
 *'''Delegator''':  Pushing the River vs. Going with the Flow  
 *'''Purity-of-Purpose''':  Your Personal Accomplishments vs. Making Community Successes
 
-A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you.  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one presents new challenges and opportunities.
+A word of advice on this last one:  without good data you can't lead, but you also have to learn how to properly extract knowledge from all of your data sources, otherwise it will distract you (were not talking about gathering dirt on employees here).  [[Snide Guide to Data Mining|No amount of "data mining" software can do it for you]].  You have to climb the pyramid of data -> information -> knowledge -> wisdom.  There's plenty of advice on all of the others, but this one presents new challenges and opportunities.
 
 Respective to the four directions above, you will master:
 *'''RATIONALITY''', rather than being merely ''logically'' consistent or ''self''-righteous, 
