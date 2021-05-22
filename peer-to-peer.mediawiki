@@ -3,7 +3,7 @@ Peer-to-peer networking is a cool concept that really exploits the full power of
 Rather than:  
               Server
                | ^           you have:  peer <=> peer
-               V |
+               v |
               Client
 
 It's a (perhaps) subtle, but significant difference.  With modern computers, nearly everyone is a publisher of data, or certainly could be. 
