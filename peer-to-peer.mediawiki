@@ -14,5 +14,8 @@ In this OS, a peer standard of 4-7 nodes can be chosen, such that the node alway
 
 Once a path is found, the packet should come back with the path, so that the network isn't deluged with seeking paths.  Each path that returns successfully should be recorded.  These paths are used for all subsequent packets, until a failure occurs.
 
+----
+Special credit to Ian Clarke of the Freenet project for the ideas of data security through redundancy and peer storage.
+
 [[STUB]]
 
