@@ -12,3 +12,5 @@ All terminal input should speak in computer-neutral imperative logic.
 *Instead of "Would you like to play again Y/n?", the smart programmer says "Press ENTER to play again, or Q for quit".  This makes the relationship between user and computer less fraudulent:  the computer is not trying to imitate a human (where questions are normal--the computer has NO questions), it is gathering the data in order for the program to function.
 
 The computer doesn't ask questions.  It either gives answers or simply tells you what is lacking.
+----
+Any particular user in a hierarchical system gets 4 +/- 1 windows.  This can be visualized as a cube with 6 faces.  On the bottom face, they get to see what the users below ''then'' are doing (or the system itself), while on the top face is your agenda for the day.  Four faces on the side give the user flexibility what they work on at any given time. Alt-> and Alt<- (Alt-#, 1-4) switch between screens on a text display.
