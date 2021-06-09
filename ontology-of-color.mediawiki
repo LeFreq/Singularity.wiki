@@ -6,7 +6,7 @@ OS color schema, or knowledge hierarchy is a passive color ontology made for peo
 * Knowledge (Educational axis), what you think:  yellow-purple:  data/concrete vs. theory/abstract
 * Specificity (Civic-Responsibility axis): black-white:  remembrance/local vs presence/global
 
-On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.  See also content from [[3D VISUALIZATION MODEL]] which shows a scheme for dynamic relationship to colors.
+On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.   The last dimension/axis has no "don't care" value -- you must choose somewhere along the gradient.  See also content from [[3D VISUALIZATION MODEL]] which shows a scheme for dynamic relationship to colors.
 
 From these, one can start to name and catalog all colors for whatever level of topical specificity one wants.  In between these, are particular databases or datasets (like botany data from the study of blueberry reproduction).  This forms 8 dimension to the data. Then, there's usage data: how many people have looked/edited the data.  This forms probably another 4.     
 
