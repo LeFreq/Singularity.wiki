@@ -4,7 +4,7 @@ OS color schema, or knowledge hierarchy is a passive color ontology made for peo
 * Personal (Socio-Cultural axis), who you are:  red-green:  society/mundane vs. spirit/transcendent 
 * Knowledge (Educational axis), what you think:  yellow-purple:  data/concrete vs. theory/abstract
 * Business (Economic axis), what you do:  blue-orange:   product/form vs. method/function
-* Specificity (Civic axis): black-white:  local/remembrance/fine vs global/growth/wide
+* Specificity (Civic axis): black-white:  remembrance/local/fine vs growth/global/wide
 
 On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.  See also content from [[3D VISUALIZATION MODEL]] which shows a scheme for dynamic relationship to colors.
 
