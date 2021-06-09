@@ -3,7 +3,7 @@ Different color should signify different things.  Colors should be separated int
 OS color schema, or knowledge hierarchy is a passive color ontology made for people browsing, based on complementary colors on 4 dimensions:
 * Personal (Cultural axis), who you are:  red-green:  personal/now vs. transcendent/future 
 * Knowledge (Educational axis), what you think:  yellow-purple:  data/concrete vs. theory/abstract
-* Business (Economic axis), what you do:  blue-orange:   product/form vs. method/function
+* Business (Economic axis), what you do:  orange-blue:  method/function  vs. product/form
 * Specificity (Civic-Responsibility axis): black-white:  remembrance/local vs presence/global
 
 On each of these, the concrete form is on the left and the more abstract on the right.  Consider these like a three-state vector from [-1, +1] with 0 meaning “don’t care”.  See also content from [[3D VISUALIZATION MODEL]] which shows a scheme for dynamic relationship to colors.
