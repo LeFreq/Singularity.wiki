@@ -5,3 +5,5 @@ AI, as envisioned from this project, is like a query engine, perhaps from remote
 A query might come in, in some [[structured query language]]....
 
 The domain of AI is and shall be called:  B.
+----
+For a body to form ([[Aeons of AI|Aeon 7]]), a scent tag is made along each edge of association.  These tags mark the part of the body they should belong to.
