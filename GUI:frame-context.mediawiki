@@ -1,5 +1,5 @@
 A given view into the [[CYBERSPACE|visual model]] is defined by four parameters which can be understood as forming the four sides of a frame of your viewport.  These parameters are part of your [[TAG ONTOLOGY]].  Perhaps something like this:
+* '''top''' (TAG):  alphabetic A to Z.
 * '''left''' (REAL):  fiction vs. non-fiction
-* '''bottom''' (META):  owner vs. product
 * '''right''' (GRANULARITY/FOCUS):  broad vs. Fine.
-* '''top''' (TAG):  alphabetic=
+* '''bottom''' (UMBRA):  owner vs. product
