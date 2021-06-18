@@ -4,7 +4,7 @@ Finally, cyberspace`s dream come true:  navigate the complexity and breadth of h
 
 The above screen might be a view into your data that you otherwise organize into directory trees.  Your data and file-objects exist in a non-dimensional space, but once you set a few keywords, they act as a lens and put dimensional order to your data so that it can be visualized.
 
-Of course, there is more than one view through and into data.  So depending on the frame context, the data can arrange itself for different views, using probably [16 parameters](DataArchitecture) in four dimensions, using something like meta-functions and tags to do this.  For example, you might want to view author relationships vs. subject and high-level vs. low-level relationships.  
+Of course, there is more than one view through and into data.  So depending on the [[GUI:frame context]], the data can arrange itself for different views, using probably [16 parameters](DataArchitecture) in four dimensions, using something like meta-functions and tags to do this.  For example, you might want to view author relationships vs. subject and high-level vs. low-level relationships.  
 
 The [visualization](CYBERSPACE) for a data ecosystem will be something like this:  each object is a sphere in the space, colored by some tagging scheme (gui objects to write things to the screen might be a shade of green, database objects a shade of red, etc.).  Objects are composed of other objects and this can be visualized with semi-transparent spheres.
 
