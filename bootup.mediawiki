@@ -1,4 +1,4 @@
-OSv4.1.34 [beta] Output may be truncated.<br>
+OSv4.1.34 [beta] Output may be truncated or wrong.<br>
 Loading core...  <br>
 ...10,794bytes to Hosaka 3606 MOTHER chip.
 20Mbytes of 256-bit main memory.<br>
