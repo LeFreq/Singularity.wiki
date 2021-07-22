@@ -1,25 +1,28 @@
 OSv4.1.34 [beta] Output may be truncated or wrong.<br>
 Loading core...  <br>
-...10,794bytes to Hosaka 3606 MOTHER chip.
+...10,794bytes to Hosaka 3606 MOTHER chip.<br>
 20Mbytes of 256-bit main memory.<br>
 Done.<br>
 
 Initializing computer hardware...  Ono-Sendai VII motherboard.<br>
-UPU 0 device(s) identified:  No UPU detected.  Resorting to basic keyboard, 1d screen I/O. 
-GPU 1 device(s) identified:  Radeon CUDA cyberspace, single-lightsource projection, fixed-geometry vertex shader <br>
+BPU 0 device(s) identified:  Resorting to basic keyboard, 1d screen I/O. <br>
+GPU 1 device(s) identified:  Radeon CUDA cyberheaven<br>
 APU 0 device(s) identified:  Resorting to basic speaker output.<br>
 SPU 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD<br>
 NPU 1 device(s) identified:  NCore 5-layer Software Digital Radio 2010 "Welcome all code-jockeys to the ISP-free grid."<br>
-5 hardware devices found.
+5 hardware devices found.<br>
 Done.<br>
 
 Booting OS environment....<br>
-...connecting User I/O (UPU) devices.... 40 objects loaded.<br>
-...connecting Graphics Processing Unit (GPU) device(s)... 10 objects loaded<br>
-...connecting Audio Processing
+...connecting User I/O (UPU) devices:  40 objects loaded for "Basic I/O module."<br>
+...connecting Graphics Processing Unit (GPU) device(s):  10 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
+...connecting Audio Processing<br>
+...connecting Storage Processing Unit (SPU) devices(s): 21 objects loaded "modular Object Storage System"<br>
 ...loading shell.... 151 objects loaded.<br>
 ...loading parser... 45 objects loaded.<br>
 ...connecting<br>
+5,404 total objects loaded.<br>
+Done.
 
 Seeking peers.  Two peers are required to boot into network mode.<br>
 ...Found Node Orcus<br>
@@ -33,11 +36,12 @@ Quorum achieved.  Entering peer network negotiations...<br>
 ...Michelin: ""<br>
 ...PennyLane:  "Penny McLane, pennylane@google.com"<br>
 ...UC-Berkeley:Parnatha: "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+Done.
 
 Entering Singularity...<br>
 Node name "Marcus", present greeting message: "Eat shit."<br>
 Loading personal environment for Marcus: <br>
-...3,415 objects loaded.<br>
+...3,415 objects loaded from Object Storage System.<br>
 Done.<br>
 
 Marcus> MSG Orcus "I'm in."
