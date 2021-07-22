@@ -1,0 +1,37 @@
+OSv4.1.34<br>
+Loading core...  <br>
+....10,497bytes loaded to Intel 3606 single-core hypervisor.<br>
+Done.<br>
+Initializing computer hardware...  <br>
+UPU 4 device(s) identified:  Ubisoft:3-layer translucent trackball, Ubisoft:101-keyboard, 30x:Retina Monitor, Ubisoft:Microphone/Headset<br>
+GPU 1 device(s) identified:  Radeon CUDA rotation, single light source, fixed geometry vertex shader <br>
+APU 1 device(s) identified:  SoundScape:Real3DAudioBoy9000<br>
+SPU 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD<br>
+NPU 1 device(s) identified:  NCore Software Digital Radio 2010<br>
+Done.<br>
+
+Booting OS environment....<br>
+...connecting User I/O (UPU) devices.... 40 objects loaded.<br>
+...loading shell.... 151 objects loaded.<br>
+...loading parser... 45 objects loaded.<br>
+...connecting<br>
+
+Seeking peers.  Two peers are required to boot into network mode.<br>
+...Found Node Orcus<br>
+...Found Node UC-Berkeley: Parnatha<br>
+...Found Node PennyLane<br>
+...Found Node Michelin<br>
+Four peers found.  <br>
+
+Quorum achieved.  Activating peer network negotiations...<br>
+Orcus: "Welcome."<br>
+Michelin: "Michelin object node specializing in 3d simulation objects."<br>
+PennyLane:  "Penny McLane, pennylane@google.com"<br>
+UC-Berkeley: "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+
+Entering Singularity...
+
+Loading personal environment, node named "Marcus": <br>
+...3,415 objects loaded.<br>
+
+Marcus> MSG Orcus "I'm in."
