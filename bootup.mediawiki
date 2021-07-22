@@ -24,18 +24,18 @@ Booting OS environment....<br>
 5,404 total objects loaded.<br>
 Done.
 
-Seeking peers.  Two peers are required to boot into network mode.<br>
-...Found Node Orcus<br>
-...Found Node UC-Berkeley: Parnatha<br>
-...Found Node PennyLane<br>
-...Found Node Michelin<br>
+Seeking peers.  Two peers are required to boot into network mode.  Maximum node-name length is 12 characters.<br>
+...Found Node Orcus:  "Welcome"<br>
+...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
+...Found Node Michelin: ""<br>
 4 peer(s) found.  <br>
 
 Quorum achieved.  Entering peer network negotiations...<br>
-...Orcus: "Welcome."<br>
-...Michelin: ""<br>
-...PennyLane:  "Penny McLane, pennylane@google.com"<br>
-...UC-Berkeley:Parnatha: "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+...Orcus: max bytes/min:  1M, through-speed:  1k/s<br>
+...Michelin: max bytes/min: 10M, through-speed 50k/s <br>
+...PennyLane: max bytes/min:  10K, through-speed 50k/s<br>
+...UC-Berkeley:Parnatha: max bytes/min:  10M, through-speed 10k/s<br>
 Done.
 
 Entering Singularity...<br>
@@ -44,7 +44,7 @@ Loading personal environment for Marcus: <br>
 ...3,415 objects loaded from Object Storage System.<br>
 Done.<br>
 
-Marcus> MSG Orcus "I'm in."
+Marcus> MSG Orcus I'm in.
 
 ----
 Ubisoft:3-layer optical mouse, ubisoft microphone/headset
