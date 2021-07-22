@@ -28,16 +28,17 @@ Seeking peers.  Two peers are required to boot into network mode.<br>
 ...Found Node Michelin<br>
 4 peer(s) found.  <br>
 
-Quorum achieved.  Activating peer network negotiations...<br>
-Orcus: "Welcome."<br>
-Michelin: "Michelin object node specializing in 3d simulation objects."<br>
-PennyLane:  "Penny McLane, pennylane@google.com"<br>
-UC-Berkeley: "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+Quorum achieved.  Entering peer network negotiations...<br>
+...Orcus: "Welcome."<br>
+...Michelin: ""<br>
+...PennyLane:  "Penny McLane, pennylane@google.com"<br>
+...UC-Berkeley: "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 
-Entering Singularity...
-
-Loading personal environment, node named "Marcus": <br>
+Entering Singularity...<br>
+Node name "Marcus", present greeting message: "Eat shit."<br>
+Loading personal environment for Marcus: <br>
 ...3,415 objects loaded.<br>
+Done.<br>
 
 Marcus> MSG Orcus "I'm in."
 
