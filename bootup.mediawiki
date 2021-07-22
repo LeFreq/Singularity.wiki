@@ -1,17 +1,22 @@
-OSv4.1.34<br>
+OSv4.1.34 [beta] Output may be truncated.<br>
 Loading core...  <br>
-....10,497bytes loaded to Intel 3606 single-core hypervisor.<br>
+...10,794bytes to Hosaka 3606 MOTHER chip.
+20Mbytes of 256-bit main memory.<br>
 Done.<br>
-Initializing computer hardware...  <br>
-UPU 4 device(s) identified:  Ubisoft:3-layer translucent trackball, Ubisoft:101-keyboard, 30x:Retina Monitor, Ubisoft:Microphone/Headset<br>
-GPU 1 device(s) identified:  Radeon CUDA rotation, single light source, fixed geometry vertex shader <br>
-APU 1 device(s) identified:  SoundScape:Real3DAudioBoy9000<br>
+
+Initializing computer hardware...  Ono-Sendai VII motherboard.<br>
+UPU 0 device(s) identified:  No UPU detected.  Resorting to basic keyboard, 1d screen I/O. 
+GPU 1 device(s) identified:  Radeon CUDA cyberspace, single-lightsource projection, fixed-geometry vertex shader <br>
+APU 0 device(s) identified:  Resorting to basic speaker output.<br>
 SPU 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD<br>
-NPU 1 device(s) identified:  NCore Software Digital Radio 2010<br>
+NPU 1 device(s) identified:  NCore 5-layer Software Digital Radio 2010 "Welcome all code-jockeys to the ISP-free grid."<br>
+5 hardware devices found.
 Done.<br>
 
 Booting OS environment....<br>
 ...connecting User I/O (UPU) devices.... 40 objects loaded.<br>
+...connecting Graphics Processing Unit (GPU) device(s)... 10 objects loaded<br>
+...connecting Audio Processing
 ...loading shell.... 151 objects loaded.<br>
 ...loading parser... 45 objects loaded.<br>
 ...connecting<br>
@@ -21,7 +26,7 @@ Seeking peers.  Two peers are required to boot into network mode.<br>
 ...Found Node UC-Berkeley: Parnatha<br>
 ...Found Node PennyLane<br>
 ...Found Node Michelin<br>
-Four peers found.  <br>
+4 peer(s) found.  <br>
 
 Quorum achieved.  Activating peer network negotiations...<br>
 Orcus: "Welcome."<br>
@@ -35,3 +40,6 @@ Loading personal environment, node named "Marcus": <br>
 ...3,415 objects loaded.<br>
 
 Marcus> MSG Orcus "I'm in."
+
+----
+Ubisoft:3-layer optical mouse, ubisoft microphone/headset
