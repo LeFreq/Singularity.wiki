@@ -1,0 +1,32 @@
+OSv4.1.34
+Loading core...  
+..10,497bytes loaded to single hypervisor.  This will perform remaining initialization.
+Done.
+Initializing computer hardware...  
+UPU 4 device(s) identified:  Microsoft:300dpi Mouse, Ubisoft:101-keyboard, 30x:Retina Monitor, Ubisoft:  Microphone/Headset
+GPU 1 device(s) identified:  Radeon RX-5000 
+APU 1 device(s) identified:  SoundScape:Real3DAudioBoy9000
+SPU 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD
+NPU 1 device(s) identified:  NCore Software Digital Radio 2010
+Done.
+
+Booting OS environment....
+...connecting User I/O (UPU) devices.... 40 objects loaded.
+...loading shell.... 151 objects loaded.
+...loading parser... 45 objects loaded.
+...
+...connecting
+
+...loading personal environment, node named "Marcus": 
+...3,415 objects loaded.
+
+Seeking peers.  Two peers are required to boot into network mode.
+...Found Node Orcus
+...Found Node UC-Berkeley: Parnatha
+...Found Node PennyLane
+...Found Node Michelin
+
+Four peers found.  Welcome.
+Entering Singularity...
+
+Marcus> MSG Orcus "I'm in."
