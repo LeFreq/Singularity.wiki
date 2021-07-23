@@ -40,14 +40,13 @@ Done.
 
 Loading personal environment for Marcus: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
-...132x50 system environment.
-...1600x1200 cyberspace environment.
+...132x50 system environment.<br>
+...1600x1200 cyberspace environment.<br>
 Done.
 
 Entering Singularity...<br>
 ...Node name "Marcus".<br>
 ...Present greeting message: "Eat shit."<br>
-Done.<br>
 
 Marcus> MSG Orcus I'm in.
 Marcus>
