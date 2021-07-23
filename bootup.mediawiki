@@ -38,13 +38,18 @@ Quorum achieved.  Entering peer network negotiations...<br>
 ...UC-Berkeley:Parnatha: max bytes/min:  10M, through-speed 10k/s<br>
 Done.
 
-Entering Singularity...<br>
-Node name "Marcus", present greeting message: "Eat shit."<br>
 Loading personal environment for Marcus: <br>
-...3,415 objects loaded from Object Storage System.<br>
+...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
+...132x50 system environment.
+...1600x1200 cyberspace environment.
+Done.
+
+Entering Singularity...<br>
+...Node name "Marcus".<br>
+...Present greeting message: "Eat shit."<br>
 Done.<br>
 
 Marcus> MSG Orcus I'm in.
-
+Marcus>
 ----
 Ubisoft:3-layer optical mouse, ubisoft microphone/headset
