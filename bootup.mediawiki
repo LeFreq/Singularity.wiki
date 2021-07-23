@@ -48,7 +48,7 @@ Entering Singularity...<br>
 ...Node name "Marcus".<br>
 ...Present greeting message: "Eat shit."<br>
 
-Marcus> MSG Orcus I'm in.
+Marcus> MSG Orcus I'm in.<br>
 Marcus>
 ----
 Ubisoft:3-layer optical mouse, ubisoft microphone/headset
