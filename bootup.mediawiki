@@ -14,14 +14,15 @@ NPU 1 device(s) identified:  NCore 5-layer Software Digital Radio 2010 "Welcome 
 Done.<br>
 
 Booting OS environment....<br>
+..Connecting subprocessors...
 ...connecting User I/O (UPU) devices:  40 objects loaded for "Basic I/O module."<br>
 ...connecting Graphics Processing Unit (GPU) device(s):  10 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
 ...connecting Audio Processing<br>
 ...connecting Storage Processing Unit (SPU) devices(s): 21 objects loaded "modular Object Storage System"<br>
+..Starting shell environment...
 ...loading shell.... 151 objects loaded.<br>
 ...loading parser... 45 objects loaded.<br>
-...connecting<br>
-5,404 total objects loaded.<br>
+1,404 total objects loaded.<br>
 Done.
 
 Seeking peers.  Two peers are required to boot into network mode.  Maximum node-name length is 12 characters.<br>
@@ -36,12 +37,12 @@ Quorum achieved.  Entering peer network negotiations...<br>
 ...Michelin: max bytes/min: 10M, through-speed 50k/s <br>
 ...PennyLane: max bytes/min:  10K, through-speed 50k/s<br>
 ...UC-Berkeley:Parnatha: max bytes/min:  10M, through-speed 10k/s<br>
-Done.
+Total throughput:  20M/min limit, 111k/s.  Done.
 
 Loading personal environment for Marcus: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
-...132x50 system environment.<br>
-...1600x1200 cyberspace environment.<br>
+...132x50x4 system environment.<br>
+...1600x1200x32 cyberspace environment.<br>
 Done.
 
 Entering Singularity...<br>
