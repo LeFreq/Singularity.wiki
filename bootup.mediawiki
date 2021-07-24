@@ -4,13 +4,13 @@ Loading core...  <br>
 20Mbytes of 256-bit main memory.<br>
 Done.<br>
 
-Initializing computer hardware...  Ono-Sendai VII motherboard.<br>
-BPU 0 device(s) identified:  Resorting to basic keyboard, 1d screen I/O. <br>
-GPU 1 device(s) identified:  Radeon CUDA cyberheaven<br>
+Initializing computer hardware...  Ono-Sendai VII cyberdeck motherboard.<br>
+BPU 4 device(s) identified:  Ubisoft:5 degrees-of-freedom hand exoskeleton, Ubisoft:microphone/headset, Ubisoft:keyboard101, Deltaterm 3100 matrix display monitor. <br>
+GPU 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-compliant resistance.<br>
 APU 0 device(s) identified:  Resorting to basic speaker output.<br>
 SPU 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD<br>
-NPU 1 device(s) identified:  NCore 5-layer Software Digital Radio 2010 "Welcome all code-jockeys to the ISP-free grid."<br>
-5 hardware devices found.<br>
+NPU 1 device(s) identified:  NCore 5-layer SDR 55559 "Welcome all code-jockeys to the ISP-free grid."<br>
+9 hardware devices found.<br>
 Done.<br>
 
 Booting OS environment....<br>
@@ -25,7 +25,7 @@ Booting OS environment....<br>
 1,404 total objects loaded.<br>
 Done.
 
-Seeking peers.  Two peers are required to boot into network mode.  Maximum node-name length is 12 characters.<br>
+Seeking peers.  Two peers are required to boot into network mode.<br>
 ...Found Node Orcus:  "Welcome"<br>
 ...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 ...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
@@ -42,14 +42,14 @@ Total throughput:  20M/min limit, 111k/s.  Done.
 Loading personal environment for Marcus: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
 ...132x50x4 system environment.<br>
-...1600x1200x32 cyberspace environment.<br>
+...1600x1200x32 cyberspace environment.
+...using 4-axiis hand exo-mouse<br>
 Done.
 
 Entering Singularity...<br>
 ...Node name "Marcus".<br>
-...Present greeting message: "Eat shit."<br>
+...Present greeting message: "Free yourself or eat shit and die."<br>
 
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
 ----
-Ubisoft:3-layer optical mouse, ubisoft microphone/headset
