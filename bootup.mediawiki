@@ -47,8 +47,9 @@ Loading personal environment for Marcus: <br>
 Done.
 
 Entering Singularity...<br>
-...Node name "Marcus".<br>
-...Present greeting message: "Free yourself or eat shit and die."<br>
+
+...Node name "Marcus".  
+...Present greeting message: "Free yourself, or eat shit and die."<br>
 
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
