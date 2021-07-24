@@ -7,3 +7,8 @@ A Storage Processing Unit could buffer a intake file, check if the file is a dif
 If the there aren't many changes, then could make/find algorithm to figure out whether to write the journaled differences or to rewrite
 
 Queue up files to be refactored (defragmented from journal writes), etc.
+
+Commands/OpCodes:
+* WRITEDIFF filename diffdata, WRITEFLAT filename offset data
+* READ filename offset x (words)
+* DEL filename
