@@ -1,3 +1,9 @@
+OSv4.1.34 clone replication [beta] Output may be truncated or wrong.
+Loading core... <br>
+...5,254bytes to Intel 80586 microprocessor
+
+Are you ready
+
 OSv4.1.34 [beta] Output may be truncated or wrong.<br>
 Loading core...  <br>
 ...10,794bytes to Hosaka 3606 MOTHER chip.<br>
