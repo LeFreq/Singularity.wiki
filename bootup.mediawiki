@@ -1,43 +1,4 @@
-OSv4.1.34 clone replication [beta] Output may be truncated or wrong.<br>
-Writing 5,439bytes for Intel 80586 microprocessor to boot sector of 1st boot disk.<br>
-Legacy personal files will stay as they are but also will be copied and converted into new data ecosystem.<br>
-Done.
 
-Rebooting in 3, 2, 1.
-<RESTART>
-OSv4.1.34 cloning subsystem...
-
-Opening network connection...<br>
-1. Found peer Freenode...<br>
-2. Found peer Catherine...<br>
-
-Which node do you wish to clone from [1-2]? 1<br>
-Querying server... 1,745 objects copied.<br>
-
-Rebooting...
-<RESTART>
-OSV4.1.34 subsystem.<br>
-Loading basic hardware discovery system.<br>
-CPU:  Found Intel Discovery v1 motherboard, 80586 CPU 1M SRAM, 4Mb RAM, 4xIDE drive system.<br>
-BPU:  Found Microsoft:Mouse, PC:legacy 101-keyboard, 
-SPU:  Found Marxos:SPU card with 4xIDE drive units.<br>
-GPU:  Found Marxos:GPU card with NVidia processor for 2d and 3d environment, holding 128G VRAM.
-NPU:  Found Netlink:Ethernet802.11g wifi with TCP/IP stack
-
-Seeking objects for Intel motherboard, 342 objects found.<br>
-Seeking objects for BPU card, 908 objects found.<br>
-Seeking objects for SPU card.  1,045 objects found.<br>
-Seeking objects for GPU card.  5,243 objects found.<br>
-Seeking objects for NPU card.  1,698 objects found.<br>
-
-Rebooting...  <br>
-<RESTART>
-OSc4.1.34 [beta] Output may be truncated or wrong.<br>
-...8,721bytes loaded to Intel 80586 processor.<br>
-Done.<br>
-
-
-----
 OSv4.1.34 [beta] Output may be truncated or wrong.<br>
 Loading core...  <br>
 ...10,794bytes loaded to Hosaka 3606 MOTHER chip memory 0x00000000.<br>
@@ -93,4 +54,45 @@ Entering Singularity...<br>
 
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
+----
+Cloning sequence to new computer (unfinished):
+OSv4.1.34 clone replication [beta] Output may be truncated or wrong.<br>
+Writing 5,439bytes for Intel 80586 microprocessor to boot sector of 1st boot disk.<br>
+Legacy personal files will stay as they are but also will be copied and converted into new data ecosystem.<br>
+Done.
+
+Rebooting in 3, 2, 1.
+<RESTART>
+OSv4.1.34 cloning subsystem...
+
+Opening network connection...<br>
+1. Found peer Freenode...<br>
+2. Found peer Catherine...<br>
+
+Which node do you wish to clone from [1-2]? 1<br>
+Querying server... 1,745 objects copied.<br>
+
+Rebooting...
+<RESTART>
+OSV4.1.34 subsystem.<br>
+Loading basic hardware discovery system.<br>
+CPU:  Found Intel Discovery v1 motherboard, 80586 CPU 1M SRAM, 4Mb RAM, 4xIDE drive system.<br>
+BPU:  Found Microsoft:Mouse, PC:legacy 101-keyboard, 
+SPU:  Found Marxos:SPU card with 4xIDE drive units.<br>
+GPU:  Found Marxos:GPU card with NVidia processor for 2d and 3d environment, holding 128G VRAM.
+NPU:  Found Netlink:Ethernet802.11g wifi with TCP/IP stack
+
+Seeking objects for Intel motherboard, 342 objects found.<br>
+Seeking objects for BPU card, 908 objects found.<br>
+Seeking objects for SPU card.  1,045 objects found.<br>
+Seeking objects for GPU card.  5,243 objects found.<br>
+Seeking objects for NPU card.  1,698 objects found.<br>
+
+Rebooting...  <br>
+<RESTART>
+OSc4.1.34 [beta] Output may be truncated or wrong.<br>
+...8,721bytes loaded to Intel 80586 processor.<br>
+Done.<br>
+
+
 ----
