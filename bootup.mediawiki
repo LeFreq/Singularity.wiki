@@ -1,9 +1,18 @@
 OSv4.1.34 clone replication [beta] Output may be truncated or wrong.
 Loading core... <br>
-...5,254bytes to Intel 80586 microprocessor
+...100bytes to Master Boot Record for Intel 80586 microprocessor.  Done.
 
-Are you ready
+Erasing old kernel.  Legacy personal files will stay as they are but also will be converted into new data ecosystem.
 
+Opening network connection...
+1. Found peer Freenode...
+2. Found peer Catherine...
+
+Which node do you wish to clone from [1-2]? 1
+Querying server... 10,745 objects copied.
+ 
+Rebooting...  Welcome to the Singularity project.
+----
 OSv4.1.34 [beta] Output may be truncated or wrong.<br>
 Loading core...  <br>
 ...10,794bytes to Hosaka 3606 MOTHER chip.<br>
