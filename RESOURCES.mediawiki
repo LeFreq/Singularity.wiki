@@ -7,6 +7,6 @@ There should be a host of resources kept with the OS that can be useful for vari
 * 32-channel demux for hardware enthusiasts
 * a digital audio waveform shaper and additizer for digital audio synthesis
 * large number calculator with scientfic functions and grapher
-* simple document notepad
+* simple document notepad, useable for editing objects
 * Markov generator:  takes any input and shows the the "shape" of the patterns therein.
 * financial bookkeeper, fractally extensible to manage large organizations
