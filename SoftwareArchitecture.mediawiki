@@ -6,9 +6,7 @@ Taking a note from Shannon's information theory, we can turn the formula of entr
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture (not the engineering, mind you).  The formula is:
 
-'''Ideal_LOC = Abstraction_Density log<sub>2</sub>(M[[LOC]])''' (Note: the equation is not recursive:  you refactor until you get to the perfect size.)<sup>**</sup> <sub>2</sub>100 means divide by 2 until you get to the unit of the base (two).
-
-If you don't have an OS, but are on an application-specific computer, you can't move functions towards the OS.  so how does this
+'''Ideal_LOC = Abstraction_Density log<sub>2</sub>(M[[LOC]])''' (Note: the equation is not recursive:  you refactor until you get to the perfect size.)
 
 XXX '''Abstraction density''' is related to how abstract and high-level a concept is relative to the number of characters needed to express it.  If a 5-letter keyword encodes 1000MLOC, then the abstraction density is 200.  Unit analysis says that we need to factor our ideal_loc on the left with the MLOC unit on the right.  IF i have a language construct CLASS  that encodes 1000 MLOC, i've reduced complexity 1000/5(chars)=200x.  what if our elite keyword encoded 100,000 loc?, then our ldeal-loc shoudl be lowered.  this implies elite/mloc.  Consider these units as different as miles/hour.  space and time.  experiment: This implies that transforming through a log fucntion, is akin to trading axiis in 
 
@@ -28,5 +26,9 @@ Here's another piece of architecting wisdom.  There is no function or object whi
 
 Lastly, ''most'' code uses re-useable constructs -- that is what the formula above is about.  The estimated amount is about 50% of your code (if you're doing something ''novel'' -- not common in the mundane practices of the business).  Most mathematical formulae, for example, relates to something in the real world, allowing generalization of functions that might be embedded in your own.
 ----
-(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC), because you go deeper to the core.
+NOTE: If you don't have an OS, but are on an application-specific computer, you can't move functions towards the OS.  So how does this equation operate in such instance?
+
+----
+(*) The actual term is "epistemics" as written on the wikiwikiweb -- the understanding of knowledge from it`s root:  data.  Interesting with OOP alone, the formula is about 1000 log2(LOC).  With epistemics, it is 100 log2(LOC), because you go deeper to the core.<br>
 (**) The simplicity of that equation might be misleading:  it is a revolution for Computer Science in itself.
+
