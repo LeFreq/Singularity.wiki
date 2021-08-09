@@ -1,0 +1,3 @@
+The [[3D VISUALIZATION MODEL|cyberspace]] visualization of the data universe is present in a '''search context''' which determines the view through and in the dataset, which might involve more than 20 different, meaningful dimensions.  (Much data which counts as different dimensions is really causally dependent on just a few dimensional sources, because there aren't that many meaningful sources of data generation:  people, (sensors composed of some small set of inter-dependent variables), spatial and temporal data.)
+
+The search context specifies what "angle" into your data you want.
