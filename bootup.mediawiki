@@ -34,11 +34,9 @@ Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldw
 4 peer(s) found.  <br>
 
 Quorum achieved.  Entering peer network negotiations...<br>
-...Orcus: max bytes/min:  1M, through-speed:  1k/s<br>
-...Michelin: max bytes/min: 10M, through-speed 50k/s <br>
-...PennyLane: max bytes/min:  10K, through-speed 50k/s<br>
-...UC-Berkeley:Parnatha: max bytes/min:  10M, through-speed 10k/s<br>
-Total throughput:  20M/min limit, 111k/s.  Done.
+Downloading network updates for 3d environment visualization... (400 of your primary objects have been re-located in the collective cyberspace.)<br>
+Expected throughput:  20M/min limit, 111k/s.  <br>
+Done.
 
 Loading personal environment for Marcus: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
