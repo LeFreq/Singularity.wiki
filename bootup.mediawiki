@@ -26,7 +26,7 @@ Booting OS environment....<br>
 1,404 total objects loaded.<br>
 Done.
 
-Seeking peers.  Two peers are required to boot into network mode.<br>
+Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldwide internet.  Two peers are required to boot into network mode.<br>
 ...Found Node Orcus:  "Welcome"<br>
 ...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 ...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
