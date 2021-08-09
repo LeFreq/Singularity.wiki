@@ -50,7 +50,7 @@ Done.
 Entering Singularity...<br>
 
 ...Node name "Marcus".  
-...Present greeting message: "Free yourself, or eat shit and die."<br>
+...Present greeting message: "Free yourself."<br>
 
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
