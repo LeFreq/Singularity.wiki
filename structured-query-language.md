@@ -1,1 +1,1 @@
-If we have a host of hashed objects, stored like stars in a vast storage network (the space, in this analogy), then we might envision a separate query language in which to find objects, rather than the convention of tree-based search (through DIR).
+If we have a host of hashed objects, stored like stars in a vast storage network (the space, in this analogy), then we might envision a separate query language in which to find objects, rather than the convention of tree-based search (through DIR command).
