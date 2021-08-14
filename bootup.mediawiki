@@ -4,7 +4,7 @@ Loading core...  <br>
 20Mbytes of 256-bit main memory.<br>
 Done.[BEEP]<br>
 
-Initializing computer hardware...  Ono-Sendai VII cyberdeck motherboard.  Board reports 5 sub-processors.<BPUbeep><GPUbeep><br>
+Initializing computer hardware...  Ono-Sendai VII cyberdeck motherboard.  Board reports 5 sub-processors.[[AudioFeedback|BPUbeep]][[AudioFeeback|GPUbeep]]<br>
 BPU, 4 device(s) identified:  Ubisoft:5 degrees-of-freedom hand exoskeleton, Ubisoft:microphone/headset, Ubisoft:keyboard101, Deltaterm 3100 matrix display monitor. <br>
 GPU, 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-resistance compliant. We've got your back, Cowboy.<br>
 APU, 1 device(s) identified:  Sybilence Audio Landscape 2d and 3d audio.<br>
