@@ -1,0 +1,7 @@
+Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.
+
+After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.
+
+The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor state.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.
+
+Each line at bootup emits a tone specific to the processor that did the task.  Also, each command line that is run, gives a tone also, indicating the result.  Quick tasks are high-frequency, big tasks are lower freq, etc...
