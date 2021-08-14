@@ -2,15 +2,15 @@ OSv4.1.34 [beta]<br>
 Loading core...  <br>
 ...10,794bytes loaded to Hosaka 3606 MOTHER chip memory start.<br>
 20Mbytes of 256-bit main memory.<br>
-Done.<br>
+Done.[BEEP]<br>
 
-Initializing computer hardware...  Ono-Sendai VII cyberdeck motherboard.  Board reports 5 sub-processors.<br>
+Initializing computer hardware...  Ono-Sendai VII cyberdeck motherboard.  Board reports 5 sub-processors.<BPUbeep><GPUbeep><br>
 BPU, 4 device(s) identified:  Ubisoft:5 degrees-of-freedom hand exoskeleton, Ubisoft:microphone/headset, Ubisoft:keyboard101, Deltaterm 3100 matrix display monitor. <br>
-GPU, 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-compliant resistance.<br>
-APU, 0 device(s) identified:  Resorting to basic speaker output.<br>
-SPU, 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Model CD/DVD<br>
-NPU, 1 device(s) identified:  NCore 5-layer SDR 55559 "Welcome all code-jockeys to the ISP-free grid."<br>
-9 hardware devices found.<br>
+GPU, 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-resistance compliant. We've got your back, Cowboy.<br>
+APU, 1 device(s) identified:  Sybilence Audio Landscape 2d and 3d audio.<br>
+SPU, 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Optical CD/DVD<br>
+NPU, 1 device(s) identified:  NCore 5-layer SDR 55559 "Welcome all code-jockeys to the ISP-free grid, offering 6-digit tuning precision and digital antennae."<br>
+10 hardware device(s) found.<br>
 Done.<br>
 
 Booting OS environment....<br>
