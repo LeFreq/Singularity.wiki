@@ -11,3 +11,7 @@
 *# heat
 *# data left around (files, cookies)
 * Most every machine malfunction can be diagnosed (what is going wrong) and queried (what is it's design?) with an external profiler, showing states of the processor, memory, and so forth.  A engineer should always have one available.
+
+----
+See also:
+* [[JusticeLeague:mechanical engineering|]]
