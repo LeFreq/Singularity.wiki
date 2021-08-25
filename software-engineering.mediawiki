@@ -1,4 +1,4 @@
-A good coder treats his/her code like a Samurai treats his sword:  perfect precision and durability.  The reason to build the weapon is another path, as is why to build it:  to master the machine.
+A good coder treats his/her code like a Samurai treats his sword:  perfect precision and durability.  The ''reason'' to build the weapon is another path,, but is related to understanding the problems of the world.  As is '''why''' to build it:  to master the machine.
 
 * One can always get arbitrarily close to perfect efficiency; that is, efficient enough for your requirements. All the time. But no one knows how much time or how much brain power it will take...
 * Any engineering challenge can be met with one of four solution-paths (macro/micro):
