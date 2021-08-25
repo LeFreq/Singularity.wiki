@@ -5,11 +5,11 @@
 *# Greater ''precision'':  going deeper into the code:  bit -level tweaking.
 *# Adding more processing power or memory.
 * Any design that requires endless processing availability ''and'' memory is '''bad''' engineering, making bad choices that will effect the whole life-cycle of the product.  It's poor engineering, because the machine is doing the work, not the engineer.  Most such designs can be replaced by employing maxim option #1: better architecture.
-* Design inefficiencies are heralded by one of 4 measurable factors:
+* Design defficiencies are heralded by one of 4 measurable factors:
 *# extra I/O (excessive, annoying, unnecessary, or ugly)
-*# thrashing (courtesy DEC systems)
+*# thrashing 
 *# heat
-*# data left around (files, cookies)
+*# crumbs of data left around after execution
 * Most every machine malfunction can be diagnosed (what is going wrong) and queried (what is it's design?) with an external profiler, showing states of the processor, memory, and so forth.  A engineer should always have one available.
 
 ----
