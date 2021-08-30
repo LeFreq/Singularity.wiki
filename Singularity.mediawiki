@@ -1,7 +1,7 @@
-Singularity was the original title for this project: to unify all OS objectives into one single system.  That is think about the primary ways OSs are needed, make an OS for it, and specialty systems can be saved for others.
+A '''singularity''', to science, is a point, where time and space become collapsed to a single point.  For this project, it represents the point where OS design goals converge into ONE.
+
+Singularity wXXXas the original title for this project: to unify all OS objectives into one single system.  That is think about the primary ways OSs are needed, make an OS for it, and specialty systems can be saved for others.
 
 Such a system would necessarily have a [[UnifiedObjectModel]], [[3D VISUALIZATION MODEL]], and a [[Killer User Interface]].
-
-Its name was traded for the present name due to concerns of trademark infringements with Microsfot.
 
 Is a singularity possible?  Not using technology, as it requires ''duality''.  But, it could be a bridge.
