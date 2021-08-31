@@ -1,4 +1,4 @@
-A '''singularity''', to science, is a point, where time and space become collapsed to a single point.  For this project, it represents the point where OS design goals converge into ONE.
+A '''singularity''', to science, is where time and space become collapsed to a single point.  For this project, it represents the point where OS design goals converge into ONE.
 
 Singularity wXXXas the original title for this project: to unify all OS objectives into one single system.  That is think about the primary ways OSs are needed, make an OS for it, and specialty systems can be saved for others.
 
