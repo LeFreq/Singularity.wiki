@@ -1,5 +1,7 @@
 Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.  We can design a ''language'' in audio that the use can learn to interpret.
 
+Much like a mechanical engineer can tell what's going on when a machine is running by the sound of it, this audio language can tell the sophisticated user how their application is doing things, instead of a generic "black box" that is mysterious to nearly everyone.
+
 After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.
 
 The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor state.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.
