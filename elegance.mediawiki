@@ -4,7 +4,7 @@ The '''elegance''' of a program is a factor of '''bytes of code''' (shorter the 
 
 Since the number of bytes of code is dependent on the language constructs that your programming environment provides, it is dependent upon and related to your language's [[expressivity]].
 
-Elegance can be calculated thusly: '''2/#_of_equivalent_programs'''. 
+Elegance can be calculated thusly: '''2/#_of_equivalent_programs'''.   Since most systems are CPU-deficient and memory-rich, we can further refine this as the most CPU efficient...
 
 The closer this is to 1.0, the closer code is to its '''maximum elegance'''.
 
