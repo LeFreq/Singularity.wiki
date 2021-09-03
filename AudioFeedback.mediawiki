@@ -1,4 +1,4 @@
-Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.
+Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.  We can design a ''language'' in audio that the use can learn to interpret.
 
 After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.
 
