@@ -12,9 +12,9 @@ Once the basic premise and a methodology above is agreed to, it is only a matter
 
 But it could be implemented something like so: Implement a language that maps machine op-codes to mneumonics (like Assembly) and measure the amount of bytes of machine code to perform a standard suite(*) of common, non-threaded programming tasks (call it: machine_language_count). Then code that exact functionality in the language you are wanting to measure (without using external libraries) and count the number of bytes of source code you used (call it: test_language_count).
 
-The expressivity of your language, then is '''machine_language_count / test_language_count'''.
+The expressivity of your language, then is '''machine_language_count / test_language_count'''.  The ''elegance'' of your program is  '''2/#_of_equivalent_programs''' * this number.  By "equal programs", it is meant the number of programs fluent programmers of the language agree that are the good and equivalent solutions to the problem.  Whether the output should be the same for every input is untested (there may be good solutions that don't include every extreme case).  Languages which have a large number of equal programs say something interesting about either the programming language or the types of programmers the language attracts.  
 
-This value should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly.
+Expressivity should always be greater than 1.0, otherwise there was no purpose to your language:  the base language implemented it more succinctly. As ''elegance'' gets closer to 1.0, the closer code is to its '''maximum elegance'''.
 
 One might consider replacing keywords and function names with a minimal symbol/identifier as substitute for the purpose of measuring and not getting caught up in particular naming choices.  However, one eventually sees that naming and keywords ''are'' a significant source of ''expression'', and therefore '''expressivity''', and that the only other item really being measured is a language's <u>architectural tools</u>, provided over assembly, like parametrized functions, objects, containers, type safety vs. runtime choices.  The answer to the former is to fine-tune your spoken language into shorter forms, not sacrifice readability.
 
