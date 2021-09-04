@@ -13,4 +13,8 @@ All terminal input should speak in computer-neutral imperative logic.
 
 The computer doesn't ask questions.  It either gives answers or simply tells you what is lacking.
 ----
+[[AudioFeedback]] allows complex knowledge to be shared without the need for physical presence in a short time.
+----
+[[Color schema]] on output can be based on meta knowledge stored in the object or system knowledge of objects and be used to color text on-screen.
+----
 Any particular user in a hierarchical system gets 4 +/- 1 windows.  This can be visualized as a cube with 6 faces.  On the bottom face, they get to see what the users below ''then'' are doing (or the system itself), while on the top face is your agenda for the day.  Four faces on the side give the user flexibility what they work on at any given time. Alt-> and Alt<- (Alt-#, 1-4) switch between screens on a text display.
