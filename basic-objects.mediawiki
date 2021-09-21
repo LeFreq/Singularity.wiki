@@ -2,4 +2,6 @@ Basic objects from a '''base''' of simple objects that take no data, but just ar
 
 Base objects are connected to other objects by a [[graph]].
 
-BaseSUM(Base1 Base2 +)
+NEWBASE(BASE1 BASE2 ... OP) will create a new base object NEWBASE that is the combination of BASE values after applying the OP operation on them. 
+
+BaseSUM(Base1 Base2 +) will create a new base object "BaseSUM" that is the combination of values from base1 and base2).
