@@ -3,7 +3,7 @@ Coordinate space refers to the actual reference scheme for placement of nodes in
 There are 4 main visual models for coordinate space:
 *your personal object system
 * the network of all peers (
-* 
+* applications (a spreadsheet replacement might show data objects in 3-space with [[basic objects|special cells]] to show calculated results. 
 *
 
 Consider roughly +/-32768 (16bits) for 3 dimensions and 64 bits for color.  That's 281 trillion unique positions with quadrillions of colors.
