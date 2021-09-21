@@ -4,8 +4,8 @@ Hardware objects will probably have a special language syntax to attach to other
 API follows? standard objects:
 
 They should not have standard object API, but a universal hardware API that all hardware conforms to:
-* get/setstate of the device, returning a word
+* get/setstate of the device, returning a word (?DEVICE, or ?DEVICE(hexcode))
 * read/write a word to/from the device
-* Get ID from device for plug-and-play functionality
+* Get ID from device for plug-and-play functionality (DEVICE(GETID))
 
 Such devices are like StdIn on Unix, but expand to other devices.  If you want to store an object into the persistent stroage "cloud" you simple send an object to it.
