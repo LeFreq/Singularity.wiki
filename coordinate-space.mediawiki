@@ -2,7 +2,7 @@ Coordinate space refers to the actual reference scheme for placement of nodes in
 
 There are 4 main visual models for coordinate space:
 *your personal object system
-* the network of all peers (
+* the network of all peers (all the people/nodes presently on the network)
 * applications (a spreadsheet replacement might show data objects in 3-space with [[basic objects|special cells]] to show calculated results. 
 *
 
