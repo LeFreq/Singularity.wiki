@@ -7,14 +7,14 @@ OPS:
 * arithmetic operators (+, -, *, /)
 * database operators (row
 * sorting and string processing operators (LEFT(2), SORT(index=LastName), etc.)
-* 
+* language operators (AddTitle "Mr." FIRST LAST)
 
 Base types:
 * strings, building bigger types like sentences, paragraphs, chapters, and books.
 * numbers
 * outline?
 
-ROW(STRING(Last) STRING(First) STRING(Address) 
+POSTALADDRESS(NAME, HOUSESTRING(First) STRING(Address) 
 STRING(LastName) OR STRING("Smith")
 A set of characters with double-quotes is considered a STRING base object.
 
