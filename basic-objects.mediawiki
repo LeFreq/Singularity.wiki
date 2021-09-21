@@ -1,0 +1,5 @@
+Basic objects from a '''base''' of simple objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).
+
+Base objects are connected to other objects by a [[graph]].
+
+BaseSUM(Base1 Base2 +)
