@@ -1,0 +1,15 @@
+Coordinate space refers to the actual reference scheme for placement of nodes in the [[CyberSpace]] visualization.
+
+There are 4 main visual models for coordinate space:
+*your personal object system
+* the network of all peers (
+* 
+*
+
+Consider roughly +/-32768 (16bits) for 3 dimensions and 64 bits for color.  That's 281 trillion unique positions with quadrillions of colors.
+
+This coordinate space can be divided into 8 "octants" (the 3d equivalent to quadrants) representing communities of shared ideas.
+
+New users can be placed in the new users zone around the center of these octants.
+
+The size of nodes in the global view is the number of objects they carry.  Their color is an average (sum actually) of all their personal(self-created?) objects.  
