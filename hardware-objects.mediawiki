@@ -1,10 +1,11 @@
 Hardware objects allow all of the other objects in the data ecosystem to be ''hardware independent''.
 
-
 Hardware objects will probably have a special language syntax to attach to other (standard) objects.
 API follows? standard objects:
 
-* byte-type or word-type << myHardware
-* myHardware >> (stream of data)
-* clone object for other apps to use the device
-* getstate? 
+They should not have standard object API, but a universal hardware API that all hardware conforms to:
+* get/setstate of the device, returning a word
+* read/write a word to/from the device
+* Get ID from device for plug-and-play functionality
+
+Such devices are like StdIn on Unix, but expand to other devices.  If you want to store an object into the persistent stroage "cloud" you simple send an object to it.
