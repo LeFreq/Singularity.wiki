@@ -7,7 +7,7 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * '''container''':  [[container objects]], adding indexing, containment, and possibly others.  These are spheres with sub-objects within them.
 * '''number''':  [[numeric objects]], which have standard math operators and comparisons.
 * '''self''':  (the [[Rule of Four|+1]]) [[self objects]] (thanks Python!), which can inspect other objects and access their data.  These might be octahedrons.
-*'''hardware''':  (the -1) [[hardware]] "objects".  These are just named components that can be queried ("?", or HARDDISK(GETID).), read or written to.  Cannot be cloned or run.
+*'''hardware''':  (the -1) [[hardware objects|hardware]] "objects".  These are just named components that can be queried ("?", or HARDDISK(GETID).), read or written to.  Cannot be cloned or run.
 
 The first class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  
 
