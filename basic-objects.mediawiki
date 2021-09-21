@@ -1,7 +1,24 @@
-Basic objects from a '''base''' of simple objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).
+Basic objects from a '''base''' of simple objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals''.
 
 Base objects are connected to other objects by a [[graph]].
 
 NEWBASE(BASE1 BASE2 ... OP) will create a new base object NEWBASE that is the combination of BASE values after applying the OP operation on them. 
+OPS:
+* arithmetic operators (+, -, *, /)
+* database operators (row
+* sorting and string processing operators (LEFT(2), SORT(index=LastName), etc.)
+* 
+
+Base types:
+* strings, building bigger types like sentences, paragraphs, chapters, and books.
+* numbers
+* outline?
+
+ROW(STRING(Last) STRING(First) STRING(Address) 
+STRING(LastName) OR STRING("Smith")
+A set of characters with double-quotes is considered a STRING base object.
+
+
+TABLE(ROW ROW2 SORT(Index=LastName))
 
 BaseSUM(Base1 Base2 +) will create a new base object "BaseSUM" that is the combination of values from base1 and base2).
