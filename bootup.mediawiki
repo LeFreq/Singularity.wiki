@@ -35,7 +35,8 @@ Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldw
 Quorum achieved.  Entering peer network negotiations...<br>
 Downloading network updates for 3d environment visualization... (400 of your primary objects have been re-located in the collective cyberspace.)<br>
 Expected throughput:  20M/min limit, 111k/s.  <br>
-Calculating coordinates for node Marcus within the 16bit<sup>3</sup> cyberspace based on 3,415 personal objects...<br>
+Calculating coordinates for node Marcus within the 16bit<sup>3</sup> cyberspace based on all stored objects...
+Calculating node shape for 292 personal objects identified with your signature.<br>
 You are node <1099,565,45655,#1E7A561B>
 Done.
 
