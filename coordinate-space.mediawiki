@@ -1,4 +1,4 @@
-Coordinate space refers to the actual reference scheme for placement of nodes in the [[CyberSpace]] visualization.  They are also used to ''uniquely identify'' every node in the network.  That is, no two nodes should occupy the exact same space.
+Coordinate space refers to the actual reference scheme for placement of nodes in the [[CyberSpace]] visualization.  They are also used to ''uniquely identify'' every node in the network.  That is, no two nodes should occupy the exact same space.  (However, they could differ only in the global-local axis of black-white?)
 
 There are 4 main visual models for coordinate space:
 *your personal object system
