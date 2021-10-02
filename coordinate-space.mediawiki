@@ -3,7 +3,7 @@ Coordinate space refers to the actual reference scheme for placement of nodes in
 However, they could differ only in the global-local axis of black-white?  Insted of respresenting this coorinate in color, the node shape is transform by one's local, self-created objects (the object with your own signature).
 
 There are 4 main visual models for coordinate space:
-*your personal object system
+*your personal object system (including objects you've clones from others)
 * the network of all peers (all the people/nodes presently on the network)
 * applications (a spreadsheet replacement might show data objects in 3-space with [[basic objects|special cells]] to show calculated results. 
 *
