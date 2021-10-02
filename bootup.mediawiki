@@ -48,8 +48,7 @@ Done.
 
 Entering Singularity...<br>
 
-...Node name "Marcus".  
-...Present greeting message: "Free yourself."<br>
+...Present greeting: "Free yourself."<br>
 
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
