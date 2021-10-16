@@ -45,10 +45,10 @@ object_name:
 
 Inherited objects append parameters of subobjects to superobject in order of inclusion.
 
-Must think about function objects (verbs) vs. storage objects (nouns?)
+Must think about function objects (verbs) vs. data objects (nouns?)
 ----
 Format for accessing hardware.  Hardware devices in all-caps.
-* AudioFile << HDD1
+* HDD1 >> AudioFile 
 * AudioFile >> SPEAKER0
 ----
 Note, that this concept applies equally to human languages:  that eventually all languages, for a given species of Man (like the architecture of a machine), will gravitate towards '''one language'''.
