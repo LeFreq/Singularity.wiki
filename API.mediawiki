@@ -1,3 +1,5 @@
+''STUB:  this has been revised.  Every object derives from about [[all objects|5 base objects]].''
+
 There is a single API for every object exercising three dimensions of interaction:
 
 #Lateral, data-passing dimension:
