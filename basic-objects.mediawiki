@@ -1,4 +1,4 @@
-Basic objects from a '''base''' of simple objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals''.
+Basic "objects" are quasi objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals'', a "string", number, or even a file.
 
 Base objects are connected to other objects by a [[graph]].
 
