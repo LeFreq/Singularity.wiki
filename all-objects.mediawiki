@@ -2,7 +2,7 @@
 
 The traditional "API" of objects is completely wrong.  If you want encapsulation, you don't have an API at all.  So Singularity and the [[GOOP]] standardize "API"s into +/- 5 object types.  Programmers can derive from these and specialize with their own API, but this is shunned, as the architecture builds wisdom and re-useability by ''constraining'' the freedom of objects.  Each type of object has a keyword and must conform to a minimal API.
 
-* '''basic''':  [[basic objects]] which do not send or receive data, but simply run (strings, numeric cells, etc.).  These are represented as rectangular forms in [[coordinate space]].
+* '''basic''':  [[basic objects]] which do not send or receive data, but simply run ("strings", numeric cells, etc.).  These are represented as rectangular forms in [[coordinate space]].  These are '''data''', but are called objects here.
 * '''class''':  [[standard objects]], mentioned in the [[GOOP]], needing to bring data in and out, using or processing it in some cognitively-complete, simple fashion.  These are represented as spheres.
 * '''container''':  [[container objects]], adding indexing, containment, and possibly others.  These are spheres with sub-objects within them.
 * '''number''':  [[numeric objects]], which have standard math operators and comparisons.
