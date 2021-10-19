@@ -10,9 +10,9 @@ OPS:
 * language operators (AddTitle "Mr." FIRST LAST)
 
 Base types:
-* strings, building bigger types like sentences, paragraphs, chapters, and books.
+* string-ons, building bigger types like sentences, paragraphs, chapters, and books.
 * numbers
-* outline?
+* file
 
 POSTALADDRESS(NAME, HOUSESTRING(First) STRING(Address) 
 STRING(LastName) OR STRING("Smith")
