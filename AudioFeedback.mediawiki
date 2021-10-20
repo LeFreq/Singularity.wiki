@@ -1,9 +1,15 @@
-Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.  We can design a ''language'' in audio that the use can learn to interpret.
+Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.  We can design a ''language'' in audio that the use can learn to interpret.  This can replace text-based (or graphical) OS messages.
 
 Much like a mechanical engineer can tell what's going on when a machine is running by the sound of it, this audio language can tell the sophisticated user how their application is doing things, instead of a generic "black box" that is mysterious to nearly everyone.
 
-After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.
+There are 4 dimensions one can organize audio data(?):
+* frequency
+* timbre
+* duration
+* volume intensity
 
-The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor state.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.
+After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.  The duration of this should be related to the number of bytes loaded.
+
+The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor states.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.  A language of harmonics can be made meaningfully, 5 2/3 tones, like organ pipes and the Macintosh system chime, giving meaningful audio information about your system.
 
 Each line at bootup emits a tone specific to the processor that did the task.  Also, each command line that is run, gives a tone also, indicating the result.  Quick tasks are high-frequency, big tasks are lower freq, etc...
