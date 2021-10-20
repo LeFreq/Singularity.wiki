@@ -4,8 +4,8 @@ However, they could differ only in the global-local axis of black-white?  Insted
 
 There are 4 main visual models for coordinate space (note how these can be mapped onto the [[color schema|color axiis]]:
 * the network of all peers (all the people/nodes presently on the network)
-*your personal object system (including objects you've clones from others)
 * applications (a spreadsheet replacement might show data objects in 3-space with [[basic objects|special cells]] to show calculated results. 
+*your personal object system (including objects you've clones from others)
 * the [[CYBERSPACE|global object environment]] ordered through some [[search context]].
 
 Consider roughly +/-32768 (16bits) for 3 dimensions and 64 bits for color.  That's 281 trillion unique positions with quadrillions of colors.
