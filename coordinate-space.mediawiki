@@ -4,6 +4,7 @@ However, they could differ only in the global-local axis of black-white?  Insted
 
 There are 4 main visual models for coordinate space:
 *your personal object system (including objects you've clones from others)
+* the [[CYBERSPACE|global object environment]] ordered through some [[search context]].
 * the network of all peers (all the people/nodes presently on the network)
 * applications (a spreadsheet replacement might show data objects in 3-space with [[basic objects|special cells]] to show calculated results. 
 *
