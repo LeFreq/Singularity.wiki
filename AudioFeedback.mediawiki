@@ -3,10 +3,10 @@ Singularity can utilize an unused dimension of the computing hardware:  audio.  
 Much like a mechanical engineer can tell what's going on when a machine is running by the sound of it, this audio language can tell the sophisticated user how their application is doing things, instead of a generic "black box" that is mysterious to nearly everyone.
 
 There are 4 dimensions one can organize audio data(?):
-* frequency
-* timbre
-* duration
-* volume intensity
+* frequency -- phase-pitch
+* timbre -- 
+* duration -- echo
+* volume intensity -- depth
 
 But this is probably old paradigm.  The real deal is to use phase-separetion (giving L-R coordinate data) and reverb-timing (giving depth coordinate data) and non-reverb, open-ended directional data (to get a cue on height data) to create a 3d audio landscape, much like a blind person uses hi-freq audio clicks to place things in a visual [[coordinate space]].  The audio processor can then create a hearable landscape so that you don't have to sit in front of the computer to know everything that is going on on the network.  Harmonics, whereby waveforms line up, can be mapped into a coordinate system to do this.
 
