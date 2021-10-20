@@ -10,7 +10,7 @@ GPU, 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-resistance compliant. 
 APU, 1 device(s) identified:  Sybilence Audio Landscape 2d and 3d audio.<br>
 SPU, 3 device(s) identified:  Toshiba 3.5" Floppy, Western Digital 101Gb:Model XX506, Tanyo:Optical CD/DVD<br>
 NPU, 1 device(s) identified:  NCore 5-layer SDR 55559 "Welcome all code-jockeys to the ISP-free grid, offering 6-digit tuning precision and digital antennae."<br>
-10 hardware device(s) found.<br>
+Total of 10 hardware device(s) found.<br>
 Done.<br>
 
 Booting OS environment....<br>
@@ -22,7 +22,7 @@ Booting OS environment....<br>
 ..Starting shell environment...
 ...loading shell.... 151 objects loaded.<br>
 ...loading parser... 45 objects loaded.<br>
-1,404 total objects loaded.<br>
+Total of 1,404 total objects loaded.<br>
 Done.
 
 Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldwide internet.  Two peers are required to boot into network mode.<br>
@@ -30,13 +30,13 @@ Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldw
 ...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 ...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
 ...Found Node Michelin: ""<br>
-4 peer(s) found.  <br>
+Total of 4 peer(s) found within receivable range.  <br>
 
-Quorum achieved.  Entering peer network negotiations...<br>
+Quorum achieved.  Providing peers with your network ID...<br>
 Downloading network updates for 3d environment visualization... (400 of your primary objects have been re-located in the collective cyberspace.)<br>
-Expected throughput:  20M/min limit, 111k/s.  <br>
-Calculating coordinates for node Marcus within the 16bit<sup>3</sup> cyberspace based on all stored objects...
-Calculating node shape for 292 personal objects identified with your signature.<br>
+Expected throughput:  20M hourly limit, 111kb/s.  <br>
+Calculating coordinates for node Marcus with 16bit<sup>3</sup> cyberspace coordinates...
+Building node texture for 292 personal objects identified with your signature.<br>
 You are node <1099,565,45655,#1E7A561B>
 Done.
 
