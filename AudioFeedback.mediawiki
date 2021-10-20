@@ -8,6 +8,8 @@ There are 4 dimensions one can organize audio data(?):
 * duration
 * volume intensity
 
+But this is probably old paradigm.  The real deal is to use phase-separetion to create a 3d audio landscape, much like a blind person uses hi-freq audio clicks to place things in a visual [[coordinate space]].  The audio processor can then create a hearable landscape so that you don't have to sit in front of the computer to know everything that is going on on the network.
+
 After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.  The duration of this should be related to the number of bytes loaded.
 
 The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor states.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.  A language of harmonics can be made meaningfully, 5 2/3 tones, like organ pipes and the Macintosh system chime, giving meaningful audio information about your system.
