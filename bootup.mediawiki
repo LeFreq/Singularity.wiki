@@ -35,8 +35,8 @@ Total of 4 peer(s) found within receivable range.  <br>
 Quorum achieved.  Providing peers with your network ID...<br>
 Downloading network updates for 3d environment visualization... (400 of your primary objects have been re-located in the collective cyberspace.)<br>
 Expected throughput:  20M hourly limit, 111kb/s.  <br>
-Calculating coordinates for node Marcus with 16bit<sup>3</sup> cyberspace coordinates...<br>
-You are node <1099,565,45655,#1E7A561B>, with 292 faces.
+Calculating 16bit<sup>3</sup> cyberspace coordinates for node Marxos...<br>
+Node Marxos at <1099,565,45655,#1E7A561B> with 292 faces.
 Done.
 
 Loading personal environment for Marcus: <br>
@@ -53,8 +53,8 @@ Loading news headlines since last login (4.2 days ago) from 4 subscribed tags...
 {ComputerHardware, GovernmentData, WomenInComputers, JupiterSystemTransmissions}
 
 JupiterSystemTransmissions: "Incoming pool for new arrivals from Earth looking good."
-Marcus> MSG Orcus I'm in.<br>
-Marcus>
+Marxos> MSG Orcus I'm in.<br>
+Marxos>
 
 ----END BOOT SEQUENCE MOCKUP
 
