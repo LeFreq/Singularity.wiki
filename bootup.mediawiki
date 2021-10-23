@@ -52,7 +52,7 @@ Entering Singularity...<br>
 Loading news headlines since last login (4.2 days ago) from 4 subscribed tags...
 {ComputerHardware, GovernmentData, WomenInComputers, JupiterSystemTransmissions}
 
-JupiterSystemTransmissions: "Incoming pool for new arrivals from Earth looking good."
+JupiterSystemTransmissions: "Incoming pool for new arrivals from Earth looking good."<br>
 Marxos> MSG Orcus I'm in.<br>
 Marxos>
 
