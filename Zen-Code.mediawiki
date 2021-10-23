@@ -130,7 +130,7 @@ Until then:  '''lather, rinse, repeat'''.  Chill out with [[Lonny Zone]] when yo
 
 == The Chill-out Lounge ==
 
-You have working code.  It's documented; includes tests so others know it will work as ''they'' expect.  It has reusable functions, objects, and/or modules, demarcated from internal functions and objects by some syntactical flourish, and it does something interesting or re-useful.   So...
+You have working code.  It's documented; includes tests so others know it will work as ''they'' expect.  It has reusable functions, objects, and/or modules, demarcated from internal functions and objects by some syntactical flourish, and it does something interesting or (re-)useful.   So...
 
 The right outcome of the battle between You and RushingToTheFinish is '''Maintainability''' of your code and personal '''Reserve'''.<br>
 The right outcome of the battle between You and the CruftMonster is '''Parsimony''' (read: simplicity + harmony) and personal '''[[Enlightened Warrior|Mastery]]'''.
