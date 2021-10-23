@@ -1,10 +1,10 @@
-Singularity has a news service to complement its object environment.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  Hierarchies are organized as per [[color ontology]] with 4 axiis.
+Singularity has a news service to complement its object environment.  Whereas objects form the body (or ''cells'') of the [[meta-mind]], the news service forms its nervous system and act as neuro-transmitters.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  Hierarchies are organized as per [[color ontology]] along 4 axiis.
 
 Glass Bead Game.  This is the whole.  This forks into two:
 
 * ACTIVE-INACTIVE. Topics with INACTIVE tag are dead, no longer considered true knowledge, or no longer in production.  Since this is a binary category, if the INACTIVE tag is not present, the node is considered ACTIVE.
 
-These category then fork into four:
+These categories then fork into the four primary axiis:
 
 * Global-Local axis: tags organized by geography (Global.UnitedStates.Nebraska giving all state headlines for Nebraska)
 * Person axis:  topics organized by biography (INACTIVE.Person.Washington.George) 
