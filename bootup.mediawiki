@@ -49,12 +49,13 @@ Done.
 Entering Singularity...<br>
 
 ...Present greeting: "Free yourself."<br>
-Loading news headlines since last login (4.2 days ago) from 4 subscribed tags...
+Loading news headlines since last login (4.2 days ago) from GlobalSingularitySourceInformation + 4 subscribed tags...
 {ComputerHardware, GovernmentData, WomenInComputers, JupiterSystemTransmissions}
 
-JupiterSystemTransmissions: "Incoming pool for new arrivals from Earth looking good."<br>
-Marxos> MSG Orcus I'm in.<br>
-Marxos>
+GlobalSingularitySourceInformation: "New update for kernel v4.2 <beta> available."<br>
+JupiterSystemTransmissions: "Incoming pool for 33 new arrivals from Earth looking good."<br>
+MARXOS> MSG Orcus I'm in.<br>
+MARXOS>
 
 ----END BOOT SEQUENCE MOCKUP
 
