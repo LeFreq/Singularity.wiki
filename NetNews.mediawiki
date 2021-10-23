@@ -1,0 +1,17 @@
+Singularity has a news service to complement its object environment.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  Hierarchies are organized as per [[color ontology]] with 4 axiis.
+
+Glass Bead Game.  This is the whole.  This forks into two:
+
+* ACTIVE-INACTIVE. Topics with INACTIVE tag are dead, no longer considered true knowledge, or no longer in production.  Since this is a binary category, if the INACTIVE tag is not present, the node is considered ACTIVE.
+
+These category then fork into four:
+
+* Global-Local axis: tags organized by geography (Global.UnitedStates.Nebraska giving all state headlines for Nebraska)
+* Person axis:  topics organized by biography (INACTIVE.Person.Washington.George) 
+* Knowledge axis: tags organized by subject (Knowledge.Computers.PC-Compatible.Programming.C, INACTIVE:Knowledge.Science.Alchemy)
+* Product axis: (Product.OnoSendaiCorporation.Ninja9000.rev3, Product.Book.HarperPublishers.TalesOfPower, INACTIVE:Product.IBM.PC-XT, )
+
+
+*MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
+*Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
+* INACTIVE nodes when re-activated create a news headline from Singularity.
