@@ -11,7 +11,7 @@ These category then fork into four:
 * Knowledge axis: tags organized by subject (Knowledge.Computers.PC-Compatible.Programming.C, INACTIVE:Knowledge.Science.Alchemy)
 * Product axis: (Product.OnoSendaiCorporation.Ninja9000.rev3, Product.Book.HarperPublishers.TalesOfPower, INACTIVE:Product.IBM.PC-XT, )
 
-
+----
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 *Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
 * INACTIVE nodes when re-activated create a news headline from Singularity.
