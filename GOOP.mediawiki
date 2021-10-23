@@ -53,7 +53,7 @@ Add:  functions remain separate, where by the input type is identical to output 
 
 Here endeth the lesson.  Please return to your [[Zen Code#The Chill-out Lounge|seats]].
 ----
-Rise:
+All rise:
 
 Your data and programming environment should provide standard ways in which to inspect objects (outside the objects knowledge) and also get a handle, probably from the higher app, in which to connect to an inner objects data-in stream.
 ----
@@ -67,3 +67,4 @@ OOP aphorisms:
 *Use GoodNaming.  Separate words with UpperCase, and be as high-level descriptive as you can.
 *?Use inheritance or in-class inclusion? Cloning could clone all dependencies in your inherited class list.
 * If you change the class in a way that breaks your contracts, give it a new major version.  But if your class is now going to be a different FUNCTION, rename the CLASS.  You should have thought ahead.
+* In the biomimicry model of objects, "run" might be a meta-method for a higher-level ABC OR the data ecosystem itself.  Also, news headlines might get bundled into a new object and stored as a memory struct.
