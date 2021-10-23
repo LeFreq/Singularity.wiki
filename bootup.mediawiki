@@ -39,7 +39,7 @@ Calculating 16bit<sup>3</sup> cyberspace coordinates for node Marxos...<br>
 Node Marxos at <1099,565,45655,#1E7A561B> with 292 faces.
 Done.
 
-Loading personal environment for Marcus: <br>
+Loading personal environment for Marxos: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
 ...132x50x4 system environment.<br>
 ...1600x1200x32 cyberspace environment.
