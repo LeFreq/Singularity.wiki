@@ -50,10 +50,15 @@ Done.
 Entering Singularity...<br>
 
 ...Present greeting: "Free yourself."<br>
+Loading news headlines since last login (4.2 days ago) from 4 subscribed tags...
+{ComputerHardware, GovernmentData, WomenInComputers, JupiterSystemTransmissions}
 
+JupiterSystemTransmissions: "Incoming pool for new arrivals from Earth looking good."
 Marcus> MSG Orcus I'm in.<br>
 Marcus>
-----
+
+----END BOOT SEQUENCE MOCKUP
+
 Cloning sequence to new computer (unfinished):
 OSv4.1.34 clone replication [beta] Output may be truncated or wrong.<br>
 Writing 5,439bytes for Intel 80586 microprocessor to boot sector of 1st boot disk.<br>
