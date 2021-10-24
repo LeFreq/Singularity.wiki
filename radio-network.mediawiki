@@ -1,6 +1,6 @@
-So, yeah, of course we also have an ISP-free SDR radio network.  As long as we use fine-tuning and keep the watts under control, we can be free of the FCC's worries.  
+So, yeah, of course we also have an ISP-free SDR radio [[mesh network]].  As long as we use fine-tuning and keep the watts under control (see below), we can be free of the FCC's worries.  
 
----- from hackerspaces.org
+---- taken from wiki.hackerspaces.org
 
 revolution update v3.2. Much of this is still [[STUB|preliminary]] and for [[SDR|software radio]], be conservative and respectful.  Find the note about the FCC and traffic analogy below.  Until there's more support of the government, the powers that make radio work are telling me to use the smaller power figures (25W/1mile rather than the 50W) if you are NOT a licensed radio operator.  Some new terms are being worked out.  Sorry in advance for the confusion and possible brain-dead, wonky usages below.  I don't have enough energy to write it up better.  Any questions, find Capt. Dynamite.
 
