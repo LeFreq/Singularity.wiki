@@ -1,4 +1,4 @@
-The MSG command allows sending messages to other nodes or even objects in the cyberspace.
+The MSG command allows sending messages to other nodes, including objects, in the cyberspace.
 
 MSG [node-name] ["''Message''"]
 
