@@ -17,7 +17,7 @@ The above is true whether your data is the Internet or your OperatingSystem desk
 Notes on the visualization:
 * Each '''sphere''' is an object (which means it's also an application)
 * A '''rectilinear''' shape represents data without an object framework holding it.
-* The '''atmosphere''' (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).  Just as objects contain other objects, one can click on the atmosphere and all associated objects light up, connected with a link-line.
+* The '''atmosphere''' (in development) shows other objects that are affiliated with the object (its "provenance" hovering around it).  Just as objects contain other objects, one can click on the atmosphere and all associated objects light up, connected with a link-line.  XXX.  The atmosphere is shown for nodes which are protected and do not allow ingress.  You must request entrance by MSG.  These will show up and be visible in the atmosphere until read.  
 * Each sphere may contain other '''sub-objects''' or spheres (its "organs" gained via inheritance) (in development also -- it may or may not be part of the final model).  Entering a sphere runs the object.
 * '''Color''' would represent the highest level categorizations in the ontology:  law, physics, philosophy on the app side to networking, graphics, math, UI on the systemadmin side.  Four axiis for color tags, plus an ambient color:
 * * Red - Green;  serve/cultivate  <-spirit and community -> appreciate (NOTE: reversed for Jupiter system such that negative side is appreciation); cultural-spirtual axis
