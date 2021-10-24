@@ -11,6 +11,7 @@ These categories then fork into the four primary axiis:
 * Knowledge axis: tags organized by subject (Knowledge.Computers.PC-Compatible.Programming.C, INACTIVE:Knowledge.Science.Alchemy)
 * Product axis: (Product.OnoSendaiCorporation.Ninja9000.rev3, Product.Book.HarperPublishers.TalesOfPower, INACTIVE:Product.IBM.PC-XT, )
 
+Respectively:  where, who, how, and what.  What of Why? (topics not knowledge, but inquiry, like zen.  A: use a higher white, florescent, iridescent/reflective), When? (categorize biography on a time axiis? for example. A:  fade to deeper black all historical nodes or polka-dot black with greater dark coverage with deeper history? OR maybe BROWN is really it's own axis representing death)
 ----
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 *Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
