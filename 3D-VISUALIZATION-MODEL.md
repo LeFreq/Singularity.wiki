@@ -25,6 +25,7 @@ Notes on the visualization:
 * * Blue - Orange; buy/trade, acquire <-business and application -> make; business sector
 * * ambient color:  Black - White; remember <- reason and order > new growth/reazch;  civic sector
 * Every tag/color (unique tags have a unique color)
+* When nodes send a MSG, the node flashes.
 
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 *sphere shouldn't be labeled, per se -- let the user remember how to find things in the search space by it's visual signature relative to other objects.  Users can "mark" objects they like with their own color -- that's better than any label getting in the way.
