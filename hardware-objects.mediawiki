@@ -1,6 +1,6 @@
 Hardware objects allow all of the other objects in the data ecosystem to be ''hardware independent''.
 
-Consider a DEVICE identifier in the OS.  The identifier could abstract the actual hardware addressing used by the hardware system (a 16-slot bus for example would use 4 binary bits to select and address the hardware in the slot itself.).  So GPU as a symbol and hardware ID in the OS would map to slot #4: \b0100.  Writing "myObject >> GPU" would send the next dataword from myObject over the hardware bus to the GPU, automatically raising the pins to select slot #4 (\b0100).
+Consider a DEVICE identifier in the OS.  The identifier could abstract the actual hardware addressing used by the hardware system (a 16-slot bus for example would use 4 binary bits to select and address the hardware in the slot itself.).  So GPU as a symbol and hardware ID in the OS would map to slot #4: \b0100.  Writing "myObject >> GPU" would send the next dataword from myObject over the hardware bus to the GPU, automatically raising the pins to select slot #4 (\b0100). (or consider SLOT0100 as the identifier and GPU as a alias.)
 
 Hardware objects will probably have a special language syntax to attach to other (standard) objects.
 API follows? standard objects:
