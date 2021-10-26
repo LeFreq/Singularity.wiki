@@ -1,0 +1,13 @@
+SYSTEM COMMAND
+
+Usage:
+
+'''GROUP''' name [(node1, node2, ...)]
+
+Establishes a named group on your Node populated by the optional node list.  If the node-list is omitted, then Singularity will output the list for the group-name if found, otherwise returns an appropriate message.
+
+Groups can be [[MSG]]d to.  Owners of a group can? set behavior of incoming messages (moderation, for example)?
+----
+See also:
+* [[Names]] PeopleOntology.Groupname
+
