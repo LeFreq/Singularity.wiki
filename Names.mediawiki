@@ -1,9 +1,9 @@
 Names in Singularity must be unique.  To make it easier to distinguish, names, like objects, are placed in an [[ontology]].   That is, there is a hierarchy of namespaces, much like DNS. 
 
 There are 4 primary ontologies:
-*  People - User-Nodes
-*  Objects - Knowledge-
-* 
+*  People - User-Nodes, Group-nodes, Knect-node.
+*  Objects - Knowledge
+*  
 
 These are some preliminary root nodes for the operating system.  The root node for People starts with KeepersOfTheBeads(?what is the name for them in Herman Hesse's novel?).  Below this is Group
 
