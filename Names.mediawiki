@@ -1,4 +1,4 @@
-Names in Singularity must be unique.  To make it easier to distinguish, names, like objects, are placed in an [[ontology]].  
+Names in Singularity must be unique.  To make it easier to distinguish, names, like objects, are placed in an [[ontology]].   That is, there is a hierarchy of namespaces, much like DNS. 
 
 There are 4 primary ontologies:
 *  People - User-Nodes
