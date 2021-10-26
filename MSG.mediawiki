@@ -2,6 +2,8 @@ The MSG command allows sending messages to other nodes, including objects, in th
 
 MSG [node-name] ["''Message''"]
 
+Node-name can be a peer on the network or a [[GROUP]] that you've set up or to which you've been subscribed.
+
 Messages without a node name are considered your own news, broadcast to all who subscribe to your channel.  They will receive a message on their console, demarcated with your own node name, along with your text message.
 
 MSG without a message do a ping to see if node is presently online.  Once the node is present, the output will be "NODE is online", otherwise it will wait for a timeout value (set in the OS) and print "NODE time-out value reached."
