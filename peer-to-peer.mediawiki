@@ -15,8 +15,8 @@ In this OS, a peer standard of 4-7 nodes can be chosen, such that the node alway
 Once a path is found, the packet should come back with the path, so that the network isn't deluged with seeking paths.  Each path that returns successfully should be recorded.  These paths are used for all subsequent packets, until a failure occurs.
 ----
 Visualization for [[CYBERSPACE]]:
-* When a node comes online, it sends a broadcast to its peers, giving it's location and other possible data in the [[coordinate space]] if anything changed since last boot, otherwise only status.  This is all sent with a single UDP packet.  
-* Nodes can track the coordate and node data locally, looking only for changes to status (online or not) and position/color.
+* When a node comes online, it sends a broadcast to its peers, giving it's location and other possible data in the [[coordinate space]] if anything changed since last boot, otherwise only status.  This is all sent with a single UDP packet, giving data on how much has changed and where to get it.
+* Nodes can track the coordate and node data locally, looking only for changes to status (online or not) and position/color from other nodes, or seek updates from the broadcasts given above.
 ----
 Special credit to Ian Clarke of the Freenet project for the ideas of data security through redundancy and peer storage.
 
