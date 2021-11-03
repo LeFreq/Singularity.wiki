@@ -1,0 +1,17 @@
+Outside the controlled environment of every node is the background.  This is called "the Soup".
+
+Since nodes are encoded with a [[ontology of color|color]], one can simply emit a message or object into the void, whereby it floats in the void (with some velocity if processing allows for it).  Other nodes with a Want or Curious setting that is [[node proximity|close by]] can get a notice from the system about it ("SYSTEM:  Node with payload X, intensity Y, message Z").
+
+Anyone want X (the stronger the feeling the more "intensity" it has, a weighted variable that can be scaled down per user-trust)
+Anyone have X?
+What is this?
+
+
+With this the Singularity project has the capability to accomplish anything people want to do in society to interact in [[CYBERSPACE|the non-material universe]], but adds the ability to do it in constant time through the use of networks.
+
+One can set a four-dimensional tensor (for the four [[color shema|color axiis]] on these four tensions)(number after colon is the "tension" or degree of intensity):
+* Want:10%:(-0.5,0.3,..)
+* Have:60% (anything over 50% is considered semi-available)
+* Curious:90% (need X)
+* Waste:  pops the outer shell/membrane (removes ownership/payment data) and puts the code to the void, where it floats freely.
+
