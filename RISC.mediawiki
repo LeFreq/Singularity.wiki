@@ -1,0 +1,8 @@
+Reduced in
+
+* move operation
+* NAND
+* OR
+* jump on condition
+* +1:  call function address
+* -1:  return to address on call-stack.
