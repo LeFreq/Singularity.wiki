@@ -4,7 +4,7 @@ The Rule of Four (+1 AND -1) states that the universe tends to organize things i
 *four math operators + an equal, 
 *four elements of alchemy + the Tree of Life, 
 * four genetic codons + (what's the helix made of?).
-* four RISC op-codes - the processor itself
+* four [[RISC]] op-codes - the processor itself
 *
 
 It happens to help when thinking about abstract, systems-level concepts.  Because you can then apply this rule in a fractal fashion to scale upwards or downwards, indefinitely.
