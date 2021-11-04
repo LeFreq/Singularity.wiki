@@ -3,8 +3,8 @@ The Rule of Four (+1 AND -1) states that the universe tends to organize things i
 *four limbs + a head, 
 *four math operators + an equal, 
 *four elements of alchemy + the Tree of Life, 
-* four genetic codons + (what's the helix made of?).
-* four [[RISC]] op-codes - the processor itself
+* four genetic codons + (what's the helix made of?), - atomic units.
+* four [[RISC]] op-codes + function call, - the return stack
 * four cardinal points, + up/down
 * four parts of the wyin/yang, plus the circle and the color
 
