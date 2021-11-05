@@ -1,0 +1,6 @@
+The singularity project is open source to the max, but it must still provide a viable way to make money and meet living expenses.
+
+It does this in two ways:
+* each run of an object can obligate a small payment to an authorized source
+* broken objects in [[purgatory]] can offer a bounty for others who fix it.
+* to the singularity author(s), some small cut, perhaps 1% of above transactions. 
