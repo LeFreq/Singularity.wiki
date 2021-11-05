@@ -1,0 +1,3 @@
+Numeric objects are simple objects that simply holds a number.  There are no methods or functions in the object, except that provided by the object environment (the [[Data Ecosystem]]).  
+
+A rational object, for example, might simply be a numinator and denominator pair of attributes.  
