@@ -12,3 +12,6 @@ myNumberStack isa container object
 3
 
 5 >> myNumberStack.  myNumber + my
+----
+See also:
+* [[all objects]]
