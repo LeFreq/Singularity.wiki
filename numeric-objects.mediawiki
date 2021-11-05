@@ -1,4 +1,4 @@
-Numeric objects are simple objects that simply holds a number.  There are no methods or functions in the object, except that provided by the object environment (the [[Data Ecosystem]]).  
+Numeric objects are simple objects that simply holds a number.  There are no methods or functions in the object, except that provided by the object environment (the [[DataEcosystem]]).  
 
 A rational object, for example, might simply be a nominator and denominator pair of integer attributes.  A complex number is similar, but uses floating point, if that is what is provided by the [[hardware architecture]].
 
