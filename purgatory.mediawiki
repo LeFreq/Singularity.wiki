@@ -1,5 +1,5 @@
 Purgatory is a global area where people can go to find code that has been "kicked out" because it has behaved badly (failed to meet it's implore or swear contracts).
 
-Purgatorio is a holding area.  Each object is in a group named by the object's owner and super objects (if any).
+Purgatorio is a holding area.  Each object is in a group named by the object's owner and super objects (if any).  User's can put up a bounty for others to fix the object.  This is another way users will be able to create [[money|economic value]].
 
 At the bottom of [[coordinate space]] is a plane, colored by the present view's [[color schema|color]].  Objects below that boundary are in Purgatorio and stay there until rescued by some other programmer.
