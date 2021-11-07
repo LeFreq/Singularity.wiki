@@ -1,4 +1,4 @@
-Singularity has a news service to complement its object environment.  Whereas objects form the body (or ''cells'') of the [[meta-mind]], the news service forms its nervous system and act as neuro-transmitters.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  The [[MSG]] command is used to send news.  Hierarchies are organized as per [[ontology of color|color ontology]] along 4 axiis.
+Singularity has a news service to complement its object environment.  Whereas objects form the body (or ''cells'') of the [[the Soup|meta-mind]], the news service forms its nervous system and act as neuro-transmitters.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  The [[MSG]] command is used to send news.  Hierarchies are organized as per [[ontology of color|color ontology]] along 4 axiis.
 
 Glass Bead Game.  This is the whole.  This forks into two:
 
