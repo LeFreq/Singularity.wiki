@@ -4,7 +4,7 @@ Welcome to the cloud.  These are the dew drops of your new OS.
 
 Finally, cyberspace`s dream come true:  navigate the complexity and breadth of humanity's knowledge from the web with 3 dimensions, so that [higher orders of data and knowledge](gestalt) can emerge and be managible.  Data stewards will then arrange it with better and higher [ontologies](ontology).  If the universe can do it in three dimensions, then you should be able to do it with your data.  Why?  Because that's all anyone can manage until Man evolves some superpower.
 
-The above screen might be a view into your data that you otherwise organize into directory trees.  Your data and file-objects exist in a non-dimensional space, but once you set a few keywords, they act as a lens and put a dimension of order onto your data, so it can be visualized.  
+The above screen might be a view into your data that you otherwise organize into directory trees.  Your data and file-objects exist in a non-dimensional space, but once you set a few keywords, they act as a lens and put a dimension of order onto your data, so it can be visualized.  Also, activity happens through a feature called [[NetNews]].
 
 Of course, there is more than one view through and into data.  So depending on the [GUI:frame context](frame context), the data can arrange itself for different views, using probably [16 parameters](DataArchitecture) mapped into four dimensions, using something like meta-functions and tags to do this.  For example, you might want to view author relationships vs. subject and high-level vs. low-level relationships.  
 
