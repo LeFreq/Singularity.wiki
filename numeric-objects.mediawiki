@@ -12,6 +12,8 @@ myNumberStack isa container object
 3
 
 5 >> myNumberStack.  myNumber + my
+
+One could ''bind'' two number objects with an operator symbol.
 ----
 See also:
 * [[all objects]]
