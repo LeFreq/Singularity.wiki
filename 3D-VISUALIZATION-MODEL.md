@@ -1,6 +1,6 @@
 ![cyberspace](https://a.fsdn.com/con/app/proj/pangaia/screenshots/323974.jpg)
 
-Welcome to the cloud.  These are the dew drops of your new OS.
+Welcome to the cloud.  These are the [[coordinate space|dew drops]] of your [[new OS]].
 
 Finally, cyberspace`s dream come true:  navigate the complexity and breadth of humanity's knowledge from the web with 3 dimensions, so that [higher orders of data and knowledge](gestalt) can emerge and be managible.  Data stewards will then arrange it with better and higher [ontologies](ontology).  If the universe keeps ordered in three dimensions, then you should be able to do it with your data.  Why?  Because that's all anyone can manage until Man evolves some superpower.  And like how the universe uses time, there is 1 other dimension that is kept separate:  color.
 
