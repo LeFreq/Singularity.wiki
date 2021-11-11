@@ -1,0 +1,3 @@
+If users don't want messages immediately interrupting their console (CLI) sessions, then they can queue up until a threshold is reached (screen size for example), or until pulled from the user.
+
+Sub-threads within a group can be [[ontology|tagged]], so that console dumps are ordered.
