@@ -1,4 +1,4 @@
-Meritocracy:
+Meritocracy:  How to create the perfect, decentralized knowledge and news base.
 
 *  Each node or message created must be tagged (can inherit from existing hierarchy, like a group tag, if one is not given) and is credited with authorship, date of creation, and last edit (what else?).
 * Any user who sees the message can vote it up or down, or way down (kick it out of it's grouping/tag) or way up (put it to the top).
