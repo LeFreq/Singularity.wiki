@@ -1,0 +1,1 @@
+Community nodes are "internal" nodes that keep the data organized, so that everything is nice and perfect.  They are also, typically the creators of new objects, so that more abilities can be gained.
