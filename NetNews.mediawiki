@@ -4,7 +4,7 @@ Glass Bead Game.  This is the whole.  This forks into two:
 
 * ACTIVE-INACTIVE. Topics with INACTIVE tag are dead, no longer considered true knowledge, or no longer in production.  Since this is a binary category, if the INACTIVE tag is not present, the node is considered ACTIVE.
 
-These categories then fork into the four primary axiis:
+These categories then fork into the four primary axiis (creating [[namespace]]s):
 
 * Global-Local axis: tags organized by geography (Global.UnitedStates.Nebraska giving all state headlines for Nebraska)
 * Person axis:  topics organized by biography (INACTIVE.Person.Washington.George) 
