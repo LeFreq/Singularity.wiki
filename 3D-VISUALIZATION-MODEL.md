@@ -36,4 +36,4 @@ Notes on the visualization:
 If a programmer combines (composits) two objects together, creating a new, higher-level object, s/he has conjoined two different parts of the ecosystem and the data visualization holding the two, formerly disparate objects, move together.  Such a use represents new epistemological order.  This rule creates galaxies of linked schools of thought.
 --- 
 * Spheres which touch are connected by name-semantics.  Spheres which have an inner join share some common object?  
-* The 3 + 1 dimensions can be named, allowing a possibility of non-arbitrary placement upon the axis, with 0 representing "don't care":  knowledge (tag?), business, education, reason.
+* The 3 + 1 dimensions can be named, allowing a possibility of non-arbitrary placement upon the axis, with 0 representing "don't care":  knowledge (tag?), business, people, scope of focus.
