@@ -2,22 +2,25 @@ Definitions:
 
 *node:  A machine running SingularityOS.
 *group:  A group of nodes with a name.
+*list:  A comma-separated sequence of names within a pair of ([] or {})?
 
-Applications can be written with very high level concepts. 
+Applications can be written with very high-level concepts. 
 
 Commands:
-There are only 8+2 commands to the OS:  
-*'''EDIT'''(&):  Change on object's code
-*'''RUN'''(1/):  Run an object
-*'''TEST'''(!):  Test the doctests within an object
-*'''HELP'''(?):  Print the help contents of an object
-*'''DIR'''($):  Show the objects within a [[namespace]]
-*'''CLONE'''(%):  Clone an object, can be shallow or deep
-*'''MSG'''(@):  Send a message to another node
-*'''GROUP'''("()"): Define a group
-*'''SHUTDOWN''':  control computer hardware
-*'''SET''' (#):  Set a variable, related to above
-**NAME: node name
+There are only 10+2 commands to the OS:  
+*[[Commands:EDIT]](&):  Change on object's code
+*[[[Commands:RUN]](1/):  Run an object
+*[[TEST]](!):  Test the doctests within an object
+*[[HELP]](?):  Print the help contents of an object
+*[[DIR]]($):  Show the objects within a [[namespace]]
+*[[CLONE]](%):  Clone an object, can be shallow or deep
+*[[MSG]](@):  Send a message to another node
+*[[GROUP]]("()"): Define a group
+*[[ALLOW]](">"):  give permission  for another user to enter your system and do DIR?
+*[[LINK]]("<"):  [[Linking|Link]] to a node.  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed.
+*[[SHUTDOWN]]:  control computer hardware
+*[[SET]] (#):  Set a variable, related to above
+**NAME: set node name
 **HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), 
 **DIR (who can list the objects on your machine), 
 **CLONE (what to do if someone wants to clone your objects, like add GROUP),  
@@ -34,6 +37,8 @@ What should these commands return?
 *'''HELP''':  Outputs the knowledge of the object.
 
 a list of allows and declines?  Friends, foes.  But there are at least two dimensions of this.  Even friends may not get access to everything.  Everyone else:  ask.
+
+An Object combine command?  That will take two objects and put them into named mashup, autoplacing code for programmer to decide?
 
 RUN
 
