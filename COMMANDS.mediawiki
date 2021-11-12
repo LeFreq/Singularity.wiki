@@ -17,7 +17,7 @@ There are only 10+2 commands to the OS:
 *[[MSG]](@):  Send a message to another node
 *[[GROUP]]("()"): Define a group
 *[[ALLOW]](">"):  give permission  for another user to enter your system and do DIR?
-*[[LINK]]("<"):  [[Linking|Link]] to a node.  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed.
+*[[LINK]](" < "):  [[Linking|Link]] to a node.  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed.
 *[[SHUTDOWN]]:  control computer hardware
 *[[SET]] (#):  Set a variable, related to above
 **NAME: set node name
