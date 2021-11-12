@@ -1,19 +1,21 @@
 Users should be spared programmer idiosyncrasies as much as possible.  Every '''standard object''' in the ecosystem conforms to a [[API|uniform syntax]] for data passing.  This is superior to learning custom APIs for every object.  Just as there are only 26 letters to handle the entire corpus of English text, ''there are only '''5 functions''' needed to handle [[Rule of Four|every object need]]''.
 
-* run 1/,
+* run (name on command line),  running an object must create output for the >> method to have a purpose
 * clone-object %, 
 * receive >>, 
 * send <<, 
 * query-object ?, 
-* whoami outputs a response when the object is used in an expression (str in python).
+* ??whoami outputs a response when the object is used in an expression (str in python).
 
-A way to address parents or super classes above?
+A way to address parents or super classes above?  NEVER NEEDED.
 
-Data I/O to the right with the << operator sends it upwards in abstraction, towards parent objects and users themselves. 
+Data I/O to the right with the << operator sends it XXXNO, sentences are read in ONE directionXXX in abstraction, towards parent objects and users themselves. 
 
 All objects are subservient to super classes and are not allowed to pester their parents.  Further, there is no data manipulation of internal variables or states, except by the object itself; i.e. '''all data is PRIVATE'''.  
 
-Each object should have a piece of canonical data returned from the object when it is used in an expression, like a variable. This should be affiliated with the object`s SWEAR contract.  It could be the cursor position of a database object or properties of a window object, etc.  (Python users:  This is their REPR data, which differentiates itself from the STR data which might be output with the run method.)
+Each object should have a piece of canonical data (object NAME) returned from the object when it is used in an expression, like a variable. This should be affiliated with the object`s SWEAR contract.  It could be the cursor position of a database object or properties of a window object, etc.  (Python users:  This is their REPR data, which differentiates itself from the STR data which might be output with the run method.)
 
-# All objects should contain '''metadata''' to store: point_of_origin (an Internet address to get new versions), version, PayPal_ID. 
+# All objects should contain '''metadata''' to store: point_of_origin (an Internet address to get new versions), version, PayPal_ID, allocation_unit (percentage list of how revenue is distributed to all contributers). 
 # ???'''Object initialization''' can take any serial data stream (like reading a file), and whip it into the construct the data was designed for (a video, for example):  VideoMP4("\marshalled\media\myvideo.mp4") will load and initialize the object.  That construct can then be interacted with through the special five methods.  >> might allow you to add frames to the video, for example (frameData >> myvideoobject), or maybe the object is a player and will queue up the item.  '''Metaclasses''' take any other ''type'' and spit out another ''class''.???  This was to make use of optimizations available at object creation, but may be irrelevant.
+
+Any contributor listed that is not a known node, sends any revenue to a "starving programmer" fund, or something.
