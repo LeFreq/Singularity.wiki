@@ -9,7 +9,7 @@ Applications can be written with very high-level concepts.
 Commands:
 There are only 10+2 commands to the OS:  
 *[[Commands:EDIT]](&):  Change on object's code
-*[[[Commands:RUN]](1/):  Run an object
+*[[Commands:RUN]](type at commandline):  Run an object
 *[[TEST]](!):  Test the doctests within an object
 *[[HELP]](?):  Print the help contents of an object
 *[[DIR]]($):  Show the objects within a [[namespace]]
