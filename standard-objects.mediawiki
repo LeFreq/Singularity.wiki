@@ -1,4 +1,4 @@
-Users should be spared programmer idiosyncrasies as much as possible.  Every '''standard object''' in the ecosystem conforms to a [[API|uniform syntax]] for data passing.  This is superior to learning custom APIs for every object.  Just as there are only 26 letters to handle the entire corpus of English text, ''there are only '''5 functions''' needed to handle [[Rule of Four|every object need]]''.
+Users should be spared programmer idiosyncrasies as much as possible.  Every '''standard object''' in the ecosystem conforms to a [[API|uniform syntax]] for data passing.  This is superior to learning custom APIs for every object.  Just as there are only 26 letters to handle the entire corpus of English text, ''there are only ~5 functions needed to handle [[Rule of Four|every object need]]''.
 
 * run (name on command line),  running an object must create output for the >> method to have a purpose
 * clone-object %, 
@@ -7,7 +7,7 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 * query-object ?, 
 * ??whoami outputs a response when the object is used in an expression (str in python).
 
-A way to address parents or super classes above?  NEVER NEEDED.
+A way to address parents or super classes aboveXXXNEVER NEEDEDXXX?.
 
 Data I/O to the right with the << operator sends it XXXNO, sentences are read in ONE directionXXX in abstraction, towards parent objects and users themselves. 
 
