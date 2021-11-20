@@ -16,7 +16,7 @@ There are only 10+2 commands to the OS:
 *[[CLONE]](%):  Clone an object, can be shallow or deep
 *[[MSG]](@):  Send a message to another node
 *[[GROUP]]("()"): Define a group
-*[[ALLOW]](">"):  give permission  for another user to enter your system and do DIR?
+*[[ALLOW]](">"):  give permission for another user to enter your system and do DIR?  Injects your node over an object.  You get it`s benefits but also its waste by-products.
 *[[LINK]](" < "):  [[Linking|Link]] to a node.  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed.
 *[[SHUTDOWN]]:  control computer hardware
 *[[SET]] (#):  Set a variable, related to above
