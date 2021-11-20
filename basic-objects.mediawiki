@@ -1,4 +1,4 @@
-Basic "objects" are quasi objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals'', a "string", number, or even a file.
+Basic "objects" are quasi objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals'', a "string", number, or even a file.  When a basic object is RUN, it outputs its basic type:  number, float-point number, name (string), 3-element structure, a 5-node graph.
 
 Base objects are connected to other objects by a [[graph]].
 
