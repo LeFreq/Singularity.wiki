@@ -5,7 +5,7 @@ A user NAME counts as a TAG.
 *  Each node created must be tagged (can inherit from existing hierarchy, like a group tag, if one is not given) and is credited with authorship, date of creation, and last edit (what else?).
 * Any user who sees the node can vote it up or down, or way down (which can kick it out of it`s grouping/tag if the user has a high enough '''credit''') or way up (put it to the top).
 * The author of the node gets their tally up or down, relative to each [[ontology|tag]], that the post contains and starts the formation of '''merit''' for the tag.
-* The voter also gets a count tallied for doing the work of expressing their opinion and this provides a basis of '''credit'''.
+* The voter also gets a count tallied for doing the work of expressing their opinion and this provides a basis of '''credit'''.  The owner of this credit can sacrifice as much as they want in voting a post way up or down.
 * The user`s merit determines their radius (prominence) in [[coordinate space]]:User view.
 
 Running objects allows payment to be made to the author.  The author can [[standard objects|decide]] how to allocate the revenue if other programmers assisted (10% to CowboyNeal, 20% LeetGeek, leaving the rest to the creator of the object).
