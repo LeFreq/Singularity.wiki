@@ -16,8 +16,8 @@ Done.<br>
 Booting OS environment....<br>
 ..Connecting subprocessors...
 ...connecting User I/O (UPU) devices:  40 objects loaded for "Basic I/O module."<br>
-...connecting Graphics Processing Unit (GPU) device(s):  10 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
-...connecting Audio Processing<br>
+...connecting Graphics Processing Unit (GPU) device(s):  100 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
+...connecting Audio Processing: 55 objects for "3d audio environment, and 10-voice console feedback"<br>
 ...connecting Storage Processing Unit (SPU) devices(s): 21 objects loaded "modular Object Storage System"<br>
 ..Starting shell environment...
 ...loading shell.... 151 objects loaded.<br>
@@ -25,7 +25,7 @@ Booting OS environment....<br>
 Total of 1,404 total objects loaded.<br>
 Done.
 
-Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier worldwide internet.  Two peers are required to boot into network mode.<br>
+Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier, worldwide internet.  Two peers are minimal requirment to boot into network mode.<br>
 ...Found Node Orcus:  "Welcome"<br>
 ...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 ...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
@@ -41,8 +41,8 @@ Done.
 
 Loading personal environment for Marxos: <br>
 ...3,415 objects loaded from [[ObjectStorageSystem|OSS]].<br>
-...132x50x4 system environment.<br>
-...1600x1200x32 cyberspace environment.
+...132x50x4 console mode.<br>
+...1600x1200x32 GUI mode.<br>
 ...using 4-axiis hand exo-mouse<br>
 Done.
 
@@ -54,7 +54,7 @@ Loading news headlines since last login (4.2 days ago) from GlobalSingularitySou
 
 GlobalSingularitySourceInformation: "New update for kernel v4.2 <beta> available."<br>
 JupiterSystemTransmissions: "Incoming pool for 33 new arrivals from Earth looking good."<br>
-MARXOS> MSG Orcus I'm in.<br>
+MARXOS> MSG Orcus "I'm in."<br>
 MARXOS>
 
 ----END BOOT SEQUENCE MOCKUP
