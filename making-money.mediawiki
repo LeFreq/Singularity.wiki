@@ -1,0 +1,4 @@
+The Singularity project has two ways of making money for content-creators on its platform:
+
+# Object instantiation, whose rates are set by the object-creator and collected each time the object is run,
+# [[NetNews|News services]] -- people who subscribe to your channel with a volunteered amount set by each listener.
