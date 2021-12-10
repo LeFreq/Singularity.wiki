@@ -1,5 +1,9 @@
 Singularity has a news service to complement its object environment, called "Events".  Whereas objects form the body (or ''cells'') of the [[the Soup|meta-mind]], the news service forms its nervous system and act as neuro-transmitters.  Nodes/Users subscribe to topics organized in a hierarchy like the original Usenet.  The [[MSG]] command is used to send news, making an event.  Hierarchies are organized as per [[ontology of color|color ontology]] along 4 axiis.
 
+When users want to subscribe to a nodes news service, [[making money|they are asked]] how much money they'd like to give per month to stay subscribed.  Nodes can mark themselves as "free" if they want to avoid asking other users.
+
+Visualization:
+
 Glass Bead Game.  This is the whole.  This forks into two:
 
 * ACTIVE-INACTIVE. Topics with INACTIVE tag are dead, no longer considered true knowledge, or no longer in production.  Since this is a binary category, if the INACTIVE tag is not present, the node is considered ACTIVE.
@@ -14,8 +18,6 @@ These categories then fork into the four primary axiis (creating [[namespace]]s)
 Respectively:  where, who, how, and what.  What of Why? (topics not knowledge, but inquiry, like zen.  A: use a higher white, florescent, iridescent/simulated reflection), When? (categorize biography on a time axiis? for example. A:  fade to deeper black all historical nodes or polka-dot black with greater dark coverage with deeper history? OR maybe BROWN is really it's own axis representing death)
 
 The more trusted the node is in the [[meritocracy]], the "shinier" the message packet is in [[the Soup]].  (The extra white color can be used or extra dark...)
-
-When users want to subscribe to a nodes news service, they are asked how much money they'd like to give per month to stay subscribed.  Nodes can mark themselves as "free" if they want to avoid asking other users.
 ----
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 *Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
