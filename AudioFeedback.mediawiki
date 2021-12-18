@@ -1,4 +1,6 @@
-Singularity can utilize an unused dimension of the computing hardware:  audio.  Most OS uses limit to basic OS messages and audio playback, but we can do more.  We can design a ''language'' in audio that the use can learn to interpret.  This can replace text-based (or graphical) OS messages.
+Singularity can utilize an unused dimension of the computing hardware:  audio.  You want to have a conversation with your computer.  But you don't to imitate that you're talking to a human because it's not -- and you're not so desperate to make it so.  So, you use the computer to give you precise and concise audio feedback when you type things in as it responds to you and, boom, the net has a voice.
+
+Most OSs limit to basic OS messages and audio playback of prerecorded tones, but we can do more.  We can design a ''language'' in audio that the user can learn to interpret.  This can replace text-based (or graphical) OS messages and allows the user to relate to the computer without needing to be in front of it. 
 
 Much like a mechanical engineer can tell what's going on when a machine is running by the sound of it, this audio language can tell the sophisticated user how their application is doing things, instead of a generic "black box" that is mysterious to nearly everyone.
 
