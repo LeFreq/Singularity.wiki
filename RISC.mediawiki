@@ -1,9 +1,10 @@
 Reduced in
 
-* MOVE operation
+* MOVE operation (conditional?)
+* JUMP on condition
 * AND
 * OR
-* NOT
-* JUMP on condition
 * +1:  CALL function address
 * -1:  RETURN to address on call-stack.
+
+The NOT is a special, extra dimension of computation for efficiency.
