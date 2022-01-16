@@ -26,6 +26,8 @@ One might think that one could just set the merit level of the sender in order t
 Once a headline is received.  Each node/user can ask for the desired ''data level'' of information (or perhaps just the next level of engagement), from Headline to Abstract to Body to Complete (all messages).  This selects how much information you want about the topic.
 
 Users can cross-post one news group to another.  The cross-posted item gets tagged with the level (CHATTER, INFO, ALERT, PANIC) that it received in the former group.
+
+Just like Usenet, groups can have sub-groups.  If a user subscribed to comp, for example, they get everything in every subgroup (comp.programming, comp.hardware, etc.) at the level of engagement that they select (CHATTER, INFO, ALERT).
 ----
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 *Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
