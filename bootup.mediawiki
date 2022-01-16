@@ -60,9 +60,8 @@ GovermentData:
  1: "Error in dataset for the state of Hawaii" 
  2: "New dataset for demographic information related to trash generation."
 WomenInComputers:  "Alexa Chalmers reaches new peak code for hypercube processors."
-DataLevel: {"Headline" (160 characters limit), "Abstract" (10 sentence limit), "Body" (no limit), "Complete" (whole message log)}
 MARXOS> << NewsBump(GovernmentData(1))
-"
+MARXOS> << NewsReceive(ComputerHardware(Body))
 
 GlobalSingularitySourceInformation: "New update for kernel v4.2 <beta> available."<br>
 JupiterSystemTransmissions: "Incoming pool for 33 new arrivals from Earth looking good."<br>
