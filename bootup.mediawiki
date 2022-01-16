@@ -1,7 +1,7 @@
 OSv1.0.34 [beta]<br>
 20Mbytes of 64-bit main memory.<br>
 Loading core...  <br>
-...10,794bytes loaded to Hosaka 3606 MOTHER chip memory start address 0x00000000 0.<br>
+...10,794bytes loaded to Hosaka 3606 MOTHER chip memory start address 0x00000000.<br>
 
 Done.[BEEP]<br>
 
