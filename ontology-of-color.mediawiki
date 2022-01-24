@@ -13,7 +13,15 @@ From these, one can start to name and catalog all colors for whatever level of t
 A profile photo would be all the red, a little yellow, transparent on business, high local: dark red-orange.  A picture of an undeveloped mountain range (with no signage or markers) would be high green, high yellow, no business, slightly white.
 
 Colors form the root keyword as explained in [[data environment]].
-
+----
+D&D:
+* Red: STR
+* Orange: DEX
+* Yellow: CON
+* Green: WIS
+* Blue: INT (v5: CHR)
+* Purple: CHR (v3-5: INT)
+----
 XXXAll these topics form a data cloud with probably 20 dimensionsXXX
 Information science.
 
