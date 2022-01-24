@@ -26,14 +26,14 @@ XXXAll these topics form a data cloud with probably 20 dimensionsXXX
 Information science.
 
 3^4=81 different hard values (where values are at their extrema or neutral, with 2^0=Cultural, 2^1=Economic, 2^2=Educational, 2^3=Civic; - values are the left-most and cool colors/yin, while + or right-hand values are hot colors/yang):
-* 1, 0, 0, 0: Biographies, Henry D. Thoreaux
-* 0, 1, 0, 0: Products, Westminster clocks.
-* 0, 0, 1, 0: Wr, 
-* 0, 0, 0, 1:
-* -1, 0, 0, 0:  Spirit, Walden
-* 0, -1, 0, 0:  Manufacturing, clock-making
-* 0, 0, -1, 0:  Philosophy
-* 0, 0, 0, -1:
+* 1, 0, 0, 0: (Red) Biographies: Henry D. Thoreaux
+* 0, 1, 0, 0: (Orange) Products: Westminster Clocks.
+* 0, 0, 1, 0: (Yellow) Writing: Notes on the Yellow Warbler
+* 0, 0, 0, 1: (White) Global: no (known?) subject
+* -1, 0, 0, 0:  (Green) Spirit: Walden
+* 0, -1, 0, 0:  (Blue) Manufacturing: Clock-making
+* 0, 0, -1, 0:  (Purple) Design: Flight of the 
+* 0, 0, 0, -1: (Black) Precision: no (known?) subject
 * 0011:
 * 0100:
 * 0101:
