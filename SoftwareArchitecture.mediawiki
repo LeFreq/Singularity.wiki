@@ -2,6 +2,10 @@ Perfect software architecture requires mastery of [[epistemology]] -- the study 
 
 [[STUB]]Good architecture reduces the complexity and size of your code base, partly by simply moving oft-used functions to the Operating System.  Things like record-locking (keeping other processes or threads from accessing the same part of a storage device), network queuing, writing to a screen.
 
+XXX Good architecture starts with [[Synthesis|Encapsulation and labelling]].
+
+Good architecture mirrors the physical architecture of what you're trying to emulate in software.  For accounting software, it's the structures of the bookkeeper, but have they mastered their domain?  You have to ask if others do it like they do (is it standard?), etc.  So what is the physical architecture of an operating system:  the manager's job.  Most managers haven't mastered their problem domain, so how will an OS?  
+
 Taking a note from Shannon's [[information theory]] and Kolmogorov's [[algorithmic information theory]], we can quantify ''knowledge''.  After all, what the program represent is '''knowledge''':  mastery of the problem such that you can quantify every minute detail into a working program. We just have to get rid of the negative sign.  
 
 Much like the game of 20 questions reduces the time to find an answer out of millions of animals, it is a log function. The precise 20 questions out of all possible questions represents the wisdom that has been honed from, by, and into your programming architecture (not the engineering, mind you).  The formula (assuming a CPU with no function call logic) is:
