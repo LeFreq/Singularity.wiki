@@ -1,0 +1,1 @@
+Like any good p2p operating system, processing occurs across the peer network.  Certain nodes are seen as "objects" by other, super nodes and can increment their execution cycle by sending a bit of information to the lower node, starting  the process below on another peer.
