@@ -1,0 +1,1 @@
+Your '''mood''' is determined by your activity over a large or small period of time.  It is a [[color schema|color]].  The system can propagate messages based on your mood to nodes which are closest in color.
