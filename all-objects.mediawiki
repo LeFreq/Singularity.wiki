@@ -6,9 +6,9 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * '''class''':  [[standard objects]], mentioned in the [[GOOP]], needing to bring data in and out, using or processing it in some cognitively-complete, simple fashion.  These are represented as spheres.
 * '''container''':  [[container objects]], adding indexing, containment, and possibly others.  These are spheres with sub-objects within them.
 * '''number''':  [[numeric objects]], which have standard math operators and comparisons.
-* '''self''':  (the [[Rule of Four|+1]]) [[self objects]] (thanks Python!), which can inspect other objects and access their data.  These might be octahedrons.
+* '''inspection''':  (the [[Rule of Four|+1]]) [[inspection objects]] (thanks Python!), which can inspect other objects and access their data.  These might be octahedrons.
 *'''hardware''':  (the -1) [[hardware objects|hardware]] "objects".  These are just named components that can be queried ("?", or HARDDISK(GETID).), read or written to.  Cannot be cloned or run.
-* if the network ever becomes "self-aware", there may be a sixth type of object: [[Neuron]] which will autorun a predetimined set of codes.....
+* if the network ever becomes "self-aware", there may be a sixth type of object: [[self objects]] which will autorun a predetimined set of codes.....
 
 The first class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  
 
