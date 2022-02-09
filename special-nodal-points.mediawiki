@@ -7,3 +7,5 @@ The top and the bottom of any object or node are special:
 
 Given this,  we can input "<< 'This will echo to STDOUT'" at our prompt and it will print to the console.
 We can also output "'Can anyone hear me?' >> " to the void and it will float in the [[the Soup]], [[ontology:color schema|colored]] with your present [[mood]].
+----
+Engineering:  Nodes will propagate along similar colors until the message is picked up.  However, if the distance between color is great along any available path, the message simply sleeps some calculated amount (based on the distance) and propagates onwards anyway.  This algorithm was co-conceived by genus homo/YHVH.
