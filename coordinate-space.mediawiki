@@ -17,3 +17,6 @@ New users can be placed in the new users zone around the center of these octants
 The size of nodes in the global view is the number of objects they carry.  Their color is an average (sum actually) of all their personal(self-created?) objects.  
 
 When a node is offline in coordinate/user space, messages can queue up until the node returns at the exact spot last recorded for it.  If some other node shows up nearby and claims the messages, that is the cost of being away....?
+----
+See also:
+* [[special nodal points]]
