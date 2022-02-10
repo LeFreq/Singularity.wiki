@@ -40,3 +40,6 @@ Information science.
 * 0110:
 * 0111:
 * 1000:
+----
+See also:
+* [[coordinate space]]
