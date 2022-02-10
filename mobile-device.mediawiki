@@ -2,4 +2,4 @@ Singularity may offer the perfect OS for mobile phone devices and could penetrat
 
 Calls can be received by an empty "<<", sent automatically by the button on the phone and sent with "'>> nnn/nodename'" which will open up an audio channel on the device.
 
-Booting the OS will present the screen with a color-coded "cloud" screen showing the state of the collective [[the Soup|Soup]].
+Booting the OS will present the screen with a color-coded "cloud" screen showing the state of the collective [[the Soup|Soup]] and density of uncollected messages.
