@@ -1,0 +1,1 @@
+The '''World Map''' is just [[coordinate space]], but from a differing relationship.  It is a picture of all the nodes in the [[peer-2-peer]] network, color-coded with mood, but positioned in their own reference position (based on their stored objects or message history?).  This way, the "geography" remains consistent and people can learn the subtleties of the shifts that occur.
