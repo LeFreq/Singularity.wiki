@@ -1,6 +1,6 @@
 Different color should signify different things.  Colors should be separated meaningfully.  The brain processes color instantly without the need for cognition and interpretation of symbols from a language.  That's a powerful tool.  We'll be advancing information and library science so that the whole of humanity can benefit. The standard RYB axiis provides [[coordinate space|3 dimensions]] of order...
 
-OS color schema, or knowledge hierarchy is a passive color ontology made for people browsing, based on complementary colors on 4 dimensions (XXXthese lines need swapped L-R so that cool colors are negative and hot colors are +):
+OS color schema, or knowledge hierarchy is a passive color ontology made for people browsing, based on complementary colors on [[coordinate space|4 dimensions]] (XXXthese lines need swapped L-R so that cool colors are negative and hot colors are +):
 * Personal/Soul (Cultural axis), who you are:  red - green:  personal/now vs. transcendent/future 
 * Business/Body (Economic axis), what you do:  orange - blue:  product/form vs. method/function 
 * Knowledge/Mind (Educational axis), what you think:  yellow - purple:  data/concrete vs. theory/abstract
