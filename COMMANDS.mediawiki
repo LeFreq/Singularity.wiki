@@ -27,6 +27,11 @@ There are only 10+2 commands to the OS:
 **TEST (who can test your objects)), and 
 **DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
 
+
+Object commands (clone, test, get state, in <, and out >) that are run without arguments operate on the system as an object.  So, "?" would return the state of the user's node (GPS coordinates, newscolor, nodecolor, name, ...?).  "!" would test all objects running.  < sends messages or objects into [[the Cloud]] and.
+
+"> 'test'" returns string object cannot receive SYSTEM.
+
 What should these commands return?  
 *'''RUN''': nothing but a write to a log with the success value (if debug is true).  
 *'''EDIT''':  An object with the new code. 
