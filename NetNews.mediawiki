@@ -44,4 +44,4 @@ Just like Usenet, groups can have sub-groups.  If a user subscribed to comp, for
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 * MSGS sent inward << are put in [[the Soup]] without your nodename.  These messages wait some calculated time, dependent on the color-proximity of your peers.
 *Node names could be considered the leaves of a invisible hierarchy or ontology of Person axis.  Person.IndoEuropean.MarkRosenblitt or Person.Aryan.Female.Sjilka or Person.Unspecified.SingularityUsers.Marxos)
-* INACTIVE nodes when re-activated create a news headline from Singularity.(?)
+* INACTIVE nodes when re-activated create a news headline from Singularity from near peers.  Similarly with objects, if it is re-used/instantiated by some node.(?)
