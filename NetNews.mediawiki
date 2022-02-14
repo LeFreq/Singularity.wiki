@@ -37,6 +37,8 @@ Once a headline is received.  Each node/user can ask for the desired '''data lev
 
 This selects how much information you receive about the topic/headline.  It may be better to have a 2-word title, before needing a headline, so it can fit on one line of the display.  Or something like 1-word, 2, 4, 8, 16 words.  Or 10 characters, 10 words, 10 sentences, 10 paragraphs, 10 chapters.  Something to challenge the writing public to conform to that isn't arbitrary but well-thought.
 
+A key point, is that a user cannot sop up the bandwidth by posting or requesting huge video (for example) news items.   They will have to navigate to the node in [[the Cloud]] and allow the interconnection points handle it.  In other words, one can only post text to [[the Cloud]] -- snippets of knowledge, not full-motion videos.
+
 Users can cross-post one news group to another.  The cross-posted item gets tagged with the level (CHATTER, INFO, ALERT, PANIC) that it received in the former group, but placed in a lower-level of the new group (unless it is a super-group where it should probably stay the same).
 
 Just like Usenet, groups can have sub-groups.  If a user subscribed to comp, for example, they get everything in every subgroup (comp.programming, comp.hardware, etc.) at the level of engagement that they select (CHATTER, INFO, ALERT).
