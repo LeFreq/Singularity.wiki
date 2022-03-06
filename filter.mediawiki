@@ -1,0 +1,4 @@
+To ease re-use, data in can be ''filtered'' in some interesting way before heading to the object for transformation.
+----
+See also:
+*[[decorator]]s
