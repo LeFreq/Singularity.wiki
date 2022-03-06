@@ -20,3 +20,6 @@ The first class type has a run command, the hardware type either sits and waits 
 * list in/out, MapObject, returning a same-length list, transformed by the MapObject at each element.
 
 All objects take simpler types than the object themselves.
+----
+See also:
+* [[filter]]s and [[decorator]]s
