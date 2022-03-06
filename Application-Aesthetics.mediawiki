@@ -47,7 +47,7 @@ Mathematics uses domains, dimensionality, and number layout or concepts like "cl
 
 ''The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own -- the computer is perfect (or should be).''
 
-It's all data.  The app is processing kilobytes or more of data.  Your app is sending data to the user as a gateway from user to computer and vice versa, so make that data have meaning.  Like the perfectly chosen word, without wasting the user`s or the computer`s time.
+It's all data.  The app is processing kilobytes or more of data.  Your app is sending data to the user as a gateway from user to computer and vice versa, so make that data have meaning.  Like the perfectly chosen word, without wasting the user`s or the computer`s time.  A thousand bits is enough to address every piece of data in the universe.  So why do you think you need so much??  Because you haven't mastered your universe.  That's it.
 
 [[Minimize Processing]] is an aesthetic, so that you aren't using complex graphics for communicating BUSY states (rotating wheels), but each object can be given a pixel or character cell that shows entry into its object code.  This allows the user to adapt their behavior to the app, to some degree
 
@@ -55,6 +55,6 @@ It's all data.  The app is processing kilobytes or more of data.  Your app is se
 
 ===Misc===
 
-Unspoken in Zen Code, is the hidden aesthetic of '''uniformity''':  your application is being consistent as possible so the user doesn't have to decode idiosyncrasies.  To this end, applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.  So, for example, that you can send a file to your app using the >> operator.  It will also respond to getstate requests from the outer OS.  While many OSs suggest conformity to a menu bar and other items.  This OS reduces it to the bare minimal data needed for the application to run and applies it ''fractally''.  
+Unspoken in Zen Code, is the hidden aesthetic of '''uniformity''':  your application is being consistent as possible so the user doesn't have to decode idiosyncrasies.  But think of uniformity in the way Nature makes all the leaves green, not like the military. To this end, applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.  So, for example, that you can send a file to your app using the >> operator.  It will also respond to getstate requests from the outer OS.  While many OSs suggest conformity to a menu bar and other items.  This OS reduces it to the bare minimal data needed for the application to run and applies it ''fractally''.  
 
 When one has ingested this bit of wisdom, one has mastered the OS.
