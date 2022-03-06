@@ -1,5 +1,7 @@
 On [[Zen Code]], there are 8 points, in 4 crucibles, which encode all of the aesthetics of the computer and the programming enterprise.  This page is going to try to apply them to the application, just like code.  Everyone's code can be [[Purgatory|beautiful]].  You don't need more than 80 bits of data for your app.  Your code will have more than 80 bits, but that's for the inefficiencies of human readers.  Try it and see.
 
+Your objects will be composed of many other objects, each doing some interesting thing.  But every object is an application, which means it must take in some data and output some data, transforming it in some interesting way.  The data in and out can act as a filter in some cases, like a Python decorator.
+
 === LogicNinja ===  
 
 ''Computers have no questions, so your application shouldn't ask them either.  Presumably, as programmer of the application, you know what you're doing, so why ask questions?  Just tell them.''
