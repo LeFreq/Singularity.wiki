@@ -45,7 +45,7 @@ Mathematics uses domains, dimensionality, and number layout or concepts like "cl
 
 === AikidoGate ===
 
-''The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own.''
+''The OS is designed to be useable with legacy systems with 1Mb of memory and 1Mhz CPU.  The true master doesn't bend the computer to his will, but blends the will of the computer with her own -- the computer is perfect (or should be).''
 
 It's all data.  The app is processing kilobytes or more of data.  Your app is sending data to the user as a gateway from user to computer and vice versa, so make that data have meaning.  Like the perfectly chosen word, without wasting the user`s or the computer`s time.
 
