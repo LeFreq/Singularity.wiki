@@ -1,4 +1,6 @@
 To ease re-use, data in can be ''filtered'' in some interesting way before heading to the object(s) for transformation.  A filter could potentially pre-sort a bunch of objects, for example, and send different inputs to different objects.
+
+Filters are generally for cleaning inputs to form a uniform data stream for input to objects, whereas [[decotator]]s are for making data usable by humans.
 ----
 See also:
 *[[decorator]]s
