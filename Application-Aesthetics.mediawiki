@@ -1,4 +1,4 @@
-On [[Zen Code]], there are 8 points, in 4 crucibles, which encode all of the aesthetics of the computer and the programming enterprise.  This page is going to try to apply them to the application, just like code.  Everyone's code can be [[Purgatory|beautiful]].
+On [[Zen Code]], there are 8 points, in 4 crucibles, which encode all of the aesthetics of the computer and the programming enterprise.  This page is going to try to apply them to the application, just like code.  Everyone's code can be [[Purgatory|beautiful]].  You don't need more than 80 bits of data for your app.  Your code will have more than 80 bits, but that's for the inefficiencies of human readers.  Try it and see.
 
 === LogicNinja ===  
 
