@@ -1,4 +1,4 @@
-To make things nicer for other objects or the user, output may be ''decorated'' so that it is understandable to the programmer.
+To make things nicer for other objects or the user, output may be ''decorated'' so that it is understandable to the programmer.  They may also be used on the output of an object for [[newscasting]].
 -----
 See also:
 *[[filter]]s
