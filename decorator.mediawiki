@@ -1,4 +1,6 @@
 To make things nicer for other objects or the user, output may be ''decorated'' so that it is understandable to the programmer.  They may also be used on the output of an object for [[newscasting]].
+
+While filters are for objects, decorators are for people.
 -----
 See also:
 *[[filter]]s
