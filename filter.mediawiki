@@ -1,4 +1,4 @@
-To ease re-use, data in can be ''filtered'' in some interesting way before heading to the object for transformation.
+To ease re-use, data in can be ''filtered'' in some interesting way before heading to the object(s) for transformation.  A filter could potentially pre-sort a bunch of objects, for example, and send different inputs to different objects.
 ----
 See also:
 *[[decorator]]s
