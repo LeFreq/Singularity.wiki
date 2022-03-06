@@ -1,0 +1,4 @@
+To make things nicer for other objects or the user, output may be ''decorated'' so that it is understandable to the programmer.
+-----
+See also:
+*[[filter]]s
