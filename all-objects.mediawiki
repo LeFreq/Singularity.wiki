@@ -19,7 +19,9 @@ The first class type has a run command, the hardware type either sits and waits 
 * list in/out, taking a list of homogeneous (simpler) types.
 * list in/out, MapObject, returning a same-length list, transformed by the MapObject at each element.
 
-All objects take simpler types than the object themselves.
+All objects take simpler types than the object themselves.   This means, that there is a type of polymophism in the object model which is normally shunned as it usually confuses the meaning of the program. 
+
+Iterator object do not exist.  Instead the whole OS and object-model distinguish between two (three) dimensions of message-passing:  ??a container being passed into an object is considered another dimension of message passing as now there is a potentially endless? string of data being passed??.
 ----
 See also:
 * [[filter]]s and [[decorator]]s
