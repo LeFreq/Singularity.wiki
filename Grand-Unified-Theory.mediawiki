@@ -1,4 +1,4 @@
-In the '''grand, unified theory''' of objects, objects are composed of lessor objects until they get to the function or hardware edge, which act as a base case.
+In the '''grand, unified theory''' of objects, objects are composed of lessor objects until they get to the function or hardware edge, which act as a base cases.
 
 Each object, since it can now be part of another object must exhibit a new type of polymorophism, where it acts as the subfunctions in the [[GOOP]] of in, out, getstate, and clone.
 
