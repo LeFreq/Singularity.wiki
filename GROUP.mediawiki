@@ -4,7 +4,7 @@ Usage:
 
 '''GROUP''' name [(node1, node2, ...)]
 
-Establishes a named group on your System populated by the optional node list.  If the group is an ObjectIf the node-list is omitted, then Singularity will output the list for the group-name if found, otherwise returns an appropriate message.
+Establishes a named group on your System populated by the optional node list.  If the node-list is omitted, then Singularity will output the list for the group-name if found, otherwise returns an appropriate message.  Objects can be created this way.  Owned methods would be sub-objects until you get to functions as a base case.
 
 Groups can be [[MSG]]d to.  Owners of a group can? set behavior of incoming messages (moderation, for example)?
 
