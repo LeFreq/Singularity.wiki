@@ -4,4 +4,4 @@ Each object, since it can now be part of another object must exhibit a new type 
 
 Each object and subobject, then, can also act as a transmitter or receiver of MSGages from the [[NetNews|newscasting]] model.
 
-So, in this GUT, recursivity and constructivty go hand and hand, two different directions in a scale-free universe of data.
+So, in this GUT, ''recursivity'' and ''constructivity'' go hand and hand, two different directions in a scale-free universe of data.  This constructivity lends itself to the DNA model of biology.  Starting with base case, you can build upwards into form, rather than drill downwards into analysis.
