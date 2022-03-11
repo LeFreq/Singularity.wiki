@@ -7,7 +7,7 @@ Definitions:
 Applications can be written with very high-level concepts. 
 
 Commands:
-There are only 10+2 commands to the OS:  
+There are only 10 commands to the OS:  
 *[[Commands:EDIT]](&):  Change on object's code
 *[[Commands:RUN]](type at commandline):  Run an object
 *[[TEST]](!):  Test the doctests within an object
