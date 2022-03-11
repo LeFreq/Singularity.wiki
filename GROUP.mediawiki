@@ -8,7 +8,7 @@ Establishes a named group on your System populated by the optional node list.  I
 
 Groups can be [[MSG]]d to.  Owners of a group can? set behavior of incoming messages (moderation, for example)?
 
-XXXWork out if this is a fractal of object creation (composed of subobjects, as either methods or children from inheritance).
+XXXWork out if this is a fractal of object creation (composed of subobjects, as either methods or children from inheritance).  If it is, then owners of a group can set behavior also sets security issues for the object.
 ----
 See also:
 * [[Names]] PeopleOntology.Groupname
