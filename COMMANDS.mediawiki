@@ -12,7 +12,7 @@ There are only 10+2 commands to the OS:
 *[[Commands:RUN]](type at commandline):  Run an object
 *[[TEST]](!):  Test the doctests within an object
 *[[HELP]](?):  Print the help contents of an object
-*[[DIR]]($):  Show the objects within a [[namespace]]
+*[[DIR]]($):  Show the objects within a [[namespace]]/GROUP
 *[[CLONE]](%):  Clone an object, can be shallow or deep
 *[[MSG]](@):  Send a message to another node
 *[[GROUP]]("()"): Define a group
