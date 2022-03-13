@@ -35,7 +35,7 @@ Once a headline is received.  Each node/user can ask for the desired '''data lev
 #Body to (complete story, up to 1000 paragraphs (?))
 #Complete (all messages).  
 
-This selects how much information you receive about the topic/headline.  It may be better to have a 2-word title, before needing a headline, so it can fit on one line of the display.  Or something like 1-word, 2, 4, 8, 16 words.  Or 10 characters, 10 words, 10 sentences, 10 paragraphs, 10 chapters.  Something to challenge the writing public to conform to that isn't arbitrary but well-thought.
+This selects how much information you receive about the topic/headline.  It may be better to have a 2-word title, before needing a headline, so it can fit on one line of the display.  Or something like 1-word, 2, 4, 8, 16 words.  Or 10 characters, 10 words, 10 sentences, 10 paragraphs, 10 chapters = 1 field, 10 fields, 100 fields=glassbeadgame.  Something to challenge the writing public to conform to that isn't arbitrary but well-thought.
 
 A key point, is that a user cannot sop up the bandwidth by posting or requesting huge video (for example) news items.   They will have to navigate to the node in [[the Cloud]] and allow the interconnection points handle it.  In other words, one can only post text to [[the Cloud]] -- snippets of knowledge, not full-motion videos.
 
