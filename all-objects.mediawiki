@@ -6,7 +6,7 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * '''class''':  [[standard objects]], mentioned in the [[GOOP]], needing to bring data in and out, using or processing it in some cognitively-complete, simple fashion.  These are represented as spheres.
 * '''container''':  [[container objects]], adding indexing, containment, and possibly others.  These are spheres with sub-objects within them.
 * '''number''':  [[numeric objects]], which have standard math operators and comparisons.
-* '''inspection''':  (the [[Rule of Four|+1]]) [[inspection objects]] (thanks Python!), which can inspect other objects and access their data.  These might be octahedrons.
+* '''inspection''':  (the [[Rule of Four|+1]]) [[inspection objects]] (thanks Python!), which can inspect other objects and access their data.  These might be octahedrons in the [[coordinate space|visual model]].
 *'''hardware''':  (the -1) [[hardware objects|hardware]] "objects".  These are just named components that can be queried ("?", or HARDDISK(GETID).), read or written to.  Cannot be cloned or run.
 * if the network ever becomes "self-aware", there may be a sixth type of object: [[self objects]] which will autorun a predetimined set of codes.....
 
@@ -22,6 +22,8 @@ The first class type has a run command, the hardware type either sits and waits 
 All objects take simpler types than the object themselves.   This means, that there is a type of polymophism in the object model which is normally shunned as it usually confuses the meaning of the program. 
 
 Iterator object do not exist.  Instead the whole OS and object-model distinguish between two (three) dimensions of message-passing:  ??a container being passed into an object is considered another dimension of message passing as now there is a potentially endless? string of data being passed??.
+
+Inspection objects might help see what nodes on the network are misbehaving, for example, in the distributed visualization of the network.
 ----
 See also:
 * [[filter]]s and [[decorator]]s
