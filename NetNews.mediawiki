@@ -42,6 +42,8 @@ A key point, is that a user cannot sop up the bandwidth by posting or requesting
 Users can cross-post one news group to another.  The cross-posted item gets tagged with the level (CHATTER, INFO, ALERT, PANIC) that it received in the former group, but placed in a lower-level of the new group (unless it is a super-group where it should probably stay the same).
 
 Just like Usenet, groups can have sub-groups.  If a user subscribed to comp, for example, they get everything in every subgroup (comp.programming, comp.hardware, etc.) at the level of engagement that they select (CHATTER, INFO, ALERT).
+
+NOTA BENE:  To prevent the distortion of the (physical) economic marketplace, one must restrict data about market prices from being communicated between nodes to messages between single users. 
 ----
 *MSGs without a destination node name are message from your nodename itself and push to all nodes/users subscribed to your node-name.
 * MSGS sent inward << are put in [[the Soup]] without your nodename.  These messages wait some calculated time, dependent on the color-proximity of your peers.
