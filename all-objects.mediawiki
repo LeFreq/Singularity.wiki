@@ -23,7 +23,7 @@ All objects take simpler types than the object themselves.   This means, that th
 
 Iterator object do not exist.  Instead the whole OS and object-model distinguish between two (three) dimensions of message-passing:  ??a container being passed into an object is considered another dimension of message passing as now there is a potentially endless? string of data being passed??.
 
-Inspection objects might help see what nodes on the network are misbehaving, for example, in the distributed visualization of the network.
+Inspection objects might help see what nodes on the network are misbehaving, for example, in the distributed visualization of the network and other items that maintain the integrity of the collective whole ([[purgatory]], [[deep space storage network|distributive file system]].
 ----
 See also:
 * [[filter]]s and [[decorator]]s
