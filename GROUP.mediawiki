@@ -19,5 +19,5 @@ Relat3d pages:
 See also:
 * [[Names]] PeopleOntology.Groupname
 * [[LINK]] -- GROUP is related to LINK, vertical vs horizontal connectedness.
-* Group is related to
+* [[COMMANDS]]
 
