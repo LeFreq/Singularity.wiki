@@ -3,7 +3,7 @@ Basic "objects" are quasi objects that take no data, but just are there to re-pr
 Base objects are connected to other objects by a [[LINK]]s!!.  Basic objects have a color or distinct/unique symbol.  
 
 Base objects:
-* ? expose contents:  show state by outputting any held variable(s).
+* ? REVEAL contents:  show state by outputting any held variable(s).
 * % make group
 * >> output the intput (echo)
 * << RUN the object.  If there's no code to run, output NULL.
