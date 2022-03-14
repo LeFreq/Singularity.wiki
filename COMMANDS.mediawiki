@@ -30,7 +30,9 @@ There are only 10 commands to the OS:
 
 XXX RRETHINK into [[Rule of Four|four quadrants]]:  Scanning/search command (dir), edit/understand XXX, creating/setting (set), .   I.e.  an empty object gets created, THEN edit separate.... (too soon)?
 
-So all commands can be reduced to GROUP (form a membrane), LINK (form a link/edge/connection between nodes), RUN (have data flow through the said [[fractal graph|graph]], SHUTDOWN (shutdown a running neuron or the machine itself).  MSG would be DATA {RUNning} through the graph.
+So all commands can be reduced to GROUP (form a membrane), LINK (form a link/edge/connection between nodes), RUN (have data flow through the said [[fractal graph|graph]], SHUTDOWN (shutdown a running neuron or the machine itself:  a kill cell command).  These can all be related to the four basic methods of hte [[standard objects]].  RUN would send DATAMSG would be DATA {RUNning} through the graph.  
+
+COMMANDS must work with DATA.  So DATA becomes the first element, LINKING/GROUPing perhaps the next, 
 XXX
 
 
