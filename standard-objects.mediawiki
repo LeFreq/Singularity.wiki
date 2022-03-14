@@ -2,9 +2,9 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 
 * run (name on command line),  running an object must create output for the >> method to have a purpose
 * clone-object %, 
-* receive >>, 
-* send <<, 
-* query-object ?, 
+* receive >>, base case:  echo input
+* send <<, base case:  output attribute, otherwise NULL
+* query-object ?, base-case:  TRUE if running, otherwise FALSE
 * ??whoami outputs a response when the object is used in an expression (str in python).
 
 A way to address parents or super classes aboveXXXNEVER NEEDEDXXX?.
