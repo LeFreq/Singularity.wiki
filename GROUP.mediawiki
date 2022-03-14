@@ -15,4 +15,5 @@ XXXWork out if this is a fractal of object creation (composed of subobjects, as 
 ----
 See also:
 * [[Names]] PeopleOntology.Groupname
+* [[LINK]] -- GROUP is related to LINK, vertical vs horizontal connectedness.
 
