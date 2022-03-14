@@ -1,8 +1,14 @@
 Basic "objects" are quasi objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition).  These can be called ''literals'', a "string", number, or even a file.  When a basic object is RUN, it outputs its basic type:  number, float-point number, name (string), 3-element structure (really three basic objects floating freely), a 5-node graph.  The basic object called a graph can be connected to other graph basic objects by linking them.   Once an object changes, the linkded nodes "feel" it.
 
-Base objects are connected to other objects by a [[LINK]]s!!.
+Base objects are connected to other objects by a [[LINK]]s!!.  Basic objects have a color or distinct/unique symbol.  
 
-NEWBASE(BASE1 BASE2 ... OP) will create a new base object NEWBASE that is the combination of BASE values after applying the OP operation on them. 
+Base objects:
+* ? expose contents:  show state by outputting any held variable(s).
+* % make group
+* >> output the intput (echo)
+* << RUN the object.  If there's no code to run, output NULL.
+
+XXXNEWBASE(BASE1 BASE2 ... OP) will create a new base object NEWBASE that is the combination of BASE values after applying the OP operation on them. 
 OPS:
 * arithmetic operators (+, -, *, /)
 * database operators (row
@@ -13,7 +19,7 @@ Base types:
 * string-ons, building bigger types like sentences, paragraphs, chapters, and books.
 * numbers
 * file
-
+XXX
 POSTALADDRESS(NAME, HOUSESTRING(First) STRING(Address) 
 STRING(LastName) OR STRING("Smith")
 A set of characters with double-quotes is considered a STRING base object.
