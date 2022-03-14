@@ -2,9 +2,9 @@ SYSTEM COMMAND
 
 Usage:
 
-'''GROUP''' name [(node1, node2, ...)]
+'''GROUP''' name [(node1, node2, ...)] | [{innode, outnode, clonenode, getstatenode}]
 
-Establishes a named group on your System populated by the optional node list.  If the node-list is omitted, then Singularity will output the list for the group-name if found, otherwise returns an appropriate message.  Objects can be created this way.  Owned methods would be sub-objects until you get to functions as a base case.
+Establishes a named group on your System populated by the optional node list.  If the node-list is omitted, then Singularity will output the list for the group-name if found, otherwise returns an appropriate message.  Objects can be created with the second style, giving the subobjects for the four methods in the [[standard object]].  Owned methods would be sub-objects until you get to functions as a base case.
 
 Groups can be [[MSG]]d to.  Owners of a group can? set behavior of incoming messages (moderation, for example)?
 
