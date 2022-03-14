@@ -1,0 +1,7 @@
+System Command
+
+USAGE
+
+EDIT Node1 -> DIR(Node1) <PROMPT>(wait commant), user must indicate ''layer'' of object list to access.  If unnamed, then a number is given.
+
+
