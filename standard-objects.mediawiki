@@ -1,7 +1,7 @@
 Users should be spared programmer idiosyncrasies as much as possible.  Every '''standard object''' in the ecosystem conforms to a [[API|uniform syntax]] for data passing.  This is superior to learning custom APIs for every object.  Just as there are only 26 letters to handle the entire corpus of English text, ''there are only ~5 functions needed to handle [[Rule of Four|every object need]]''.
 
 * run (name on command line),  running an object must create output for the >> method to have a purpose
-* clone-object %, 
+* clone-object %, base-case:  group(group __NAME__)
 * receive >>, base case:  echo input
 * send <<, base case:  output attribute, otherwise NULL
 * query-object ?, base-case:  TRUE if running, otherwise FALSE
