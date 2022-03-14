@@ -6,8 +6,8 @@ Basic objects are the minimal set of objects or semantics which allow the [[Epis
 Base objects are connected to other objects by a [[LINK]]s!!.  Basic objects have a color or distinct/unique symbol.  
 
 Base objects:
-* ? REVEAL contents:  show state by outputting any held variable(s).
-* % make group
+* ? Reveal DATA:  show state by outputting any held variable(s).
+* % make GROUP
 * >> output the intput (echo) LINK
 * << RUN the object.  If there's no code to run, output NULL.
 
