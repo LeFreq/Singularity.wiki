@@ -5,8 +5,10 @@ Base objects are connected to other objects by a [[LINK]]s!!.  Basic objects hav
 Base objects:
 * ? REVEAL contents:  show state by outputting any held variable(s).
 * % make group
-* >> output the intput (echo)
+* >> output the intput (echo) LINK
 * << RUN the object.  If there's no code to run, output NULL.
+
+It's possible that expressions on the command line (and elsewhere?) need parsed with a hierarchy defined so that data1 >> Object << data2 can be done.  ([list1], [list2]) >> Object.
 
 XXXNEWBASE(BASE1 BASE2 ... OP) will create a new base object NEWBASE that is the combination of BASE values after applying the OP operation on them. 
 OPS:
