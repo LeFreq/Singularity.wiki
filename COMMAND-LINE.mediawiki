@@ -1,0 +1,12 @@
+The command line has a prompt:
+
+>>
+
+This represents the output operation of the [[standard object]].
+
+One types [[COMMANDS]] -- but ultimately these should be objects...
+
+
+----
+See also:
+* [[COMMANDS]] obsolete?
