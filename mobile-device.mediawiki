@@ -5,3 +5,9 @@ Calls can be received by an empty "<<", sent automatically by the button on the 
 Booting the OS will present the screen with a color-coded "cloud" screen showing the state of the collective [[the Soup|Soup]] and density of uncollected messages.
 
 Intermixed or separate from that is the [[World Map]] -- the global state of nodes in [[coordinate space]], color-coded and positioned appropriately.  Users can zoom around or rotate this map to get a view of the world's state.  Flashing nodes indicate activity and users will be able to see what's happening.
+
+Preliminary voice commands:
+* CALL (person in set of contacts)
+* SCHEDULE (event or NEW event) changes existing event or
+* QUERY (TIME, ?)
+* SET (parameters of the system, NOCALLS, etc.)
