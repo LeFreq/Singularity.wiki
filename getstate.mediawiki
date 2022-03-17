@@ -2,6 +2,8 @@
 
 The simplest object is composed of functions for all of its four methods.  A function has no color.
 
-Untyped, binary data is the two extremes of color:  white and black.  But all data should have a type (categorized) and this means a [[color schema| color]].  Numbers and text by themselves are not a sufficient categorization for identification and color.  They are analogous to space and time in physics:   to general to be categorized.  So beyond the standard [[type theory|types]], a datum gets classified further with origin data, date of creation, giving it a concrete location in space and time.  This is then ready for categorization.
+----
+See also:
+* [[data]]
 
-Theory:  There are two ways to handle this "violation" of object privacy.  Tax the inquirier and give a small micropayment to the object's owner (not creator) or obfuscate it with color data, rather than actual data by the OS.
+Theory:  There are two ways to handle this "violation" of object privacy.  Tax the inquirier and give a small micropayment to the object's Owner (not creator) or obfuscate it with color data, rather than actual data by the OS, perhaps asking permission from the Owner.
