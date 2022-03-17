@@ -1,0 +1,3 @@
+Data gets [[ontology|categorized]], but functions and objects get '''names'''.  This is a huge partition in the space of dealing with data and the complexities of using it.
+
+A
