@@ -2,6 +2,8 @@ Outside the controlled environment of every node is the background.  This is cal
 
 Since nodes are encoded with a [[ontology of color|color]], one can simply emit a message or object into the void, whereby it floats in the void (with some velocity if processing allows for it).  Other nodes with a Want or Curious setting that is [[node proximity|close by]] can get a notice from the system about it ("SYSTEM:  Node with payload X, intensity Y, message Z").
 
+If one enters a domain of a defined geographic area (or network wiki or other defined network domain), they are part of a node automatically.  This node has it`s own soup, much like cells have a "soup" of their own.  That means that I can send a message and state the level of publication that I want.  I might enter Powell's cafe, within the Portland node, within the county node, within the nation node, etc.  I can say MSG "Anyone want to chat?" and it will assume the smallest geographics group of which you're a member.  But you can say MSG "Anyone want to chat?" >> >> and it will go out to 3 levels upwards in scope.  If you getstate on a message object, it will reveal the color and these can be filtered if you dont' want to be botherd by wide-broadcast messages.
+
 Anyone want X (the stronger the feeling the more "intensity" it has, a weighted variable that can be scaled down per user-trust)
 Anyone have X?
 What is this?
