@@ -25,7 +25,7 @@ Iterator object do not exist.  Instead the whole OS and object-model distinguish
 
 Inspection objects might help see what nodes on the network are misbehaving, for example, in the distributed visualization of the network and other items that maintain the integrity of the collective whole ([[purgatory]], [[deep space storage network|distributive file system]]).
 
-When objects are '''deleted''', their content spills out into [[the Soup]], where it`s data can be reclaimed by other objects.
+When objects are '''deleted''', their content spills out into [[the Soup]], where it`s data (perhaps a table or database) can be reclaimed by other objects or the operating system itself.  Biologically, there is a clean up crew which harvests spill data, but in order to duplicate this behavior of cell in the OS, it would take anotehr level of order that links all data ''between'' objects into a single graph.
 ----
 See also:
 * [[filter]]s and [[decorator]]s
