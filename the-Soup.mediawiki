@@ -1,4 +1,4 @@
-Outside the controlled environment of every node is the background.  This is called "the Soup".  I'll try to keep this distinct from the actual order of nodes in [[coordinate space]] ("the Cloud", imagine the cloud as the formation of "droplets" which are the objects/nodes, but the Soup is just snippets of code and [[NetNews|messages]]).
+Outside the controlled environment of every node is the background.  This is called "the Soup".  This is the highest-level common area for the network and data ecosystem.  I'll try to keep this distinct from the actual order of nodes in [[coordinate space]] ("the Cloud", imagine the cloud as the formation of "droplets" which are the objects/nodes, but the Soup is just snippets of code and [[NetNews|messages]]).
 
 Since nodes are encoded with a [[ontology of color|color]], one can simply emit a message or object into the void, whereby it floats in the void (with some velocity if processing allows for it).  Other nodes with a Want or Curious setting that is [[node proximity|close by]] can get a notice from the system about it ("SYSTEM:  Node with payload X, intensity Y, message Z").
 
