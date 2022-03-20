@@ -8,7 +8,7 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 * __whoami__ outputs the NAME of the object is used in an expression or queried.   This may incur a small cost.
 * a exception/__msg__ receiver method that is never called or referred to directly, but decides what to do if a msg is received.
 
-A way to address parents or super classes aboveXXXNEVER NEEDEDXXX?.
+A way to address parents or super classes above.  If another User has a connection to a subobject in a super object, they can send a whoami request (MSG "whoami" ??? will output the __NAME__ of the object.  Would this be within the command environment?  That is, is the command-line environment inside subobjects that are inside the super-object, data ecosystem?  YES.  The command line could be a writeaccible DNA/code access to the cell.  Then if someone says "1/" or "RUN" it runs the code in your cell inside [[the Soup]]...)
 
 Data I/O to the right with the << operator sends it XXXNO, sentences are read in ONE directionXXX in abstraction, towards parent objects and users themselves. 
 
