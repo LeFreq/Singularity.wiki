@@ -1,4 +1,7 @@
-Basic "objects" are quasi objects that take no data, but just are there to re-present data, perhaps calculating a simple function (like addition). 
+Basic "objects" are quasi objects store take no data, but just are there to re-present data. (??calculating a simple function (like addition)?). 
+
+The OS queues messages to an object can queue messages that come in from using the object [[name]].  These messages are then automatically sent to the in<< function for processing when the object is not busy(?).  Data that is generated then get sent out the out>> function.
+
 
 Basic objects are the minimal set of objects or semantics which allow the [[EpistemicsOfData]].  A dictionary is like the first GROUP + DATA 
  These can be called ''literals'', a "string", number, or even a file.  When a basic object is RUN, it outputs its basic type:  number, float-point number, name (string), 3-element structure (really three basic objects floating freely), a 5-node graph.  The basic object called a graph can be connected to other graph basic objects by linking them.   Once an object changes, the linkded nodes "feel" it.
