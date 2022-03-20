@@ -5,6 +5,7 @@ Definitions:
 *node:  A machine running SingularityOS.
 *group:  A group of nodes with a name.
 *list:  A comma-separated sequence of names within a pair of ([] or {})?
+* administrator:  A User who has access to a nodes SET list.
 
 Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it's contents will be emitted to the screen, perhaps [[decorator]]ed by a funciton.
 
