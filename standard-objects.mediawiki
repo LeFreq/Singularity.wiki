@@ -5,7 +5,8 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 * receive >>, base case:  echo input
 * send <<, base case:  output attribute, otherwise NULL
 * query-object ?, base-case:  TRUE if running, otherwise FALSE
-* ??whoami outputs a response when the object is used in an expression (str in python).
+* __whoami__ outputs the NAME of the object is used in an expression or queried.   This may incur a small cost.
+* a exception/__msg__ receiver method that is never called or referred to directly, but decides what to do if a msg is received.
 
 A way to address parents or super classes aboveXXXNEVER NEEDEDXXX?.
 
