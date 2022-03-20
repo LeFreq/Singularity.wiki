@@ -1,6 +1,6 @@
 The MSG command allows sending messages to other nodes, including objects, in the cyberspace.
 
-MSG [node-name] ["''Message''"]
+MSG [node-name] ["''Message''"] [>>] [>>] [>>]
 
 Node-name can be a peer on the network or a [[GROUP]] that you've set up or to which you've been subscribed.
 
@@ -11,3 +11,5 @@ MSG without a message do a ping to see if node is presently online.  Once the no
 NSG without either parameter will output the number of messages sent since bootup.
 
 If, in the event of sending a message with double-quotes, you can repeat the double-quotes at the beginning and end for the message.
+
+MSGs can go directly to the node named, or be queued upwards with the ">>" symbols.  The more >> symbols the more significant it should be, as it is going to larger arenas/domains/supernodes.
