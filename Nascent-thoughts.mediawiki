@@ -1,0 +1,5 @@
+*MSGs to methods that are objects?
+*OUTPUT that is sent beyond >> 
+* default MSG output destination when no node is specified (most immediate soup domain? or outermost domain?)  To start, use the latter to create a friendly, social environment...
+* super msgs:  MSG ^^ "This message should go to the superobject."  You should only be able to go up one level.
+* When one enters a node in the cyberspace view, one can then view the code of the object, relationship of the objects within it, query state, and run.  One cannot receive or output.  clone?
