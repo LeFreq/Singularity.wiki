@@ -19,7 +19,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[CLONE]](%):  Clone an object, can be shallow or deep
 *[[MSG]](@):  Send a message to another node
 *[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
-*[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical.
+*[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
 *[[SHUTDOWN]]:  control computer hardware
 *[[SET]] (#):  Set a meta_variable, related to above.  This should be done prior to entering the command prompt, and done at [[boot-sequence mock-up|BOOT]] time.  These then can't be changed by any node on the network and lies out side [[the Cloud]].
 **NAME: set node name
