@@ -1,3 +1,5 @@
+The system commands form an "assembly language" of an object ecosystem.  They apply from very small objects to the whole object environment, which can be seen as the inside of your NODE, which is inside various levels of physical/geographic networks, which is inside the universal "system" object.
+
 Definitions:
 
 *node:  A machine running SingularityOS.
