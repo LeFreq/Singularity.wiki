@@ -1,3 +1,5 @@
 Biologically, RUN takes a graph of linked nodes and send a unit (as desired and available) of colored light through the graph.  This transforms the light.  It can be transformed into scent, and vice versa, similar to binary words (ASCII) into "text" and vice vera.  Scents forms [[the Soup]] view of [[the Cloud]] (which is form + flow).  
 
+When this code is NAMED, it forms a file or object.
+
 So when object contents spill out, they are seen by the composter side of organism as scent.  Scent, then, presumably is a more primordial form of order and is connected to the goddess/female, rather than god/male side.
