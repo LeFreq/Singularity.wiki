@@ -2,8 +2,8 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 
 * run (name on command line),  running an object must create output for the >> method to have a purpose
 * clone-object %, base-case:  group(group __NAME__) until it bottoms out at the nameless group and outputs a BEEP or ".".
-* receive >>, base case:  echo input
-* send <<, base case:  output attribute, otherwise NULL
+* receive >>, base case:  echo input (hidden and not exposed to the programmer outside the object)
+* send <<, base case:  output attribute, otherwise NULL (hidden as above)
 * query-object ?, base-case:  TRUE if running, otherwise FALSE
 * __whoami__ outputs the NAME of the object is used in an expression or queried.   This may incur a small cost.
 * a exception/__msg__ receiver method that is never called or referred to directly, but decides what to do if a msg is received.
@@ -15,6 +15,8 @@ Data I/O to the right with the << operator sends it XXXNO, sentences are read in
 All objects are subservient to super classes and are not allowed to pester their parents.  Further, there is no data manipulation of internal variables or states, except by the object itself; i.e. '''all data is PRIVATE'''.  
 
 Each object should have a piece of canonical data (object NAME) returned from the object when it is used in an expression, like a variable. This should be affiliated with the object`s SWEAR contract.  It could be the cursor position of a database object or properties of a window object, etc.  (Python users:  This is their REPR data, which differentiates itself from the STR data which might be output with the run method.)
+
+Question:  Let's say i'm in a standard, minimal object whose methods are all simple functions.  What are my commands? send, receive, edit/transform (change->clone), msg upwards, msg laterally, discard (send to [[the Soup]])(needed?)
 
 # All objects should contain '''metadata''' to store: point_of_origin (an Internet address to get new versions), version, PayPal_ID, allocation_card (percentage list of how revenue is distributed to all contributers). 
 # ???'''Object initialization''' can take any serial data stream (like reading a file), and whip it into the construct the data was designed for (a video, for example):  VideoMP4("\marshalled\media\myvideo.mp4") will load and initialize the object.  That construct can then be interacted with through the special five methods.  >> might allow you to add frames to the video, for example (frameData >> myvideoobject), or maybe the object is a player and will queue up the item.  '''Metaclasses''' take any other ''type'' and spit out another ''class''.???  This was to make use of optimizations available at object creation, but may be irrelevant.
