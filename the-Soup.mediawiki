@@ -17,6 +17,8 @@ One can set a four-dimensional tensor (for the four [[color shema|color axiis]] 
 * Curious:90% (need X)
 * Waste:  pops the outer shell/membrane (removes ownership/payment data) and puts the code to the void, where it floats freely.
 
+Do note, that there exist sub-domains in the Soup, which are merely the insides of other nodes.
+
 Consider organizing things like the Pangaia World Game:
 * Tasks/Quests
 * Offers/Bounties
