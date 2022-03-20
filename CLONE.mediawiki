@@ -1,0 +1,5 @@
+CLONE [node]
+
+If you're not the owner of the node, this command clones the inheritance tree of the node.  Otherwise, you also get the code within the objects.
+
+If given without an node, will clone your machine to whosever listening.
