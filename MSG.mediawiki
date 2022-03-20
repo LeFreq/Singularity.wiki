@@ -1,6 +1,6 @@
 The MSG command allows sending messages to other nodes, including objects, in the cyberspace.
 
-MSG [node-name | "!^"] ["''Message''"] [>>] [>>] [>>]
+MSG  XXparsedwrong, see editXX [node-name | "^!"] ["''Message''"] [>>] [>>] [>>]
 
 Node-name can be a peer on the network, an object in an application, or a [[GROUP]] that you've set up or to which you've been subscribed.  They cannot go to functions.
 
