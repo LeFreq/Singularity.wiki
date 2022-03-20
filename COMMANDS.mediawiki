@@ -10,7 +10,7 @@ Commands:
 There are only 10 commands to the OS:  
 *[[Commands:EDIT]](&):  Change on object's code
 *[[Commands:RUN]](type at commandline):  Run an object
-*XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVEXXX
+*XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVE to inspection objectXXX
 *[[HELP]](?):  Print the help contents of an object
 *[[DIR]]($):  Show the objects within a [[namespace]]/GROUP
 *[[CLONE]](%):  Clone an object, can be shallow or deep
