@@ -1,5 +1,7 @@
-CLONE [node]
+CLONE [node] overwrite | rename | drop (any duplicate names)
 
-If you're not the owner of the node, this command clones the inheritance tree of the node.  Otherwise, you also get the code within the objects.
+If you're not the owner of the node, this command clones the inheritance graph of the node.  Otherwise, you also get the code within the objects.  It is a graph, because there's no need to copy an object twice, so the leaves, which may all be simple [[basic objects]], ... If an object is named the same as an object on your own machine/node, then it is dropped by default (rather than overwriting your own.  These objects were dupblicately named: { Object234 ,  Object6}
 
+Inheritance graphs bottom out at simple primitive types, which are generally common on every system.
+ 
 If given without an node, will clone your machine to whosever listening.
