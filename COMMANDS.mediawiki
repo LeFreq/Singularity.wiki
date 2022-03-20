@@ -6,7 +6,7 @@ Definitions:
 *group:  A group of nodes with a name.
 *list:  A comma-separated sequence of names within a pair of ([] or {})?
 
-Applications can be written with very high-level concepts. 
+Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it's contents will be emitted to the screen, perhaps [[decorator]]ed by a funciton.
 
 Commands:
 There are only 10 commands to the OS:  
