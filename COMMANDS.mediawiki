@@ -11,7 +11,7 @@ Applications can be written with very high-level concepts. Since the >> prompt a
 
 Commands:
 There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine):  
-*[[Commands:EDIT]](&):  Change on object's code
+*[[Commands:EDIT]](&):  Change on object's code (XXX this shoudl be done by entering the node in cyberspace and then just printing/showing the contents.  Each time you enter a node, another ">" sign appears at the prompt to let you know how deep youve gone into the system.  To go back out a level, enter a "<")
 *[[Commands:RUN]](type at commandline):  Run an object
 *XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVE to inspection objectXXX
 *[[HELP]](?):  Print the help contents of an object
@@ -21,8 +21,9 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
 *[[SHUTDOWN]]:  control computer hardware
+*[[PUBLISH]]:  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
 *[[SET]] (#):  Set a meta_variable, related to above.  This should be done prior to entering the command prompt, and done at [[boot-sequence mock-up|BOOT]] time.  These then can't be changed by any node on the network and lies out side [[the Cloud]].
-**NAME: set node name
+**NAME????: set node name
 **HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), 
 **DIR (who can list the objects on your machine), 
 **CLONE (what to do if someone wants to clone your objects, like add GROUP),  
@@ -31,6 +32,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 
 
 XXXQ:  How to express a vote for a node?  This perhaps is all done ''inside'' the node by the [[meritocracy]].  Publishing things posts things ''inside'' the surface of the node.XXX
+:
 XXX RRETHINK into [[Rule of Four|four quadrants]]:  Scanning/search command (dir), edit/understand XXX, creating/setting (set), .   I.e.  an empty object gets created, THEN edit separate.... (too soon)?
 
 So all commands can be reduced to GROUP (form a membrane), LINK (form a link/edge/connection between nodes), RUN (have data flow through the said [[fractal graph|graph]], SHUTDOWN (shutdown a running neuron or the machine itself:  a kill cell command).  These can all be related to the four basic methods of hte [[standard objects]].  RUN would send DATAMSG would be DATA {RUNning} through the graph.  
