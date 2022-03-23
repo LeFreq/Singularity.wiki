@@ -30,7 +30,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 **DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
 
 
-
+XXXQ:  How to express a vote for a node?  This perhaps is all done ''inside'' the node by the [[meritocracy]].  Publishing things posts things ''inside'' the surface of the node.XXX
 XXX RRETHINK into [[Rule of Four|four quadrants]]:  Scanning/search command (dir), edit/understand XXX, creating/setting (set), .   I.e.  an empty object gets created, THEN edit separate.... (too soon)?
 
 So all commands can be reduced to GROUP (form a membrane), LINK (form a link/edge/connection between nodes), RUN (have data flow through the said [[fractal graph|graph]], SHUTDOWN (shutdown a running neuron or the machine itself:  a kill cell command).  These can all be related to the four basic methods of hte [[standard objects]].  RUN would send DATAMSG would be DATA {RUNning} through the graph.  
