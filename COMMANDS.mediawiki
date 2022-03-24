@@ -22,7 +22,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[MSG]](@):  Send a message to another node
 *[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
-*[[STOP]]:  stop a running Node or present computer hardware
+*[[SHUTDOWN]]:  stop a running Node or present computer hardware
 *[[PUBLISH]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
 *[[READ]](!):  Look at a published item inside the node.
 * [[INVERT]](1/):  changes to graphic mode to show the contents of the node in a graphical form.  
