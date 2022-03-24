@@ -1,0 +1,11 @@
+System blah
+
+Usage:
+
+Stop 
+
+STOP on your own outer node will shutdown the operating system (and possibly your computer?).
+
+STOP on an Object will halt the present object`s code...
+
+STOP on another's node will send a PANIC [[MSG|message]] to the object's owner.  This is to request the owner's help and initiate a dialog...? 
