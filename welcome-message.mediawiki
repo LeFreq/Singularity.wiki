@@ -1,0 +1,1 @@
+The '''welcome message''' is the [[PUBLISH]]ed message for a given node that is given for anyone who enters the node.
