@@ -9,3 +9,6 @@ SHUTDOWN on your own outer node will shutdown the operating system (and possibly
 SHUTDOWN on an Object will halt the present object`s code...
 
 SHUTODNW on another's node will send a PANIC [[MSG|message]] to the object's owner.  This is to request the owner's help and initiate a dialog...? 
+----
+See also:
+* [[COMMANDS]]
