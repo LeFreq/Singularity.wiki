@@ -23,7 +23,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[LIST]]/DIR($ or *):  Show the objects within a (or the present) [[namespace]]/GROUP
 *[[CLONE]](%):  Clone an object, can be shallow or deep
 *[[MSG]](@):  Send a message to another node
-*[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
+*[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional, with a + or - valence (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
 *[[PUBLISH]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
 *[[READ]](!):  Look at a published item inside the node.
