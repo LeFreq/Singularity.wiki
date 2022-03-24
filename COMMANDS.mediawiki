@@ -9,11 +9,13 @@ Definitions:
 *list:  A comma-separated(or space?) sequence of names within a pair of ([] or {})?
 * administrator:  A User who has access to a nodes SET list.
 
-Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it's contents will be emitted to the screen, perhaps [[decorator]]ed by a funciton.
+Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it`s contents will be emitted to the screen, perhaps [[decorator]]ed by a function.
+
+Modes:  user mode and programmer mode.
 
 Commands:
 There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine):  
-*[[Commands:EDIT]](&):  Change on object's code (XXX this shoudl be done by entering the node in cyberspace and then just "LIST <" the contents.  Each time you enter a node, another ">" sign appears at the prompt to let you know how deep youve gone into the system.  To go back out a level, enter a "<")
+*[[ENTER]](>):  Enter a node, perhaps to change on object's code.
 *[[Commands:RUN]](type at commandline):  Run an object
 *XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVE to inspection objectXXX
 *[[HELP]](?):  Print the help contents of an object
