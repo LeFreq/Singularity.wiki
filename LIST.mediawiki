@@ -1,9 +1,11 @@
 System command
 
-LIST [name]
+LIST [name] [ [<] | [>] ]
 
 LIST without a name, will list all the subnodes (or program code) for the present NODE.  XXXWould this show the command list if done from the outer command prompt?  Also perhaps CLONE is the wrong word and DIR should be .
 
+LIST > will print the "Table of Contents" for the inside of the node, while LIST < will show the code operating in the present node.
+----
 See also:
-*[[DIR]]
-*[[READ]]
+*[[DIR]] DEFUNCT
+*[[READ]] DEFUCNT?
