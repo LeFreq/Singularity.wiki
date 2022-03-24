@@ -1,4 +1,6 @@
-The system commands form an "assembly language" of an object ecosystem.  They apply from very small objects to the whole object environment, which can be seen as the inside of your NODE, which is inside various levels of physical/geographic networks, which is inside the universal "system" object.
+The system commands form an "assembly language" of an object ecosystem.  They apply from very small objects to the whole object environment, which can be seen as the inside of your NODE, which is inside various levels of physical/geographic networks, which is inside the universal [[SYSTEM]] object.
+
+System commands are simply sub-obects inside the highest-level [[system]] node.
 
 Definitions:
 
