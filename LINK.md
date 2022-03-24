@@ -12,3 +12,7 @@ Once a link is made, out messages/data goes to them.
 
 Without any names, LINK is the same as DIR?, which
 
+----
+See also:
+* [[COMMANDS]]
+
