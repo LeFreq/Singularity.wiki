@@ -1,0 +1,4 @@
+'''Reputation''' is the cumulative sum of all of your posts that have received a [[VOTE]] up or down.  
+
+----
+If you use some of this reputation to vote things "way up" or "way down", you do not lose reputation, but a separate variable of your [[CREDIT]].
