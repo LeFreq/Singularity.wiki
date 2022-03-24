@@ -10,4 +10,4 @@ The ability to publish more, requires a [[reputation]] value.  1 point of reputa
 
 Without a message, the current [[welcome message]] will be printed.
 
-PUBLISH just puts the data or msg to the perimeter.  The INVERT command must be used to further organized this data and name/categorize the data.
+PUBLISH just puts the data or msg to the perimeter (to it`s own special "namespace" of sorts).  The INVERT command must be used to further organize this data and name/categorize it.
