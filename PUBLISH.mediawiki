@@ -1,0 +1,11 @@
+System command
+
+Usage:
+
+PUBLISH "msg" [inverted coordinate space 3-vector]
+
+This command puts information on the inside of your node, when other people visit it.  When they enter the node, they will get the nodes "welcome message".
+
+The ability to publish more, requires a [[reputation]] value.  1 point of reputation per letter.
+
+Without a message, the current [[welcome message]] will be printed.
