@@ -1,0 +1,8 @@
+[[Netnews]] command
+
+Usage:
+
+READ [[octant]] [?]
+
+Without a option, the READ command will print the nodes [[welcome message]].  Giving a question mark, it will do a "whoami" in the present namespace and print the name of the node that you're in.
+
