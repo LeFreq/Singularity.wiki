@@ -16,7 +16,7 @@ Modes:  user mode and programmer mode.
 Commands:
 There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine):  
 *[[ENTER]](>):  Enter a node, perhaps to change on object's code.
-*[[EXIT]] (or [[SHUTDOWN]]?):  leave a node.  Will shutdown present computer hardware if you leave your own node.
+*[[EXIT]](<) (or [[SHUTDOWN]]?):  leave a node.  Will shutdown present computer hardware if you leave your own node.
 *[[Commands:RUN]](type at commandline):  Run an object
 *XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVE to inspection objectXXX
 *[[HELP]](?):  Print the help contents of an object
