@@ -4,4 +4,6 @@ LIST [name]
 
 LIST without a name, will list all the subnodes (or program code) for the present NODE.  XXXWould this show the command list if done from the outer command prompt?  Also perhaps CLONE is the wrong word and DIR should be .
 
-DIR
+See also:
+*[[DIR]]
+*[[READ]]
