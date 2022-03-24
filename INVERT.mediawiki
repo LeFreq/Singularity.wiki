@@ -5,3 +5,5 @@ Usage:
 INVERT
 
 Changes screen mode to a special graphical mode showing the DATA of the present node.  Upon exit, this is re-inverted back to it's original state, with all content as they were (verbatim).  Only the node OWNER can write to the DATA therein  (unless?)
+
+Special key:  1/
