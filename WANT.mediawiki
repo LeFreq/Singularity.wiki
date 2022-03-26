@@ -1,0 +1,7 @@
+A WANT language, where key words (perhaps the category [[ontology]]) can be placed in relationship to express the exact thing or some approximation to it.  
+
+For example, perhaps someone wants an audio application made where they can manipulate waveforms.  So they express their desire in a WANT language.  Unnamed vertex allows the categories to associate and connect with one another, without losing meaning nor create undesired "noise".  
+
+These words are associated with a [[color schema|color]] which allow the WANT to be tagged in [[the meta-mind]].
+
+list {audio, waveform, synthesis, digital manipulation}
