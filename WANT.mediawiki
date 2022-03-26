@@ -4,4 +4,4 @@ For example, perhaps someone wants an audio application made where they can mani
 
 These words are associated with a [[color schema|color]] which allow the WANT to be tagged in [[the meta-mind]].
 
-list {audio, waveform, synthesis, digital manipulation}
+list {audio, waveform, synthesis, digital manipulation}, each of these then could be decomposed into the analog of sensory and motor movements, until there's a decent-enough specification for someone to produce the application for you.
