@@ -25,7 +25,8 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[MSG]](@ or ' or "test" >> Node):  Send a message to another node
 *[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional, with a + or - valence (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
-* [[WANT]] (+): Define a desired node (described in a special language, like [[categories]]), put up a bounty, and wait.
+*? [[WANT]] (+): Define a desired node (described in a special language, like [[categories]]), put up a bounty, and wait.
+*![[PURGE]] (!): Move an errant node to [[Purgatory]].
 *[[PUBLISH]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
 *[[READ]](!):  Look at a published item inside the node.
 * [[INVERT]](1/):  changes to graphic mode to show the contents of the node in a graphical form.  
@@ -37,7 +38,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 **XXXTEST (who can test your objects)), XXX and 
 **DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
 
-
+These commands might be better grouped in groups of 4, with 4+4 primary commands, from which 4+4 secondary commands are made (like BREAK to remove a membrane).
 XXXQ:  How to express a vote for a node?  This perhaps is all done ''inside'' the node by the [[meritocracy]].  Publishing things posts things ''inside'' the surface of the node.XXX
 :
 XXX RRETHINK into [[Rule of Four|four quadrants]]:  Scanning/search command (dir), edit/understand XXX, creating/setting (set), .   I.e.  an empty object gets created, THEN edit separate.... (too soon)?
