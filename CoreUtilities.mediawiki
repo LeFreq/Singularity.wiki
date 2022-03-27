@@ -1,6 +1,6 @@
 Since this project realized the dreams of OOP, objects get re-used across many applications.  This means that commonly-used objects can stay resident in memory (like shared memory system), or even in cache.  Bigger components and apps fork in directions from common core objects, but even many of these will get re-used (like a HTML renderer, for example).
 
-So what are some core objects that would get re-used?  A String object which implores inputs to be binary in range of 1 byte, and swears to output IBM ASCII codes, for example.  A TextFile object which implores bytes and swears a EOF at the end.  Running this object would print the contents to STDOUT.  textfile >> Printer would print the input file.
+So what are some core objects that would get re-used?  A String object which implores inputs to be binary in range of 1 byte, and promises to output IBM ASCII codes, for example.  A TextFile object which implores bytes and promises a EOF at the end.  Running this object would print the contents to STDOUT.  textfile >> Printer would print the input file.
 
 //NewObject = (OldObject1,OldObject2), (1,2,2,1)
 
