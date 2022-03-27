@@ -2,4 +2,4 @@ Categories are elements of an [[ontology]].  They are named vertices in [[the So
 
 Colors shift as they seek out and ''gravitate'' towards matching semantic [[graphs]], when a match is made, it "pops" up towards the user who made the graph. 
 
-"SYSTEM:  WANT:ProgrammingJob match found.".  Within biology, this would create a bond, pairing the two near each other in _(Answer:physical) space?  This can't happen in our world.
+"SYSTEM:  WANT:ProgrammingJob match found.".  Within biology, this would create a bond, pairing the two near each other in physical space, pairing it within the cell which created the request.  This can't happen in our world.
