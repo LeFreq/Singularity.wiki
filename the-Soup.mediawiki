@@ -5,3 +5,5 @@ Unaddrssed messages (MSG "Is anyone else bored?" >>) go to this SOUP.  People go
 There is no graph that can't be expressed in 3 dimensions.
 
 People who are looking for work, can list their skills in a [[WANT]] language and post the [[graph]] of the skill set they wish exercied to the soup, where it will float in this free-space.
+
+NOTE:  THIS MAY NOT BE A DESIRED FEATURE AND MAKE AN IMBALANCE WITH THE ATTENTION ON THE PHYSICAL WORLD.
