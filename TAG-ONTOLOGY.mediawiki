@@ -1,1 +1,9 @@
 Consider a '''tag ontology''' that is organized along 4 dimensions:  philosophy, news/history/current events, imagination,  
+
+A perfect tag ontooogy wouod likely have 4 starting trunks and separate into 4 branches, perhaps 5
+
+A practical tag [[ontology]] should only need 10 categories per level and perhaps 5 levels.  That 10^5 or 100,000 tags.  If a tag is translated into another language, it's considered the same tag.  Each tag gets a color in the [[color schema]] which is composed of a 4-vector, or 4 dimensional number (like (personal, object, teaching, local)).
+
+Tags should be hyphenated so that they can be referenced as authority when used inside the internet (or other media) and outside the operating system.  5 levels of heading, going from most abstract to most concrete.  The implied highest-level heading is omitted, as it is common to all subjects:  INFORMATION
+
+example heading:  Intel-Assembly-programming.
