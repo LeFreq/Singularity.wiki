@@ -1,4 +1,4 @@
-A given view into the [[CYBERSPACE|visual model]] is defined by four parameters which can be understood as forming the four sides your [[coordinate space]].  These parameters set by [[TAG ONTOLOGY|tags]] and select the ''subspace'' in which to visualize.  Perhaps something like this:
+A given view into the [[CYBERSPACE|visual model]] is defined by four parameters which can be understood as forming the four sides your [[coordinate space]].  These parameters set by [[TAG ONTOLOGY|tags]] and select the [[the Cloud|subspace]] in which to visualize.  Perhaps something like this:
 * '''top''' (TAG):  alphabetic A to Z.
 * '''left''' (REAL):  fiction vs. non-fiction
 * '''right''' (GRANULARITY/FOCUS):  broad vs. Fine.
