@@ -1,6 +1,17 @@
-Master Foo, what is the Unix-Nature?
+A student climbs the steps to the holy machine room and finds Master Foo at the terminal.  "Master, what is the Unix-Nature?"
 
-Master:  It is the distillation of the complex into the simple.
+Master, still typing at the keyboard, asks:  "What is a Tree's Nature?"
+
+The student looks puzzled, but answers:  "To grow, to reproduce, to form a home for birds and animals..."
+
+Master:  "Those are the outcome of the tree-nature.  The Tree's nature is to turn energy, the immaterial, into solid matter."
+
+Student:  "Master, What does this have to do with the Unix-Nature?"
+
+Master:  "The Unix-Nature is turn data into knowledge."
+
+
+ "It is the distillation of the complex into the simple and transformation of the simple into the complex in an endless cycle of wisdom."
 
 Please, master, what is so simple about unix.  Each command has it's own little language to learn.
 
