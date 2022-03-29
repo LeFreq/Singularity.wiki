@@ -8,5 +8,6 @@ Several influences get some credit for this project:
 * Linus Torvalds and Alan Cox for Linux and Free operating systems
 * Ward Cunningham for the WikiWay
 * Kent Beck for Extreme Programming
+* Eric Raymond and Richard Stallman for their commitment to software freedom.
 * Many more...
 * Zen Buddhism and simple minimalism
