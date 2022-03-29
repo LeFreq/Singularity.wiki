@@ -1,6 +1,13 @@
-A student climbs the steps to the holy machine room and finds Master Foo at the terminal.  "Master, what is the Unix-Nature?"
+A student climbs the steps to the holy machine room and finds Master Foo at the terminal.  "Master, what is the Great Way?"
 
-Master, still typing at the keyboard, asks:  "What is a Tree's Nature?"
+
+THe master responded "The Great Way is the how the Ubdsiverse gets refelcted inside the machine."
+
+The student asks:  How can the machine reflect the universe?
+
+The universe is empty without form.  The machine without code is empty and dimensionless."
+
+
 
 The student looks puzzled, but answers:  "To grow, to reproduce, to form a home for birds and animals..."
 
