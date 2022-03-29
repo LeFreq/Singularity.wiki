@@ -1,11 +1,22 @@
-A student climbs the steps to the holy machine room and finds Master Foo at the terminal.  "Master, what is the Great Way?"
+A student climbs the steps to the sanctum of the machine room and finds Master Foo at the terminal.  "Master, what is the Great Way?"
 
 
-THe master responded "The Great Way is the how the Ubdsiverse gets refelcted inside the machine."
+The master responded "The Great Way is the how the Universe gets reflected inside the machine."
 
 The student asks:  How can the machine reflect the universe?
 
 The universe is empty without form.  The machine without code is empty and dimensionless."
+
+How does it turn from such formlessness into a useable machine?
+
+By the application of order and logic.
+
+Where does one start?
+
+It starts by the separation of the data bus from addressing.
+
+A/nd then what happens.
+
 
 
 
