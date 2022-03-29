@@ -1,3 +1,5 @@
+Objects are encapsulations of CODE + DATA.  If you don't have both, you don't have an object.
+
 "All objects" (from front page) is perhaps a bit of a misnomer.  The [[epistemology]] of the OS calls for 5 different, base object-types, each with their own, but related, API.  These may derive from a common base, offering services such as getID,
 
 The traditional "API" of objects is completely wrong.  If you want encapsulation, you don't have an API at all.  So Singularity and the [[GOOP]] standardize "API"s into +/- 5 object types.  Programmers can derive from these and specialize with their own API, but this is shunned, as the architecture builds wisdom and re-useability by ''constraining'' the freedom of objects.  Each type of object has a keyword and must conform to a minimal API.
