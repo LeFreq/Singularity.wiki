@@ -1,7 +1,13 @@
 A WANT language, where key words (perhaps the category [[ontology]]) can be placed in relationship to express the exact thing or some approximation to it.  
 
+THIS CONCEPT MAY NOT WORK FOR A REAL WORLD (BUT PERHAPS SIMULATED ONES, LIKE HEXONYX).
+
 For example, perhaps someone wants an audio application made where they can manipulate waveforms.  So they express their desire in a WANT language.  Unnamed vertex allows the categories to associate and connect with one another, without losing meaning nor create undesired "noise".  
 
 These words are associated with a [[color schema|color]] which allow the WANT to be tagged in [[the meta-mind]].
 
 list {audio, waveform, synthesis, digital manipulation}, each of these then could be decomposed into the analog of sensory and motor movements, until there's a decent-enough specification for someone to produce the application for you.
+
+WANTs from lower nodes can be LISTed by higher-level nodes.  This should be presented as a simple list that shows the categories that someone has connected for (simulated univese this would work.
+
+LOVE, BEAUTY, WISDOM, MALE/FEMALE,
