@@ -13,9 +13,9 @@ By the application of order and logic.
 
 Where does one start?
 
-It starts by the separation of the data bus from addressing.
+It starts by the separation of the data bus from addressing and the separation of memory from processing as Master Turing showed.
 
-A/nd then what happens.
+A/nd then what happens.  Then the processing of the Great Function must arise.
 
 
 
