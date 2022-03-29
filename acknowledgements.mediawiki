@@ -9,5 +9,6 @@ Several influences get some credit for this project:
 * Ward Cunningham for the WikiWay
 * Kent Beck for Extreme Programming
 * Eric Raymond and Richard Stallman for their commitment to software freedom.
+* all of the computer scientists who developed and perfected the design of the computer.
 * Many more...
-* Zen Buddhism and simple minimalism
+* Zen Buddhism, [[Zen koans for Unix]] and simple minimalism
