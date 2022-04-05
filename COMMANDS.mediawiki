@@ -90,3 +90,5 @@ MSG
 Message a individual node or a group established by the GROUP command.  Appears on node console as <FROM> "Message Text".
 
 MSG(EDIT(RUN(object)),TEST(object2)))  Is this syntax revelatory or interesting?
+----
+Three? special devices are named STDOUT, STDLOG.  XXXThis may not be wanted on a p2p os.xxx The latter simply receive all messages and appends them to the system [[logfile]].
