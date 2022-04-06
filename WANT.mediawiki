@@ -1,6 +1,6 @@
-A WANT language, where key words (perhaps the category [[ontology]]) can be placed in relationship to express the exact thing or some approximation to it.  
+A WANT language, where key words (perhaps the category [[ontology]]) can be placed in relationship to express the exact thing or some approximation to it.  Perhaps a dictionary of dicts:  {"Data": {"United States" : "Income indexed on State"}}  The first key word specifies a ''view''.  The rest, then, the primary and then secondary index terms for this key word.
 
-THIS CONCEPT MAY NOT WORK FOR A REAL WORLD (BUT PERHAPS SIMULATED ONES, LIKE HEXONYX).  WRONG.  You just need to NAME the item.  You can vote these named up or down (in [[the Soup]]) until the system settles for the perfect name on each itme.  Otherwise in [[coordinate space]], this works as a ''measure'' of need.
+One needs to NAME the item in the Soup or in the WANT language.  You can vote these names up or down (in [[the Soup]]) until the system settles for the perfect name on each itme.  Otherwise in [[coordinate space]], these counts (from one's personal reserve) act as a ''measure'' of need.
 
 For example, perhaps someone wants an audio application made where they can manipulate waveforms.  So they express their desire in a WANT language.  Unnamed vertex allows the categories to associate and connect with one another, without losing meaning nor create undesired "noise".  
 
