@@ -2,8 +2,8 @@ The '''meta-mind''' is an alternate 3-dimensional view of [[the Cloud]] (like a 
 
 Unaddrssed messages (MSG "Is anyone else bored?" >>) go to this SOUP.  People go to this space when they are looking for something to do, in contrast to when they have somethine sure, they've created, or to send a message of similar certainty.  They can earn income or find messages from others asking questions.
 
-There is no graph that can't be expressed in 3 dimensions.
+Conjecture:  There is no graph that can't be expressed in 3 dimensions.
 
-People who are looking for work, can list their skills in a [[WANT]] language and post the [[graph]] of the skill set they wish exercied to the soup, where it will float in this free-space.
+People who are looking for work, can list their skills in a [[WANT]] language and post the [[graph]]? or the [[name]]d node of the skill set they wish exercied to the soup, where it will float in this free-space, perhaps with a [[bounty]].  The color of this sphere will reflect the graph.  People could collectively start building what is desired and post an [[offer]] at which point they negotiate to an agreement or wait until another bounty comes around.
 
 NOTE:  THIS MAY NOT BE A DESIRED FEATURE AND MAKE AN IMBALANCE WITH THE ATTENTION ON THE PHYSICAL WORLD.
