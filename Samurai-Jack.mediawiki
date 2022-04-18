@@ -14,7 +14,7 @@ Indeed, his zen was so pure, he transformed a hardware fault into a simple softw
 <br>
 :Translation:  Sometimes you can *simulate* reality to solve a problem.
 
-While it is said that all programs have bugs, Samurai Jack coded a general, integral solver for calculus while meditating and it had 0 bugs in it.  No one needed to measure it.
+While it is said that all programs have bugs, Samurai Jack, while in a state of meditation imagined a general, integral solver for calculus, he promptly put it to code and it had 0 bugs in it.  No one needed to measure it.
 
 :Translation: Bug-free code is possible, but you have to be a master.
 
