@@ -13,3 +13,5 @@ NSG without either parameter will output the number of messages sent since bootu
 If, in the event of sending a message with double-quotes, you can repeat the double-quotes at the beginning and end for the message.
 
 MSGs can go directly to the node named, or be queued upwards with the ">>" symbols.  The more >> symbols the more significant it should be, as it is going to larger arenas/domains/supernodes.
+----
+Consider a low-level msg function that communicates between nodes, so that an object might subscribe to another object and catch exceptions (for example).
