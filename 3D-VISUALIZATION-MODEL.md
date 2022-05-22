@@ -31,6 +31,8 @@ Notes on the visualization:
 * When user-nodes send a MSG, the node flashes.  When an object-node ''receives'' a MSG, it flashes also.
 * the background of the nodes is called [[the Soup]].  It's color (ambient) is painted in relation to how many unclaimed messages are in the system, which others can clean up and flush if they wish.
 
+* The more pastel the color is, the more generalistic and uncategorized the composition of the node.  All knowledge in perfect order would create a pure white node, for example.  But this should not be the purpose of most books or objects.  So a good node should be well-defined color, not a mash of colors, staying in the neutral for most every dimension except one or two, where at least one of those shoudl maximize separation.
+   
 *Placement is determined by edge relationships between spheres, acting as vertices in the graph.
 *sphere shouldn't be labeled, per se -- let the user remember how to find things in the search space by it's visual signature relative to other objects.  Users can "mark" objects they like with their own color -- that's better than any label getting in the way.
 ----
