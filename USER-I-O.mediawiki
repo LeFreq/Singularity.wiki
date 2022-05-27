@@ -17,4 +17,6 @@ The computer doesn't ask questions.  It either gives answers or simply tells you
 ----
 [[Color schema]] on output can be based on meta knowledge stored in the object or system knowledge of objects and be used to color text on-screen.
 ----
+As this project is anticipated to bring in a 20,000year future, there are [[smartID]] cards that give identification for purposes of the State, allowing exchanging of contact info between two [[users]] (possibly through electrical touch), and some simple authorization fields that show the status of the user (driver certified up to 5000lbs, for example, active civil participant, ...)
+----
 Any particular user in a hierarchical system gets 4 +/- 1 windows.  This can be visualized as a cube with 6 faces.  On the bottom face, they get to see what the users below ''then'' are doing (or the system itself), while on the top face is your agenda for the day.  Four faces on the side give the user flexibility what they work on at any given time. Alt-> and Alt<- (Alt-#, 1-4) switch between screens on a text display.
