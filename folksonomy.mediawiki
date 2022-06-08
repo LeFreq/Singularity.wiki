@@ -1,3 +1,3 @@
-A '''folksonomy''' is an ''ad hoc'' categorization scheme to represent your [[ontology]].  
+A '''folksonomy''' is an ''ad hoc'' categorization scheme to represent your [[ontology]] or way of organizing things.  This generally takes the form of a '''tree''', like an outline for a paper does.  
 
 Appropedia project introduced the term(? check with Chris Waters) to name the types of categorizations wiki projects made to order the large amounts of contributions and data.
