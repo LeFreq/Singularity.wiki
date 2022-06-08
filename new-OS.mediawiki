@@ -2,7 +2,7 @@ Your new operating system will elevate your mind, not your system requirements.
 
 Instead of giant towers of some programmer`s idea of your software needs, ''you'' will be building and encoding your understanding of your application and your data.
 
-Instead of icons, buttons, widgets, and half-baked presentations, you will speaking your mind's native language:  visual processing, [[folksonomy|properly arranged in ''relationship'']].  
+Instead of icons, buttons, widgets, and half-baked presentations, you will speaking your mind's native language:  visual processing, [[folksonomy|properly arranged in meaningful ''relationships'']].  
 
 Your data, rather than be chained to the application which generated it, will be free in an ecosystem of data flows and object hierarchies which know how to make use of the data, down to the smallest unit of meaning.  So you can spin it into something completely different and through simple object inheritance and mashups, guide it into the ultimate achievement that data can bring:  '''wisdom''' (remember the promise of new "climaxes of understanding"?).
 
