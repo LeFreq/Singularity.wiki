@@ -4,7 +4,7 @@ You like data, but you like knowledge better, right?  You want to be ahead of th
 
 ===Enemies:===
 
-*'''Lack of domain-specific knowledge''':  without knowing the domain you, the mastery of your data will elude you.  Advice:  get a job in the field of study where you will be bombarded by the data.
+*'''ignorance of the domain''':  without knowing the domain you, the mastery of your data will elude you.  Advice:  get a job in the field of study where you will be bombarded by the data.
 *'''Impatience''':  A large amount of brain is coming together to unite domains of information into knowledge and wisdom.  It takes time for the brain to do this.  Rushing it creates errors and will waste your time.  Advice: search for a bird's eye view.
 
 ===Allies:===
@@ -12,7 +12,7 @@ You like data, but you like knowledge better, right?  You want to be ahead of th
 # '''Mastery of arithmetic''':  units analysis and simple arithmetic
 # '''Analytical programming and statistics''':  procedures vs. ordering your data
 # '''Visualization techniques''':  limits of number
-# '''Breadth of responsibility''':  high-level systems approach vs. data entry clerical work
+# '''Greater responsibility to access more data''':  high-level systems approach vs. data entry clerical work
 
 === Pathways===
 
