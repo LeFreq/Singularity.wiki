@@ -20,6 +20,8 @@ From these, one can start to name and catalog all colors for whatever level of t
 A profile photo would be all the red, a little yellow, transparent on business, high local: dark red-orange.  A picture of an undeveloped mountain range (with no signage or markers) would be high green, high yellow, no business, slightly white.
 
 Colors form the root keyword as explained in [[data environment]].
+
+Fictional data, btw, would be a "don't care" on the fourth axiis (local vs. global).
 ----
 D&D:
 * Red: STR
