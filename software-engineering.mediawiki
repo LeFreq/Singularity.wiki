@@ -4,7 +4,7 @@ A good coder treats his code like a Samurai treats his sword:  for perfect preci
 * The [[elegance]] of the coding enterprise spirals upwards endlessly.  Just as good writers in human language invent new, sophisticated words to express complex thoughts with better precision and brevity.  There is no upper-bound to how elegant one can specify a complex program.  
 * Any engineering challenge can be met with one of four solution-paths (macro/micro):
 *# Different [[HardwareArchitecture]]: better design that matches the problem domain.
-*# A layer of ''indirection'' (like pointers):  adding more dimensionality.
+*# A layer of ''indirection'' (like pointers) or ''encapsulation'':  adding or reducing dimensionality.
 *# Greater ''precision'':  going deeper into the code (like bit -level tweaking).
 *# Adding more processing power or memory, but see #1.
 * Any design that requires endless processing availability ''and'' memory is '''bad''' science, making bad choices that will effect the whole life-cycle of the product.  It's poor science, because the machine is doing the work, not the scientist.  Most such designs can be replaced by employing maxim option #2: better architecture.
