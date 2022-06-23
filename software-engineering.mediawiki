@@ -1,4 +1,4 @@
-A good coder treats his/her code like a Samurai treats his sword:  perfect precision and durability.  The ''reason'' to use such a tool is another path, but is related to understanding the problems of the world.  As is '''why''' to build it:  to master the machine.  This hones the Samurai him/herself.
+A good coder treats his/her code like a Samurai treats his sword:  for perfect precision and durability.  The ''reason'' to use such a tool is another path.  You could say it is related to understanding the problems of the world -- as is '''why''' to build it:  to master the machine.  This latter problem hones the Samurai him/herself.
 
 * One can always(?) trade '''processing''' time for '''memory''' and vice versa.  Need better processing performance?  Use more memory.  Need to use less memory?  Use more processing time.  
 * The [[elegance]] of code spirals upwards endlessly.  That is, there is no upper-bound to how elegant one can specify a complex program.  Just as good writers in human language invent new, sophisticated words to express complex thoughts with better precision and brevity.
