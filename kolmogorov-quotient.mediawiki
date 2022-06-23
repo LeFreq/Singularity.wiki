@@ -2,11 +2,11 @@ XXX This text is out of date -- it need to separate [[language theory]] with cod
 
 Quantifying language expressivity (or succinctness) or "Ending the Language Wars", is derived from work by Andre Kolmogorov who invented the field of [[Algorithmic Information Theory]].  The basic idea is that you can ''quantify'' the complexity of something by measuring how BIG a computer program you need to ''reproduce'' that complexity.
 
-Let's say you want to explore the notion of ''quantifying'' the amount of '''elegance''' a programming language provides. That is, the amount a high-level language is able to make the complex ''simpler'' via it`s language constructs.  Then, you can use Algorithmic Information Theory to measure this succinctness of your language:  how well it reduces the complexity of your code.
+Let's say you want to explore the notion of ''quantifying'' the amount of '''expressivity''' a programming language provides. That is, the amount a high-level language is able to make the complex problems ''simpler'' via it`s language constructs.  Then, you can use Algorithmic Information Theory to measure this expressivity.
 
-Note:  this is separate from the elegance of your own code.  But, elegant code is a combination of good architecture (breaking down the problem and conceptualizing it into meaningful chunks) and good engineering (breaking down the problem and engineering it towards the designs of your hardware).
+Note:  this is separate from the elegance of your own code.  See the page on [[elegance]] for that.
 
-We'll define this idea of "simplification" as a factor of '''text-wise reduction''' (fewer characters needed to express complex concepts (a sort of reversal of [[Algorithmic Information Theory]]) or in literature, the equivalent is the use of sophisticated words that say a lot in a few characters without increasing ambiguity of meaning) and another, less easy-to-quantify concept of '''maintainability'''. 
+We'll define this idea of "simplification" as a factor of '''text-wise reduction''' (fewer characters needed to express complex concepts (a sort of reversal of [[Algorithmic Information Theory]]) or, in literature, the equivalent is the use of sophisticated words that say a lot in a few characters without increasing ambiguity of meaning) and another, less easy-to-quantify concept of '''maintainability''' (note:  changeto architecture. 
 
 Fleshing out this latter concept, it is clear it has to do with how easily one can establish programmer consensus for the given task; i.e. how many programmers of the language would put it back the same way you've expressed it or otherwise agree on the best implementation of the problem.
 
