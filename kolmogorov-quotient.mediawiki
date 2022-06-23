@@ -1,6 +1,6 @@
 XXX This text is out of date -- it need to separate [[language theory]] with code [[elegance]].  See [[elegance]].  
 
-Quantifying language expressivity (or succinctness) or "Ending the Language Wars", based on work by Andre Kolmogorov who invented the field of [[Algorithmic Information Theory]].  The basic idea is that you can ''quantify'' the complexity of something by measuring how BIG a computer program you need to ''reproduce'' the complexity of it.
+Quantifying language expressivity (or succinctness) or "Ending the Language Wars", is derived from work by Andre Kolmogorov who invented the field of [[Algorithmic Information Theory]].  The basic idea is that you can ''quantify'' the complexity of something by measuring how BIG a computer program you need to ''reproduce'' that complexity.
 
 Let's say you want to explore the notion of ''quantifying'' the amount of '''elegance''' a programming language provides. That is, the amount a high-level language is able to make the complex ''simpler'' via it`s language constructs.  Then, you can use Algorithmic Information Theory to measure this succinctness of your language:  how well it reduces the complexity of your code.
 
