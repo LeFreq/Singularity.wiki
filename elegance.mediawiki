@@ -20,7 +20,7 @@ The '''expressivity''' of your language, then is '''base_language_count / test_l
 
 Since we're adding maintainability into the mix, we have to define a second factor.
 
-The '''architectual factor''' of your code is '''(2/#_of_equivalent_programs)'''.  The closer this is to 1.0, the closer it is to its '''ideal architecture'''.
+The '''architectual factor''' of your code is '''(2/#_of_equivalent_programs)'''.  The closer this is to 1.0, the closer it is to its '''ideal architecture'''.  That is to say, if there are only two ways to write your code in the best way, you've achieved something in your language or your code:  reduced it down to the simplest primitives without compromising for one or the other.  You can find me to understand why the number is 2.
 
 Elegance combines these:
 
