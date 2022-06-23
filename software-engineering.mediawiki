@@ -1,15 +1,15 @@
 A good coder treats his/her code like a Samurai treats his sword:  perfect precision and durability.  The ''reason'' to use such a tool is another path, but is related to understanding the problems of the world.  As is '''why''' to build it:  to master the machine.  This hones the Samurai him/herself.
 
-* One can always get arbitrarily close to perfect efficiency; that is, if one is not constrained by the machine. All the time. But no one knows how much time or how much brain power it will take...
+* One can always(?) trade '''processing''' time for '''memory''' and vice versa.  
 * Any engineering challenge can be met with one of four solution-paths (macro/micro):
-*# Different [[SoftwareArchitecture]]: better design that matches the problem domain.
+*# Different [[HardwareArchitecture]]: better design that matches the problem domain.
 *# A layer of ''indirection'':  adding more dimensionality.
 *# Greater ''precision'':  going deeper into the code:  bit -level tweaking.
 *# Adding more processing power or memory.
 * Any design that requires endless processing availability ''and'' memory is '''bad''' engineering, making bad choices that will effect the whole life-cycle of the product.  It's poor engineering, because the machine is doing the work, not the engineer.  Most such designs can be replaced by employing maxim option #1: better architecture.
 * Design defficiencies are heralded by one of 4 measurable factors:
 *# extra I/O (excessive, annoying, unnecessary, or ugly)
-*# thrashing 
+*# thrashing of your memory
 *# heat
 *# crumbs of data left around after execution
 
