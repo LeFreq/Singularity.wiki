@@ -20,10 +20,11 @@ The '''expressivity''' of your language, then is '''base_language_count / test_l
 
 Since we're adding maintainability into the mix, we have to define a second factor.
 
-The '''elegance''' of your code, related and dependent on the ''expressivity'' of your language, is '''(2/#_of_equivalent_programs)'''.  The closer this is to 1.0, the closer it is to its '''ideal elegance'''.
-The kolmogorov quotient then combines these:
+The '''architectual factor''' of your code is '''(2/#_of_equivalent_programs)'''.  The closer this is to 1.0, the closer it is to its '''ideal architecture'''.
 
-'''Elegance''' = '''architecturual_aesthetic * engineering_value''' = '''(2/#_of_equivalent_programs) * (base_language_count/test_language_count)''
+Elegance combines these:
+
+'''Elegance''' = '''architecturual_factor * engineering_value''' = '''(2/#_of_equivalent_programs) * (base_language_count/test_language_count)''
 
 Also, base_language should probably be machine code and the number of bytes generated, while test_language is the number of text (source) characters, also probably in bytes.
 
