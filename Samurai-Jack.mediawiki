@@ -4,7 +4,7 @@ Few know that Samurai Jack was an elite coder, but Apu knew, and wanted him to c
 
 Samurai Jack was good enough, he turned the O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes". 
 <br>
-:Translation/after-effect: Four parameters to a function are as many as you'll EVER need -- with the possible exception of meta-functions, like a compiler or recursion, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, your problem probably isn't more complicated. 
+:Translation/after-effect: Four parameters to a function are as many as you'll EVER need -- with the possible exception of meta-functions, like a compiler, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, your problem probably isn't more complicated. 
 
 One time, a user complained to Monseour Jack that his program was "buggy".  He replied "No it isn't, you simply haven't understood the problem."  He said nothing more, leaving only with [[Metaphysics|"Everything can be reduced to its essence."]].
 
