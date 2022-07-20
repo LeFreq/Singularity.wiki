@@ -54,7 +54,7 @@ Entering Singularity...  Last visit was 4.2days ago.<br>
 MARXOS> MSG Orcus "I'm in."<br>
 MARXOS> << News() #DRAFT  following example messages are draft<br>
 Loading news headlines since last login (CHATTER:  JupiterSystemTransmissions, INFO:  ComputerHardware, WomenInComputers, ALERT:  GovernmentData)...<br>
-JupiterSystemTranmissions:  "Docking of Unit 21 completed."<br>
+JupiterSystemTransmissions:  "Docking of Unit 21 completed."<br>
 ComputerHardware: "Intel releases new Hexium Processor."<br>
 GovermentData:  <br>
 1: "Error in dataset for the state of Hawaii. Check Node #414241" <br>
