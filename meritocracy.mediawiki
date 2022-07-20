@@ -8,6 +8,8 @@ Meritocracy:  How to create the perfect, decentralized knowledge and news base b
 * Good comments get "claps".  These don't add to tagged reputation, but go towards the user's "credits", where they can add it to their votes.
 * Reputation for a user then is a sum of tagged-votes and claps -- mental and social values.
 
+To consider:  credits could be used to buy privileges, like changing tags.
+
 Running objects allows payment to be made to the author.  The author can [[standard objects|decide]] how to allocate the revenue if other programmers assisted (10% to CowboyNeat, 20% LeetGeek, leaving the rest to the creator of the object).
 ----
 A user NAME counts as a TAG.
