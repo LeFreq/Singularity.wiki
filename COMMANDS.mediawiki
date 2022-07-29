@@ -16,27 +16,33 @@ Modes of command use:
 * commands that link nodes (MSG/LINK):
 
 
+Two sets of commands 10 each;
+* *[[link]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional, with a + or - valence (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
+* [[want]]/GOAL (+): Declare a '''named''' desire or goal (described in a special language, like [[categories]]), put up a bounty, and wait.  Objects, rather than wants, can set GOALS.  These can create a gravitational fields in [[coordinate space]] for some view. (Ex:  want LOVE, goal: to fix the world.  much like a mission/vision statement) 
+*[[publish]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
+*[[look]](!):  Look at a published item inside the node.
+* [[have]]:  announce that you ahve a resource.
+
 Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it`s contents will be emitted to the screen, perhaps [[decorator]]ed by a function.
 
 Modes:  user mode and programmer mode.
 
-Commands:
-There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine):  
+4 nav Commands:
 *(>)[[ENTER]]:  Enter a node, perhaps to change on object's code.
 *(<) [[EXIT]] (or [[SHUTDOWN]]?):  leave a node.  Will shutdown present computer hardware if you leave your own node.
+* [[INVERT]](1/):  changes to graphic mode to show the contents of the node in a graphical form.  
+*1/:  changes again.
+
+There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine):  
 *XXX[[Commands:RUN]](type at commandline):  Run an objectXXXcan just type object name at command-line.
 *XXX[[TEST]](!):  Test the doctests within an object (or move this function to an inspection object which reports the object that fails it's test. YES) REMOVE to inspection objectXXX
 *[[HELP]](?):  Print the help contents of an object
 *[[LIST]]/DIR($ or *):  Show the objects within a (or the present) [[namespace]]/GROUP
-*[[CLONE]](%):  Clone an object, can be shallow or deep
+*[[CLONE]](%):  Clone an object, can be shallow or deep, COPY
+*[[PURGE]] (!): Move an errant node to [[Purgatory]] or DELETE.
+*[[MOVE]]: move an object to a different group.
 *[[MSG]](@ or ' or "test" >> Node):  Send a message to another node
-*[[LINK]](" !> or <>"):  [[Linking|Link]] or subscribe to a node.  Can be bi-directional (only ack messages) or one directional, with a + or - valence (giving exception handling or panics from the node, node1 > node2 subs node1 to node2's messages).  Linking to a node will get you [[NetNews:subscribe|it`s messages]] which are not addressed or thrown exceptions.
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
-*XXXmove to [[Prime]]:  [[WANT]]/GOAL (+): Declare a '''named''' desire or goal (described in a special language, like [[categories]]), put up a bounty, and wait.  Objects, rather than wants, can set GOALS.  These can create a gravitational fields in [[coordinate space]] for some view. (Ex:  want LOVE, goal: to fix the world.  much like a mission/vision statement)
-*![[PURGE]] (!): Move an errant node to [[Purgatory]].
-*[[PUBLISH]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
-*[[READ]](!):  Look at a published item inside the node.
-* [[INVERT]](1/):  changes to graphic mode to show the contents of the node in a graphical form.  
 *[[SET]] (# or << value):  Set a meta_variable, related to above.  This should be done prior to entering the command prompt, and done at [[boot-sequence mock-up|BOOT]] time.  These then can't be changed by any node on the network and lies out side [[the Cloud]].
 **NAME????: set node name
 **HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), 
