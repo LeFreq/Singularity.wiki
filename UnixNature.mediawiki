@@ -1,0 +1,3 @@
+The Unix design philsophy is a bottom-up approach of many loosely-coupled, modular commands that can be built-up into arbitrarily-complex applications that do everything.
+
+It does this through defining an interconnection operator "|", the pipe operator to standardize all data flows into the same operation.
