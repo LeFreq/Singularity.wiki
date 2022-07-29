@@ -1,0 +1,3 @@
+VMS design philosophy is '''enterprise reliability''' and system dominance through powerful commands that do everything in the environment.
+
+Both the 
