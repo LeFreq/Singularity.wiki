@@ -6,6 +6,7 @@ OS color schema, or knowledge hierarchy is a passive color ontology made for peo
 * Knowledge/Mind (Educational axis), what you think:  yellow - purple:  data/concrete/learning vs. theory/abstract/teaching
 * Specificity/Spirit (Civic-Responsibility axis): black - white:  remembrance/local vs presence/global
 
+(NOTE:  how would one categorize the noun types:  people, places, things, and events?  These are 3 spatial axiis and 1 time, so there is an analogy here...)
 The last axis is special, in that the middle is gray, rather than "don't care" and transparent (no color).  This axis is like Time in the 4d spacetime where the whole universe gets represented.  The computer offers a good way to differentiate the top 3 similar functions.  An application is the first axis and red, the source code for the application is the form and orange, and the machine code is the concrete machine code:  yellow.
 
 Further:
