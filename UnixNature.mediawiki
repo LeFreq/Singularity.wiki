@@ -1,3 +1,9 @@
 The Unix design philsophy is a bottom-up approach of many loosely-coupled, modular commands that can be built-up into arbitrarily-complex applications that do everything.
 
-It does this through defining an interconnection operator "|", the pipe operator to standardize all data flows into the same operation.
+Further, the data itself can be defined regularly, such that space is used as a field-separator (mostly likely the best unix field separator, with regular quotes(") around fields with spaces), line breaks for record-separation, files for table separation, and directories as database separators.  A few well-defined data codes, coupled with a few well-thought operators, makes a pretty complete, and very consistent set of abilities to grow and scale the system.
+
+It does this through defining an interconnection operator "|", the pipe operator to standardize all data flows into the same operation.  This can be generalized to other nodes, such that a pipe to a neighboring node will automatically send it to their console.  There are also the directional operators > and < which direct flows of data.  One could also add an indexing operator [index], such that a particular record of a file can be output readily.  This index could be a text or numeric index, with files defined with the index as the first-field.  So, if one is in the etc directory, one can get the user record for user "superhero" with the command-line '''passwd[superhero]'''. 
+
+A final operator is the getstate operator to add to unix, the ?.  With this you can query users, files, nodes on the network, simply.  ?filename could give you the size and permission, listed as a record.
+
+When you genera
