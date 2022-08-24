@@ -14,6 +14,8 @@ Each "shell script" file, then, should be defined consistently to handle the fou
 
 Each needs to define how to handle the use of these operators after a command-name.  A %index name can be used to grab any index data.  If this is not defined a error is issued.  %in can handle the input, %out for output.  A getstate operator would work for shell scripts that are set up as daemons. 
 
+>> should append data to the end of the existing file or create it if it doesn't exist.
+
 
 A final operator is the getstate operator to add to unix, the ?.  With this you can query users, files, nodes on the network, simply.  ?filename could give you the size and permission, listed as a record.
 
