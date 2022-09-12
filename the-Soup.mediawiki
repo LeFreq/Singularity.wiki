@@ -1,6 +1,8 @@
-The '''meta-mind''' is an alternate 3-dimensional view of [[the Cloud]] (like a reverse-color yin/yang), but instead of [[objects]] and [[message]]s, you have [[categories]] and [[link]]s, floating in the Soup.
+The '''meta-mind''' is an alternate 3-dimensional view of [[the Cloud]] (like a reverse-color yin/yang), but instead of [[objects]] and [[users]], you have [[message]]s and [[link]]s, floating in the Soup.
 
-Unaddrssed messages (MSG "Is anyone else bored?" >>) go to this SOUP.  People go to this space when they are looking for something to do, in contrast to when they have somethine sure, they've created, or to send a message of similar certainty.  They can earn income or find messages from others asking questions.
+Unaddrssed messages (MSG "Is anyone else bored?" >>) go to this SOUP (or perhaps to a group node in which you have traversed).  People go to this space when they are looking for something to do, in contrast to when they have somethine sure, they've created, or to send a message of similar certainty.  They can earn income or find messages from others asking questions.
+
+All messages, might be said, occur in the Soup.  This includes SYSTEM messages, that generally terminate at the edge of your own node (i.e. no one else gets to listen into them).
 
 Conjecture:  There is no graph that can't be expressed in 3 dimensions.
 
