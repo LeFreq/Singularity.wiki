@@ -20,5 +20,5 @@ New users can be seeded a coordinate for where they will start in the [[coordina
 ----
 Two major arenas:   [[the Cloud]] holding all ordered objects and [[the Soup]], holding a more [[AudioFeedback|acoustic space]] focussing on [[NetNews|messages]].
 
-Messages without a destination are sent to the Soup, and whoever has an attention level set at a low-enough threshold will receive these "random" messages from the network.
+Messages without a destination are sent to the Soup, and whoever has an attention level set at a low-enough threshold will receive these "random" messages from the network.  This threshold can be set automatically depending on the mode of the user, and long periods without any messages might always be low-enough threshold so that no one can be completely "deaf" to the Soup.
  
