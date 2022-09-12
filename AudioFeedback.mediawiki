@@ -15,6 +15,8 @@ But this is probably old paradigm.  The real deal is to use phase-separetion (gi
 
 A nice feature to think about is using reverb for messaging.  New messages from people who've never reached out to you before get assigned a unique freq, but have a deep reverb/ambience effect like coming from far, far away (think blade runner ambience).  As communication occurs more often, they move closer together in audiospace until they are normal tones of a message arrival.
 
+Also a simple audio tone when an object crossing occurs.  Each object could have it's own frequency and some DSP algorithm could combine sounds when objects are incorpoeratd into one another, to develop some sanity and order to the audio landscape.  Lessor objects could recede into low-intensity, short events inside larger objects.
+
 After basic [[boot sequence mockup|power-on tests]], the first piece of audio data is the system beep, indicating basic hardware initialized and running.  The duration of this should be related to the number of bytes loaded.
 
 The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor states.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.  A language of harmonics can be made meaningfully, 5 2/3 tones, like organ pipes and the Macintosh system chime, giving meaningful audio information about your system.
