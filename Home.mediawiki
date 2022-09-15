@@ -1,4 +1,4 @@
-[[TODO]] (the getstate of this page, see [[metadoc]].)
+[[TODO]] (see [[metadoc]].)
 
 Marrying the [[UnixNature|Unix design philosophy]] with the [[VMSNature|VMS design philosophy]] to give birth to a new OS.  VMS is its father and Unix the mother of this child, called the Singularity project.  Windows and the GUI are the cousins who influenced it but share hardly any DNA.
 
