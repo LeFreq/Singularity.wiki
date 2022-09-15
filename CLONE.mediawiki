@@ -6,5 +6,20 @@ The issue of shallow vs. deep copy of an object is covered through permissions o
 
 Inheritance graphs bottom out at simple primitive types, which are generally common on every system.
  
-If given without an node, will clone your machine to whosever listening.
+If given without a node, will clone your machine to whosever listening.
+
+Example:
+
+object MyClass(inherits ObA, ObB):
+    def operator_>>:
+        in >> ObA >> ObB >> out
+
+    def operator_<<:
+        out
+
+    def getstate:
+        return ?ObA + ?ObB
+
+
+Clone will copy the basic outline of the class (not internal methods code unless trusted by the objects owner) and the names of the inherited objevts (but not the inherited objects themselves unless you as listed as trusted by those owners).
 ----
