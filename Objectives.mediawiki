@@ -1,3 +1,7 @@
-Singularity project has several computer science objectives:
+Singularity project has several computer science and philosophical objectives:
 
-* THE FUCKING SYSTEM TOOK MY MIND AGAIN.
+* An [[epistemology|epistemological]] mastery of data and it`s relationships.
+* A [[meritocracy|meritocractic]] system of opinion-gathering to form a decentralized, democratic, knowledge base for humanity.
+* To experiment with personal, tech-enabled [[civics]] for perfecting society when no leaders are present.
+* To achieve the perfection of the "Unix Way" -- a perfection of the command-line to achieve and scale apps that don't require a software engineering degree, but form a platform of new economic "objects" for value-generation.
+
