@@ -20,3 +20,5 @@ A good coder treats his code like a Samurai treats his sword:  for perfect preci
 ----
 See also:
 * [[JusticeLeague:mechanical engineering|]]
+* [[rules for OOP]]
+* [[maxims]]
