@@ -7,6 +7,8 @@ Meritocracy:  How to create the perfect, decentralized knowledge and news base b
 * The user`s merit determines their radius (prominence) in [[coordinate space]]:User view.
 * Good comments get "claps".  These don't add to tagged reputation, but go towards the user's "credits", where they can add it to their votes.
 * Reputation for a user then is a sum of tagged-votes and claps -- mental and social values.
+* Comments do not normally add to reputation, but if ''another'' user adds a tag to the comment, then it counts like a normal posts.  Votes on comments are mostly for sorting comments to posts.
+* To prevent auto-voting or gaming the system, registration is required, otherwise you only get one vote from the same IP address per day.  (spoofing problem???)
 
 To consider:  credits could be used to buy privileges, like changing tags.
 
