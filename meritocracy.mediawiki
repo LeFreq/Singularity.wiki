@@ -1,4 +1,4 @@
-Meritocracy:  How to create the perfect, decentralized knowledge and news base by voting on [[NetNews|messages]].  For the purpose of this page, these will be called "nodes".  The following is a synopsis of other notes scattered around the web by the writer.  See the gist on the "perfect internet", for example.
+Meritocracy:  How to create the perfect, decentralized knowledge and news base by voting on [[NetNews|messages]].  For the purpose of this page, these will be called "nodes".  The following is a synopsis of other notes I've made on the subject but are scattered around the web.  See the gist on the "perfect internet", for example.
 
 *  Each node created must be [[ontology|tagged]] (can inherit from existing hierarchy, like a group tag, if one is not given) and is credited with authorship, date of creation, and last edit (what else?).
 * Any user who sees the node can vote it up or down.  They can also vote an item "way down" (which can kick it out of it`s grouping/tag if the user has a high enough '''credit''') or "way up" (put it to the top) by expending credits from other votes they've given elsewhere.
