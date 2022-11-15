@@ -12,7 +12,7 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 *'''hardware''':  (the -1) [[hardware objects|hardware]] "objects".  These are just named components that can be queried ("?", or HARDDISK(GETID).), read or written to.  Cannot be cloned or run.
 * if the network ever becomes "self-aware", there may be a sixth type of object: [[self objects]] which will autorun a predetimined set of codes.....
 
-The first class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  
+The first class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  Containers don't have run commands.  Containers build on the basic class type and add a size method and [] operator.  Other class should not try to follow this object API, so as to make it clear that they are different types of objects.  Numerics, for example, shouldn't try to shoe-horn the >> and << operators to make addition or whatever.  And inspection objects should just have a simple API to look at all the data (perhaps a run method).  Hardware "objects" don't have an API at all.  They are either emitters or consumers of data, (sources and sinks in network flow parlance), nothing more.  The run command on a meta object is autorun upon instantiation.. probably.
 
 [[STUB]]...Four dimensions of object interaction influence/pressure (will: a request to process (or modulate?) that doesn't violate any constraint), feeding (an agreement by design, single parameter), law and control (government: set of rules made by the app written as contract or inside the function/object), reactions to external events:
 * '''influence:'''  Hierarchies, through inheritance of type
