@@ -1,0 +1,6 @@
+Each object holds meta-data, giving:
+* Author name
+* paypal address
+* email address?
+* exclusion list itemizing who in the SET ENTER list is excluded from paritular objects
+* Creation date, version 202212011130a.
