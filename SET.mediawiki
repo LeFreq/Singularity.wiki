@@ -1,10 +1,10 @@
 The SET command has subkeywords for every other command to give them meaning in the fractal context of the command-line environment.
 
 So, for example:
-* SET EDIT 👍 
-* SET NAME
+* SET EDIT:
+* SET NAME:  Set node name (set email address?).
 * SET [[ENTER]]:  who can enter your objevts.
-
+* SET [[EXIT]]:  set sound or object to run when leaving an object...?
 
 Experiment:  One can put labels on other nodes, but they don't show up in [[the Soup]] unless your reputation is higher than theirs.  
 
