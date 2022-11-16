@@ -7,3 +7,6 @@ So, security is attained, not by crypto or complex authentication mechanisms, bu
 Of course, we'll still rely on crypto for monetary transactions via Paypal or some similar agent, but let them worry about it.  We'll get to make the better world.
 
 Isn't that cool?  Lolzzzzzz.
+----
+*On first start, the system allows the user to set an email address as a default message for all user-owned objects when a getstate command is issues from the default inspection objevct.
+* The initial approved users list is empty in the SET command, allowing no one to enter the user's objects.  "nodename" >> trusted_users could add users..
