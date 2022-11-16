@@ -6,7 +6,7 @@ Automatic methods could have:
 * clone (system BEEP if not your own)
 * Get size or number of objects within (a fuzzy number that is purposely obfuscated for security, the fuzziness dependent on your level of reputation, but one never really gets to know if it is precise). 
 * enter object ("insufficient privilege" or a system BEEP ('''firm''') if not the owner of the object).
-* get state (is running or insert something that should be queryable or should the object view already encode this through coloration?) (also a fuzzy result, a container might tell you empty or full, for example but not much more).
+* get state (is running or insert something that should be queryable or should the object view already encode this through coloration?) (also a fuzzy result or perhaps a user-setable message for those not on the approved list "Contact owner at email@domain.com.").
 
 A [[self]] object could go out with an inspection object, searching for an object name, and then get an object tree of all descendants.
 
