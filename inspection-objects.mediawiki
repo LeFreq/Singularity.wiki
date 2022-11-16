@@ -1,7 +1,14 @@
-Inspection objects are for inspecting objects, checking on their behavior perhaps, or variables used.  They could be security objects for example.
+Inspection objects are for inspecting objects, probably in [[coordinate space]] which should change the appearance of the cursor in said space.  From there they can click on any object and a pop-up should appear with all the methods they've programmed into the object.  Get it`s name, perhaps it`s [[NODE name|owner]], checking on their behavior perhaps, or variables used.  
 
-They derive from [[container objects]], so have indexing functions ([__dict__] for example to access an object's methods and variables) and containment ("Is this variable an attribute in this object?").
+Automatic methods could have:
+* get object name (should be available on all objects),
+* Get owner node name (""), email (paypal email?), object cost to run?
+* clone (system BEEP if not your own)
+* Get size or number of objects within (a fuzzy number that is purposely obfuscated for security, the fuzziness dependent on your level of reputation, but one never really gets to know if it is precise). 
+* enter object ("insufficient privilege" or a system BEEP ('''firm''') if not the owner of the object).
+* get state (is running or insert something that should be queryable or should the object view already encode this through coloration?) (also a fuzzy result, a container might tell you empty or full, for example but not much more).
 
-As it derives from container objects, it can have:
-* "<<" function to tell it what to do (search, deliver object or data, etc.)
-* ">>" function to receive data gathered
+A [[self]] object could go out with an inspection object, searching for an object name, and then get an object tree of all descendants.
+
+
+The [[security model]] can or could allow users to specify what inspection primitives it allows (get variable names/state?)  Users of their own objects can get variable names and variable states, enter into objects (and get descendant names).
