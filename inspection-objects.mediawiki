@@ -12,3 +12,5 @@ A [[self]] object could go out with an inspection object, searching for an objec
 
 
 The [[security model]] can or could allow users to specify what inspection primitives it allows (get variable names/state?)  Users of their own objects can get variable names and variable states, enter into objects (and get descendant names).
+
+The [[SET]] command can specify which [[users]] can enter your nodes, for example.  Perhaps what data you want to send on a getstate query for users not given enter permission.
