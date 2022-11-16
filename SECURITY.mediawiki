@@ -4,4 +4,6 @@ As people create their own objects or update them, they are cloned to peers on a
 
 %uptime:  how often in some time-period the system was online.
 
+A system-wide SET ENTER command sets a list of nodes which can enter objects.  Beyond that, an object-level exclusion list, says who is excluded from entering a particular object.
+
 See also [[ComputerSecurity]].
