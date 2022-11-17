@@ -1,6 +1,8 @@
-This page may be redundant.  See also [[COMMANDS]].
+This page is partly redundant.  See also [[COMMANDS]].
 
-The Operating System prompt is more than a "command line".  It is the place for organizing, viewing, managing, and creating new data.  
+In the system, there are [[commands]], [[all objects|Objects]] ([[self]] objects might be Anonymous), and (named or unnamed).
+
+The Operating System prompt is more than a "command line".  It is the place for organizing, viewing, managing, and creating new data, objects, and performing activities to create a social operating system.
 
 There are 10 commands for the operating system and probably 10 for the [[CyberSpace|3-d visualization]].  
 
