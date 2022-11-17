@@ -22,3 +22,5 @@ After basic [[boot sequence mockup|power-on tests]], the first piece of audio da
 The next stage is subprocessor initialization.  A synthesized tone can be wave-shaped to provide exact data feedback of processor states.  Different processors may be set at different audio frequencies indicating basic clock rate, these can be added together in a single wave, giving the base tone for the system.  A language of harmonics can be made meaningfully, 5 2/3 tones, like organ pipes and the Macintosh system chime, giving meaningful audio information about your system.
 
 Each line at bootup emits a tone specific to the processor that did the task.  Also, each command line that is run, gives a tone also, indicating the result.  Quick tasks are high-frequency, big tasks are lower freq, etc...
+----
+* Most of the audio can be patterned off of Blade Runner sounds.  Except for the two-beep error feedback.  Only one is needed.
