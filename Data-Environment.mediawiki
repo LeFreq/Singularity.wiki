@@ -18,6 +18,8 @@ There are only 8+2 commands to the OS prompt:
 
 The data environment itself is a meta-object which holds a [[container]] object, for example, for defining the SET Enterance list (actually a set rather than a list) -- what nodes can access your own from the [[CyberSpace|Net]].
 
+There may not be a DELETE command.  Instead objects can be >> sent to the Compost where they can be recycled???
+
 8+2 for the I/O environment:
 * 4 to set current search ("supra" or root keyword selecting the 3d window to the data (or [[epistemology:color]]), two constraints, one "super" (or active) keyword) or operating parameters
 * 4 to navigate (3 dimensions, plus select ("click"))
