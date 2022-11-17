@@ -1,3 +1,5 @@
+This page may be redundant.  See also [[COMMANDS]].
+
 The Operating System prompt is more than a "command line".  It is the place for organizing, viewing, managing, and creating new data.  
 
 There are 10 commands for the operating system and probably 10 for the [[CyberSpace|3-d visualization]].  
@@ -13,6 +15,8 @@ There are only 8+2 commands to the OS prompt:
 *MSG(@), send a message.  to another user.
 *GROUP("()"), group objects in inheritance (or create node group for messaging??)
 *SET (#) set parameters in the data environment/ecosystem (NAME, HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), DIR (who can list the objects on your machine), CLONE (what to do if someone wants to clone your objects, like add GROUP),  TEST (who can test your objects)), and DEL (remove an object from the machine).  Everything in the environment is already saved to your hardware with each change.  Backups are handled with your hardware (like RAID5) and the natural ease and redudancy of the network covers you in other cases (cloning).  
+
+The data environment itself is a meta-object which holds a [[container]] object, for example, for defining the SET Enterance list (actually a set rather than a list) -- what nodes can access your own from the [[CyberSpace|Net]]
 
 8+2 for the I/O environment:
 * 4 to set current search ("supra" or root keyword selecting the 3d window to the data (or [[epistemology:color]]), two constraints, one "super" (or active) keyword) or operating parameters
