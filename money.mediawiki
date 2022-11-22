@@ -1,4 +1,4 @@
-The singularity project is open source presently, but it must still provide a viable way to make money and meet living expenses.
+The singularity project is open source and satisfies the criteria for the [[GPL]], but it must still provide a viable way to make money and meet living expenses.
 
 It does this in six ways:
 * The cost of getting the software, if not [[clone]]d from a pre-existing computer ("gotta trust the network if")
