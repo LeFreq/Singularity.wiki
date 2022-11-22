@@ -1,4 +1,4 @@
-Biomimicry is the utilizing of biological analogs in man-made processes.  One does this to borrow some of the epic solutions that Nature has derived/evolved.
+Biomimicry is the utilizing of biological analogs in man-made processes.  One does this to borrow some of the epic solutions that Nature has derived/evolved.  The Singularity project uses many of them, integrated as seamless as possible to be elegant.
 
 [[STUB]]...like an OS, you might say, allowing you to think task by task, automate known items, maintain security, and keep everything in smooth, efficient order without occupying so many cycles of your own thought.
 
