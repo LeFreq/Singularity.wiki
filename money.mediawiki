@@ -1,6 +1,9 @@
-The singularity project is open source to the max, but it must still provide a viable way to make money and meet living expenses.
+The singularity project is open source presently, but it must still provide a viable way to make money and meet living expenses.
 
-It does this in two ways:
+It does this in six ways:
+* The cost of getting the software, if not [[clone]]d from a pre-existing computer ("gotta trust the network if")
 * each run of an object can obligate a small payment to an authorized source
 * broken objects in [[purgatory]] can offer a bounty for others who fix it.
-* to the singularity author(s), some small cut, perhaps 1% of above transactions. 
+* people encoding wants in a [[WANT]] language can get paid for the perfection in which they encode the idea.
+* for providing the items on the want list.
+* to the singularity maintainer(s), some small cut, perhaps 1% of above transactions. 
