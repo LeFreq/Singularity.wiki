@@ -7,3 +7,5 @@ It does this in six ways:
 * people encoding wants in a [[WANT]] language can get paid for the perfection in which they encode the idea.
 * for providing the items on the want list.
 * to the singularity maintainer(s), some small cut, perhaps 1% of above transactions. 
+
+The commercial version will allow acquiring the software without being "cloned" -- an operating some computer users might find invasive.  It will also include printed documentation, a shiny disk with the software, a sticker saying that you can clone your system onto another's.  The documentation will give high-level philosophies about the product and how you are making a perfect socio-economic system.
