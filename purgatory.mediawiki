@@ -9,4 +9,4 @@ Purgatorio is a holding area.  Each object is in a group named by the object's o
 At the bottom of [[coordinate space]] is a plane, colored by the present view's [[color schema|color]].  Objects below that boundary are in Purgatorio and stay there until rescued by some other programmer.
 ----
 See also:
-*  [[WANTS]]
+*  [[WANT]]S
