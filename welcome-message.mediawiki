@@ -1,1 +1,3 @@
 The '''welcome message''' is the [[PUBLISH]]ed message for a given node that is given for anyone who enters the node.
+
+There is also one for your local machine when it boots up that you set with the [[SET]] command (SET NODE _).  
