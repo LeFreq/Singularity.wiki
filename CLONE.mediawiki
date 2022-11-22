@@ -6,7 +6,7 @@ The issue of shallow vs. deep copy of an object is covered through permissions o
 
 Inheritance graphs bottom out at simple primitive types, which are generally common on every system.
  
-If given without a node, will clone your machine to whosever listening.
+If given without a node, will clone your machine to who's listening?  Or perhaps, the user has to provide a node name (after the singularity user checks to see if the name is available) and then it self-configures the machine once software is copied.  If they want to avoid this seeming "take-over" of their device, they can [[money|buy]] the software, because otherwise this free software is truly '''viral'''.
 
 Example:
 
