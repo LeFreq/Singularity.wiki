@@ -1,2 +1,10 @@
 The interpreter environment acts as the "stomach" for the operating system, an inter-exchange point where objects Items << into the operating system get entered on the queue for, while objects sent out without a node name >> go to the Singularity's, 
 
+Like a stomach, one can view arrived message/[[want]]s (>> at the command prompt to see the list)
+
+One can assemble objects here form other's [[want]]s list and publish them.  One can read incoming messages that have queued up since your computer was off.
+
+----
+Update [[mock bootup]].
+
+[[Category:Biomimicry]]
