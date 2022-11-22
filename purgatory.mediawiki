@@ -1,5 +1,7 @@
 Purgatory is a global area where people can go to find code that has been "kicked out" because it has behaved badly (failed to meet it's implore or swear contracts).
 
+This area holds misbehaving or possibly malevolent objects in a list, ordered by the price people are willing to pay to get them fixed.
+
 XXX this needs to be updated and expanded for [[NetNews]].  Rename to REMEDIATION, so that objects/news items and perhaps even node peers can be put into remediation and bumped up for attention there vs. the whole.
 
 Purgatorio is a holding area.  Each object is in a group named by the object's owner and super objects (if any).  User's can put up a bounty for others to fix the object.  This is another way users will be able to create [[money|economic value]].
