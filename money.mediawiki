@@ -9,3 +9,5 @@ It does this in six ways:
 * to the singularity maintainer(s), some small cut, perhaps 1% of above transactions. 
 
 The commercial version will allow acquiring the software without being "cloned" -- an operating some computer users might find invasive.  It will also include printed documentation, a shiny disk with the software, a sticker saying that you can clone your system onto another's.  The documentation will give high-level philosophies about the product and how you are making a perfect socio-economic system.
+
+Probably need 2 stickers -- one for the [[data stewards]] and one for [[application developers]].  The one for cloners will have black on white with 8 chaos-arrows to examplify proba.  The one for application devlopers and users will have a 4- gated circle around 4 lines (not arrows) showing their use of the software.  This is emblematic of the Star Wars empire, but with chaos or freedom arrows pointing outward to clone the software to others.  The four lines are rotated 45<sup>o</sup> inside the circle with the gates on the outside the lines (on the circle itself) at 0, 90, 180, and 270 degrees.
