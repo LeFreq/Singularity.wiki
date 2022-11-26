@@ -1,6 +1,6 @@
 Files made in the system are named with 4/5? dimensions, a file-name, followed by 3/4? categories going in order of least to most general, separated by ".".
 
-Tables of databases can be sorted (thanks to YHVH for this) in a similar fashion.  Each table is placed in the ontology as described above and linked to other tables through encapsulation -- not the OOP sense, but by using the object name inside a field.
+Tables of databases can be sorted (thanks to YHVH) in a similar fashion.  Each table is placed in the ontology as described above and linked to other tables through encapsulation -- not the OOP sense, but by using the object name inside a field.
 
 Q:  Are databases generating ontologies?
 A: 
