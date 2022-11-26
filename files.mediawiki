@@ -1,3 +1,7 @@
 Files made in the system are named with 4/5? dimensions, a file-name, followed by 3/4? categories going in order of least to most general, separated by ".".
 
 Tables of databases can be sorted (thanks to YHVH for this) in a similar fashion.  Each table is placed in the ontology as described above.
+
+Q:  Are databases generating ontologies?
+A: 
+
