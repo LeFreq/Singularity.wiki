@@ -2,6 +2,8 @@ Files made in the system are named with 4/5? dimensions, a file-name, followed b
 
 Tables of databases can be sorted (thanks to YHVH) in a similar fashion.  Each table is placed in the ontology as described above and linked to other tables through encapsulation -- not the OOP sense, but by using the object name inside a field.
 
-Q:  Are databases generating ontologies?
+Q:  Are databases generating ontologies?<br>
 A: 
 
+Q:  Once users make an ontology of files, with their own node name, should the network be able to view all these files together, sorted in their ontology, so that a person can "search" the network for biology.botany.dandelion and find all files categorized as such?  
+A:  Yes.  It's not invasive if the people are doing the searching and the node doing the search is known ("Node PERCY viewed your file biology.botany.dandelion." OR "Your file _ was viewed by.  Files get ranked in the ontology by votes.  These votes affect ''prominence'' in the GlassBeadGame knowledge-base.  In this way, a decentralized wikipedia is made.
