@@ -1,5 +1,9 @@
 Coordinate space refers to the actual reference scheme for placement of nodes in the [[CyberSpace]] visualization (aka [[the Cloud]]) which are neither [[community nodes|users nor objects]].XXXX????  They are also used to ''uniquely identify'' every node in the network and give them an ''address''.  That is, no two nodes should occupy the exact same spot otherwise one of them is redundant, presumably -- however see note below.  
 
+XXXupdate this consistently.  There are at least four main views.  Two in mental space:  objects and nodes (or one if these are combined using a geometrical cue to differentiate them) and wants and new offerings (also probably mergable into one visual space).  When an offering is accepted, it is transferred to the users's machine at the command-line environment ("Object _ stored at 202211241954.").
+
+As the user stores more files, their node size gets prominance?  Greater color patterns? 
+
 However, they could differ only in the global-local axis of black-white?  Insted of respresenting this coorinate in color, the node shape is transform by one's local, self-created objects (the object with your own signature).
 
 There are 4 main visual models for coordinate space (note how these can be mapped onto the [[color schema|color axiis]]:
