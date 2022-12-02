@@ -8,6 +8,8 @@ The one for application developers will white on black and have a 2-gated circle
 
 This is emblematic of the Star Wars empire, but with chaos or freedom arrows pointing outward to clone the software of OS to others.  The gates on the circle itself are symbolic of [[biomimicry]] with the orientation of the body's in and out organs, or senses and vocal chords for the cloner nodes).
 
+The data stewards have a thinner circle and lines but are closer together, while the app/user stickers use thicker lines with more white space between them.
+
 Which side do you want to be on?  
 
 Everyone wins...
