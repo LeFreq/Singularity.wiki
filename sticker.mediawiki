@@ -4,6 +4,6 @@ Two stickers -- one for the [[data stewards]] (like the wiki gnomes of the older
 
 The one for application developers will white on black and have a 2-gated circle (at 45 and 225<sup>o</sup>) around 4 lines (without arrows at 0, 90, 180, 270 degrees) showing ''their'' use of the software.  
 
-This is emblematic of the Star Wars empire, but with chaos or freedom arrows pointing outward to clone the software of OS to others.  The gates on the circle itself are symbolic of [[biomimicry]] with the orientation of the body's in and out organs).
+This is emblematic of the Star Wars empire, but with chaos or freedom arrows pointing outward to clone the software of OS to others.  The gates on the circle itself are symbolic of [[biomimicry]] with the orientation of the body's in and out organs, or senses and vocal chords for the cloner nodes).
 
 [[Category:Biomimicry]]
