@@ -43,7 +43,7 @@ There are only 10  (8?) commands to the OS (these mimic the "minimal set" of ope
 *[[MOVE]]: move an object to a different group.
 *[[MSG]](@ or ' or "test" >> Node):  Send a message to another node
 *[[GROUP]]("()"): Define a group.  Similar to LINK but hierarchical/vertical rather than lateral/horizontal.
-*[[SET]] (# or << value):  Set a meta_variable, related to above.  This should be done prior to entering the command prompt, and done at [[boot-sequence mock-up|BOOT]] time.  These then can't be changed by any node on the network and lies out side [[the Cloud]].
+*[[SET]] (# or << value):  Set a meta_variable, related to above.  Can be set for each node, but defaults to outer settings, if not specified.  (?This should be done prior to entering the command prompt, and done at [[boot-sequence mock-up|BOOT]] time.  These then can't be changed by any node on the network and lies out side [[the Cloud]]--within the personal hardware.?)
 **NAME????: set node name
 **HELP ("I'm responsible for handling X"), queryable DATA (personal name, phone number, total bytes stored, total objects, highest level object, average level, etc.), 
 **DIR (who can list the objects on your machine), 
