@@ -13,6 +13,7 @@ Definitions:
 
 Modes of command use:
 * writing/editing something internal to an object:  CODE
+* CODE exists inside a simple [[container]] called a "string".  That container is opened at a node and parsed or run...  When the container is a string object, it is considered text or CODE.
 * writing/reading the surface data inside an object:  DATA
 * DATA locked into the membrane:  IDENTITY.
 * OBJECT seen in visual space should be unique.  Running, it is an APP and has all the do-dads of any application.
