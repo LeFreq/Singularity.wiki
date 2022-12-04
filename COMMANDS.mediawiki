@@ -4,14 +4,18 @@ System commands are simply sub-obects inside the highest-level [[system]] node.
 
 Definitions:
 
-*node:  A machine running SingularityOS.
+*node:  A hardware machine running Singularity software.
 *group:  A group of nodes with a name.
-*list:  A comma-separated(or space?) sequence of names within a pair of ([] or {})?
-* administrator:  A User who has access to a nodes SET list.
+*user:  A person interacting in [[coordinate space]]
+*friend:  A person interacting in [[the Soup]].
+*list:  A comma-separated(or space?) sequence of [node, group, user, friend] names within a pair of ([] or {})?
+*administrator:  the User who has access to a node`s SET list.  Biologically, this would be the membrane of the cell.
 
 Modes of command use:
 * writing/editing something internal to an object:  CODE
 * writing/reading the surface data inside an object:  DATA
+* DATA locked into the membrane:  IDENTITY.
+* OBJECT seen in visual space should be unique.  
 * navigation commands
 * commands that link nodes (MSG/LINK):
 
