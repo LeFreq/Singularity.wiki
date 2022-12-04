@@ -30,8 +30,7 @@ Modes:  user mode and programmer mode.
 4 nav Commands:
 *(>)[[ENTER]]:  Enter a node, perhaps to change on object's code.
 *(<) [[EXIT]] (or [[SHUTDOWN]]?):  leave a node.  Will shutdown present computer hardware if you leave your own node.
-* [[INVERT]](1/):  changes to graphic mode to show the contents of the node in a graphical form.  
-*1/:  changes again.
+* [[INVERT]](1/): ?? cell/object death. Perhaps a higher-level user can do this to another node.  Contents spill out for everyone to see, user has to collect them again to regain access to [[coordinate space]].
 
 There are only 10  (8?) commands to the OS (these mimic the "minimal set" of operations of a general-purpose computing organism/machine).  These are the comands for '''program curators''':  
 *XXX[[Commands:RUN]](type at commandline):  Run an objectXXXcan just type object name at command-line.
