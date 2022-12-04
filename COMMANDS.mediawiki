@@ -15,7 +15,7 @@ Modes of command use:
 * writing/editing something internal to an object:  CODE
 * writing/reading the surface data inside an object:  DATA
 * DATA locked into the membrane:  IDENTITY.
-* OBJECT seen in visual space should be unique.  
+* OBJECT seen in visual space should be unique.  Running, it is an APP and has all the do-dads of any application.
 * navigation commands
 * commands that link nodes (MSG/LINK):
 
