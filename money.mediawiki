@@ -4,7 +4,7 @@ It does this in six ways:
 * The cost of getting the software, if not [[clone]]d from a pre-existing computer ("gotta trust the network if")
 * each run of an object can obligate a small payment to an authorized source
 * broken objects in [[purgatory]] can offer a bounty for others who fix it.
-* people encoding wants in a [[WANT]] language can get paid for the perfection in which they encode the idea.
+* people encoding wants in a [[WANT]] language can be paid for the perfection in which they encode the idea. OR perhaps they pay the machines for looking for their want:  a file or object matching a particular description...
 * every search through your system can get you paid of people looking for particular code.
 * for providing the items on the want list.
 * to the singularity maintainer(s), some small cut, perhaps 1% of above transactions. 
