@@ -19,6 +19,8 @@ Put this to another wiki page:
 Objects have 6 directions of interaction (in/out bewteen objects, in/out between files/hardware, and up and down):  an >> and << and > and < and CALL and DUMP.
 
 A super node can send Singularity commands, like a call function, to subnodes:  REBOOT, LIST etc. to get them to do things, but normally such nodes must give permission on a SET list.  So perhaps, there is some, way to specify at install that a node is a child in a GROUP and the SET list gets set automatically.
+
+A child node's output gets sent into the SOUP of the super or parent/group node.
 ----
 See also:
 *[[DIR]] DEFUNCT
