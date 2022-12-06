@@ -14,6 +14,12 @@ LIST without any parameters will show all (the next level) of the subobjects wit
 
 This latter shoiuld probably list sub-nodes running Singularity OS, but not allowed to communicate out of the network or other devices into them.
 ----
+Put this to another wiki page:
+
+Objects have 6 directions of interaction (in/out bewteen objects, in/out between files/hardware, and up and down):  an >> and << and > and < and CALL and DUMP.
+
+A super node can send Singularity commands, like a call function, to subnodes:  REBOOT, LIST etc. to get them to do things, but normally such nodes must give permission on a SET list.  So perhaps, there is some, way to specify at install that a node is a child in a GROUP and the SET list gets set automatically.
+----
 See also:
 *[[DIR]] DEFUNCT
 *[[READ]] DEFUCNT?
