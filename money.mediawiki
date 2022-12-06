@@ -5,6 +5,7 @@ It does this in six ways:
 * each run of an object can obligate a small payment to an authorized source
 * broken objects in [[purgatory]] can offer a bounty for others who fix it.
 * people encoding wants in a [[WANT]] language can get paid for the perfection in which they encode the idea.
+* every search through your system can get you paid of people looking for particular code.
 * for providing the items on the want list.
 * to the singularity maintainer(s), some small cut, perhaps 1% of above transactions. 
 
