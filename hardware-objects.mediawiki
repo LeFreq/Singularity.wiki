@@ -7,6 +7,13 @@ Consider a DEVICE identifier in the OS.  The identifier could abstract the actua
 Hardware objects will probably have a special language syntax to attach to other (standard) objects.
 API follows? standard objects:
 
+Consdier these hardware outputs:
+* STDOUT
+* PRINTER
+* USB_SSD
+* INTERNET (sends pre-structured data to TCP/IP network)
+
+A getstate query on a hardware device should get an 64-bit ID from the device.  This data can be sent to a object holding ID database on an external device via a TEE type command ?PRINTER | TEE FLOPPY:\Object_DBase and returns the English translation of the device ID. 
 
 They should not have standard object API, but a universal hardware API that all hardware conforms to:
 * get/setstate of the device, returning a word (?HARDWARE for getting state, or SET_HARDWARE(setstate_hexcode))
