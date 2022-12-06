@@ -26,6 +26,14 @@ Peers may be children within a larger peer node, controlling all data in and out
 "25 transactions from NODE POS1 ready to be received." 
 
 The supervisor node then can store these transactions as data for later reporting, while passign them onto the >> INTERNET at large for processing by banks.
+
+SOME education on proper data stewardship must be given somewhere on the node. "While you may collect transaction and personally identifying data between the customer and your organization, you are not allowed to braodcast personally-idenentifying information beyond your organization.  Only aggregate data may be shared for larger data colleciton and understanding."
+
+Reporting largest customers by transactions, by dollars.  Daily, weekly, monthly, and yearly sales.  Time-of-day data.  These should all have reports and some data categorization should be made to make this easy.  
+
+Unlike case, a business may collect personally-identifying information from card transactions, for business reporting.  They are resposbile for the proper handling of this data and are advised to keep it internally, except as they may hire trusted consultants to mind their data and give them reports... etc.  They are legally responsible for the proper handling of this private data.  Should you have reason to believe that this data is improperly handled, please contact Visa card services, etc.
+
+Q:  Should a business be allowed to take customer name data, correlate it with an address from another source, and send mail addressed to customer?
 ----
 Visualization for [[CYBERSPACE]]:
 * When a node comes online, it sends a broadcast to its peers, giving it's location and other possible data in the [[coordinate space]] if anything changed since last boot, otherwise only status.  This is all sent with a single UDP packet, giving data on how much has changed and where to get it.
