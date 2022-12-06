@@ -8,7 +8,11 @@ LIST > will print the "Table of Contents" for the inside of the node, while LIST
 
 OR LIST should print all [[hardware]] objects/devices on the machine.  LIST Input, LIST Output...  A harddisk is not considered an input device unless it has some fault/S.M.A.R.T. reporting that it gives.  A keyboard that interrupts the CPU is considered an input device....
 
-LIST without any parameters will show all (the next level) of the subobjects within the present node. (this could get rid of the HELP command.)
+All devices seen at bootup should be LISTable at runtime.  Further, data-in should be capturable and data out re-routable to other objects before sending to hardware.
+
+LIST without any parameters will show all (the next level) of the subobjects within the present node. (this could get rid of the HELP command.)  
+
+This latter shoiuld probably list sub-nodes running Singularity OS, but not allowed to communicate out of the network or other devices into them.
 ----
 See also:
 *[[DIR]] DEFUNCT
