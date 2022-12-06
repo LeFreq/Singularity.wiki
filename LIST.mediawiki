@@ -6,6 +6,8 @@ LIST without a name, will list all the subnodes (or program code) for the presen
 
 LIST > will print the "Table of Contents" for the inside of the node, while LIST < will show the code operating in the present node.
 
+OR LIST should print all [[hardware]] objects/devices on the machine.  LIST Input, LIST Output...
+
 LIST without any parameters will show all (the next level) of the subobjects within the present node. (this could get rid of the HELP command.)
 ----
 See also:
