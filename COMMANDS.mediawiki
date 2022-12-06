@@ -31,6 +31,7 @@ Two sets of commands 10 each.  These are the commands for '''data curators'''.
 *[[publish]](&):  writes something visible to the outer world if they visit your node.  (XXXupdate the welcome message to just use this.  That is, ask them what their welcome message should be and this is their first PUBLISHation).
 *[[look]](!):  Look at a published item inside the node.
 * [[have]]:  announce that you ahve a resource.
+* REQUIRES:  the objects required for a [[node string]] to function.  AT the command line, this is the implied environment (incoming/outgoing/workspace/prompt along with input/output/network/? devices).
 
 Applications can be written with very high-level concepts. Since the >> prompt acts like an output query, one can simply say the name of a file, and it`s contents will be emitted to the screen, perhaps [[decorator]]ed by a function.
 
