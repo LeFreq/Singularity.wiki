@@ -7,3 +7,9 @@ A: No, but DBAs are generating tables based on the 4 parts that are also used in
 
 Q:  Once users make an ontology of files, with their own node name, should the network be able to view all these files together, sorted in their ontology, so that a person can "search" the network for biology.botany.dandelion and find all files categorized as such?  <br>
 A:  Yes.  It's not invasive if the people are doing the searching and the node doing the search is known ("Node PERCY viewed your file biology.botany.dandelion." OR "Your file _ was viewed by.  Files get ranked in the ontology by votes.  These votes affect ''prominence'' in the GlassBeadGame knowledge-base.  In this way, a decentralized wikipedia is made.
+
+----
+there are 3 special area:
+* Incoming:  for stuff that has been sent to you.
+* Outgoing: for stuff you send out, but is waiting for network availability
+* workspace: random holding area.
