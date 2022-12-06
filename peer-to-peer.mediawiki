@@ -23,7 +23,7 @@ Consider these sources of data:
 * HOP card transactions on transportation networks
 * Fueling stations getting car data via Blue Tooth...?
 * A stereo system getting radioID, CD in play.  This data could be sent to a PC for data collection.
-*
+* A law enforcement DriverID input device to track motorist citations/stops.
 
 "Input devices:  16 button numeric keyboard, with ASCII 3, ASCII 9, ASCII 13 buttons for cancel, backspace, and enter functions.  CORP VISA stripe reader v3.4.
 Output devices:  Integrsys 40x7 color LCD screen, auditory beep."
