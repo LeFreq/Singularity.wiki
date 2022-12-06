@@ -6,7 +6,7 @@ LIST without a name, will list all the subnodes (or program code) for the presen
 
 LIST > will print the "Table of Contents" for the inside of the node, while LIST < will show the code operating in the present node.
 
-OR LIST should print all [[hardware]] objects/devices on the machine.  LIST Input, LIST Output...
+OR LIST should print all [[hardware]] objects/devices on the machine.  LIST Input, LIST Output...  A harddisk is not considered an input device unless it has some fault/S.M.A.R.T. reporting that it gives.  A keyboard that interrupts the CPU is considered an input device....
 
 LIST without any parameters will show all (the next level) of the subobjects within the present node. (this could get rid of the HELP command.)
 ----
