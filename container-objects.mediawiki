@@ -1,6 +1,6 @@
 '''Containers''' are objects that hold other objects (sometimes I called them meta-objects, since one hardly uses them directly) get all of the methods of [[standard objects]], plus 2 to 4 additional methods: 
 
-XXX distinguish between a sequence (where membership isn't important) NO, sequences are ad-hoc, anonymous containers and setsXXX 
+XXX distinguish between a sequence (where membership isn't important) NO, sequences are ad-hoc, anonymous containers f0r the command line OR tables (in other words completely structured data -- not objects) and setsXXX 
 
 * the index operator[],
 * or containment test (in)  or size
