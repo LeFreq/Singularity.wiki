@@ -11,7 +11,7 @@ The traditional "API" of objects is completely wrong.  If you want encapsulation
 * if the network ever becomes "self-aware", there may be a sixth type of object: [[self objects]] which will autorun a predetimined set of codes.....
 
 For completion and because I don't know where to put this:
-* '''data''':  does not send or receive data, but simply ("strings", numeric cells, structs, etc.).  These are represented as rectangular forms in [[coordinate space]].  These are '''data''', but could be called "quasi-objects", so objects can be "entered" and data sent to them to change or re-do a variable. 
+* '''data''':  does not send or receive data, but simply exist ("strings", numeric cells, structs, etc.).  These are represented as rectangular forms in [[coordinate space]].  These are '''data'''.  It is suggested that if the data needs changed, that it is better to remake the object, to show something has changed.
 
 The standard class type has a run command, the hardware type either sits and waits for input and produces output when instantiated.  Containers don't have run commands.  Containers build on the basic class type and add a size method and [] operator.  Other class should not try to follow this object API, so as to make it clear that they are different types of objects.  Numerics, for example, shouldn't try to shoe-horn the >> and << operators to make addition or whatever.  And inspection objects should just have a simple API to look at all the data (perhaps a run method).  Hardware "objects" don't have an API at all.  They are either emitters or consumers of data, (sources and sinks in network flow parlance), nothing more.  The run command on a meta object is autorun upon instantiation.. probably.
 
