@@ -1,4 +1,6 @@
-Singularity may offer the perfect OS for mobile phone devices and could penetrate all mobile devices and replace their broken, monolithic, proprietary OS with a [[peer-2-peer]], [[Netnews|newscasting]]-enabled OS to actual ''assist'' social cohesi0n rather than break it down.
+Singularity may offer the perfect OS for ''any'' device that publishes or receives data and could penetrate every device out there, from point-of-sale terminals, to ticker-tape machines, ATMs and replace their broken, monolithic, proprietary OS with a [[peer-2-peer]], [[Netnews|newscasting]]-enabled OS to actually ''assist'' social and device cohesi0n rather than break it down.
+
+----
 
 Calls can be received by an empty "<<", sent automatically by the button on the phone and sent with "'>> nnn/nodename'" which will open up an audio channel on the device.
 
