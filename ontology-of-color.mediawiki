@@ -4,7 +4,7 @@ OS color schema, or knowledge hierarchy is a passive color ontology made for peo
 * Personal/Spirit (Cultural axis), who you are:  red - green:  personal/self/strength vs. transcendent/whole/wisdom
 * Business/Body (Economic axis), what you do:  orange - blue:  product/form/mechanism vs. method/function/magic
 * Knowledge/Mind (Educational axis), what you think:  yellow - purple:  data/concrete/learning/application vs. theory/abstract/teaching/philosophy
-* ?Core/Futures (Meta):  DNA, computer disks, constitutions, maps?
+* ?Core/Futures (Meta):  metal - clear:  DNA/computer disks vs. constitutions/maps  metal vs. clear
 * Specificity/Soul (Civic-Responsibility axis), where you focus: black - white:  remembrance|local vs. news|global
 
 Exceptions:  DNA, computer disks, constitutions,
