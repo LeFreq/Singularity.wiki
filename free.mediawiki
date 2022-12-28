@@ -1,0 +1,3 @@
+The SingularityOS conforms to the GNU [[GPL|General Public License]] allowing redistribution and modification of code without restrictions, apart from including the license itself.
+
+However, users of the OS are allowed to create non-free applications on a system-wide trust model.  That is a user can hide themselves or their code on the network and must be allowed access on a per user basis by the node owners. 
