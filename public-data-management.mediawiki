@@ -1,0 +1,6 @@
+A philosophy of managing data must necessarily state what the purpose of data sharing is.  The purpose of data sharing is to off-load human labor on menial tasks by allowing simple queries to be available without bothering people.  ??Couldn't this be accomplished by a paper document inside the building?
+
+Social/goddess functions vs. Economic/god functions:
+
+
+Data is secured/managed with tiered layers.
