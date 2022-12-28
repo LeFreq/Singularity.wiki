@@ -6,3 +6,16 @@ The future is being imagined.  Balance:
 
 A device that's less than $50 and acts as a digital identity and verification for driving and other authorizations.
  A fractal-like system for engaging with the larger world
+
+In exchange for the law requiring such a device (or penalizing for non-carry), the world-at-large can be queriable by the device you carry:
+* buildings can give information (think star wars r2d2 access) with tiered knowledge by constructions, executives or developers, custodial, etc.)
+
+In each case, a name, an arbitrarily configurable text header (text field) and 4-field data spec in each case.  These buildings could conform to the GOOP:  basic buildings, containers for multiple organizations, inspection, numerics (what is the analogy?), and hardware objects (once inside the building:  floor plans, departments, personnel, .
+
+For the 4-field, building id (meta-data:  public data is visible and required on the buliding:  name, address, categorization, ):
+* owner and contact info.
+* simple building or shared
+* hours open to the public.
+* services available (a four-level categorization)
+
+OS may need a trust_card for various levels [[access levels]]:(public, aquaintences, family, friends, spouse/partner). 
