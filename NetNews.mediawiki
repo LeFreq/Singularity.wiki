@@ -1,5 +1,9 @@
 Singularity has a news service to complement its object and knowledge environment ("Messages" and "Events").  Whereas objects form the body (or ''cells'' or "droplets") of the [[the Cloud|meta-mind]], the news service forms its nervous system.  Further, just as new objects can be created out of the void, new messages can be sent to the [[the Soup]], a collective, "non-destination", that makes spontaneous, new connections, preventing the problem of memetic inbreeding by adding a randomish, gravitational model of attraction between nodes that are not already linked.  
 
+As, according to OS [[philosophy]], a communications system should be createable with [[minimal device|simple hardware]], under $50, using airwaves.  That means that baud rates may be 120cps, with a simple command line text screen.
+
+Given this, the operating system should be allow a non-technical person the ability to receive text messages and news items, and easily select the next level of engagement (download whole story, reply to a personal message).  First level reply is + or -, meaning support or decline.   For selecting news levels, they could have an interface of > and >> to get next and next-next level of stories.  A 4x60 screen might be sufficient for reading news.  But ultimately, one can take the fractal idea further and have multiple levels of engagement for using (saving) battery life and complexity of interfacing.
+
 Nodes/Users otherwise '''subscribe''' to topics that are organized in a hierarchy much like the original Usenet.  The [[MSG]] command is used to send news, making an '''event'''.  All together this creates a decentralized, perfect(?), news-casting service for civics to happen.  
 
 Hierarchies are organized (as per [[ontology of color|color ontology]]) along 4 axiis.
