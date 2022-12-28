@@ -1,5 +1,5 @@
 '''Access levels''' describes the various entrance and allowances for people on the network to access you.  There are two identity types:
-* personal (people, droids):  id cards
+* personal (people, droids):  [[identity|id cards]]
 * inanimate (bulidings, objects):  QR codes
 
 There are 5, tiered access levels (one for persons, one for properties:
