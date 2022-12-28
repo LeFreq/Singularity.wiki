@@ -4,3 +4,6 @@ Social/goddess functions vs. Economic/god functions:
 
 
 Data is secured/managed with tiered layers.
+----
+See also:
+* [[identity]]
