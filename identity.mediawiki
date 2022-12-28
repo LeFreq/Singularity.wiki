@@ -4,6 +4,8 @@ What is the purpose of digital identity, replace these items:
 * '''finance''' card (economic)
 * [[Asgaard]]: '''food''' allocation. Earth-side there is no fourth use:  the purpose is cash/coin, not digital.
 
+This is related to [[public data management]].
+
 A universal system of identity management.  Combines:
 * access services (buliding access, car access and start, your personal computer, etc.)
 * qualficiations (driver's certificaitons, doctor, ,other)
