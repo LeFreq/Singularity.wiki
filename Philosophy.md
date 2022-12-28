@@ -1,6 +1,6 @@
 The philosophy of this operating system is:
 * free and open (for the purpose of accelerating development, enhancement, and global acceptance in order to standardize a universal system of data sharing).
-* works on any hardware device that implements a basic system (trying to keep it far under 1Mb and 1Mhz needed) offering basic comms and data storage for less than $50.
+* works on any hardware device that implements a basic system (trying to keep it far under 1Mb, 1Mhz, and 1200baud) offering basic comms and data storage for less than $50.
 * to keep things as simple as possible and then make it elegant and powerful. (read:  massive scaledown thanks to brand fucking new computer science and understanding of data and processing that's so futuristic as to create a revolution on tis own.)
 * to store, process, and share any kind of data to and from the world at large and create the world's data ecosystem.  Just as 
 * to make it free as people want and as valueable as people desire.
