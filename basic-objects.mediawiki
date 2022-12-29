@@ -1,5 +1,7 @@
 Basic "objects" are quasi objects store take no data, but just are there to re-present data. (??calculating a simple function (like addition)?). 
 
+Objects have an identity besides their immediate object name.  They inherit the name, separated by ".", of every node enclosing it.  The ultimate node, implicit, is "Singularity".  
+
 The OS queues messages to an object can queue messages that come in from using the object [[name]].  These messages are then automatically sent to the in<< function for processing when the object is not busy(?).  Data that is generated then get sent out the out>> function.
 
 
