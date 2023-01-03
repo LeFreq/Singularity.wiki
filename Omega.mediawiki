@@ -5,4 +5,4 @@ So, instead of BigO of a bubble sort where you'll check around n<sup>2</sup> val
 Adding networking to the computer adds yet another level of value.  M computers, each with 2<sup>N</sup> = M*(2<sup>N</sup>), but if they're networked, the value of the network adds M^2, but my analysis (see wiki.hackerspaces.org) is this is now a big omega of M<sup>N</sup>, if you add in [[voting]] to the system.  Voting is like money in an economic system:  everything is streamlined and accelerated.
 
 ----
-The transitions from differing levels of value represent the addition of another layer of dimensionality.  Functions for example to a simple turing machine, add a whole new dimension to the power of the machine -- either in [[expressivity]] or computational ability.
+The transitions from differing levels of value represent the addition of another layer of dimensionality.  Functions for example to a simple turing machine, add a whole new dimension to the power of the machine -- either in [[expressivity]] or computational ability.  Objects are another.  When you have such a shift, there should be hardware support for them, like hardware call stacks.
