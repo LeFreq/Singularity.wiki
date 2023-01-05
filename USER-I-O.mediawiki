@@ -2,9 +2,15 @@ See [[USERS]].
 
 The OS makes no assumptions about the hardware that it is on, except that there is some input device to engage the system and some output device to communicate to the user.  
 
-There is a minimal interface for input required:  up/down, go.  The next basic input is a 10-number keypad, with 2-dimensions of direction buttons on the keypad and an enter key.
+There is a minimal interface for input required:  
+# [[NetNews|1d]]: reject, go.  
+# [[2d]]: navigate (up/down), back and go
+# [CYBERSPACE|3d]: up/down, left/right, in/out.
+#The next basic input is a 10-number keypad, with 2-dimensions of direction buttons on the keypad and an enter key.
 
-The ninimal interface for output:  yes/no (on/off).
+The ninimal interface for output:  
+# yes/no (on/off).  Messages waiting...
+# color rainbow, and intensity.
 
 The main systemic premise is to reduce superfluous information on screen while maximize the amount of knowledge.  So CLI solves this quite well for most cases.  And, in fact, this project solves the waste of data I/O that most OSs presently rely on.  Then, the question becomes what application elements should be turned into a graphic?  Turning them into data first is 
 
