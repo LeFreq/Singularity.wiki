@@ -13,8 +13,8 @@ The ninimal interface for output:
 # color rainbow, and intensity.
 
 Four main modes:
-* overview [[looking at everything]] - maintenance [[perfecting objects]]
-* work [[interfacing to the global system]] - play [[NetNews]]
+* overview| [[looking at everything]] - maintenance| [[perfecting objects]]
+* work| [[interfacing to the global system]] - play| [[NetNews]]
 
 The main, systemic premise is to reduce superfluous information on screen while maximize the amount of knowledge.  So CLI solves this quite well for most cases.  And, in fact, this project solves the waste of data I/O that most OSs presently rely on.  Then, the question becomes what application elements should be turned into a graphic?  Turning them into data first is 
 
