@@ -1,4 +1,10 @@
-Users are the people in front of the computer.  They may be data specialists, building more value from the operating system and network or application users that may not know anything about computers or data, beyond typing and looking at the screen.
+Users are the people in front of the computer.  There are 4 main users:
+* data stewards
+* system maintainers (programmers)
+* customers
+* application designers.
+
+One of these need a keyboard for sophisticated input.  One of these needs a screen for sophisticated...
 
 How should a user relate to a general-purpose computer?  A general-purpose computer can do about anything honoring basic and logical cause and effect.  A more massive bandwidth interface would be some kind of device where your hands to move an object through three dimensions.  
 
