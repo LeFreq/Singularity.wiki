@@ -3,3 +3,5 @@ Nearly (or perhaps) all computer science techniques for generating solutions and
 Always look for it.
 
 Gears, for example turn analog problems into digital ones.  A wedge is in between analog and digital, the computer science parallel is probably the CPU register.
+
+See [[Mechanical Engineering]]
