@@ -3,8 +3,8 @@ See [[USERS]].
 The OS makes no assumptions about the hardware that it is on, except that there is some input device to engage the system and some output device to communicate to the user.  
 
 There is a minimal interface for input required:  
-# [[NetNews|1d]]: reject, go.  
-# [[2d]]: navigate (up/down), back and go
+# [[Authority|1d]]: reject, go.  
+# [[NetNews|2d]]: navigate (up/down), back and go
 # [CYBERSPACE|3d]: up/down, left/right, in/out.
 #The next basic input is a 10-number keypad, with 2-dimensions of direction buttons on the keypad and an enter key.
 
