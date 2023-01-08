@@ -1,0 +1,5 @@
+SPECULATIVE:
+
+Objects get asked something they didn't anticipate, eventually(?).  A 1 dimensional interface allowing a REJECT or GO response would stream line some(?) types of apps....
+
+Somewhere this must be a real need....  But where?
