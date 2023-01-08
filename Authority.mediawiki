@@ -2,6 +2,14 @@ SPECULATIVE:
 
 Objects get asked something they didn't anticipate, eventually(?).  Perhaps a news objevt doesn't know if a article that has come in has interest to the [[USER]], so it queries the user with a simple accept or reject.
 
+
+>>>
+MSG 23 from RALLY: received value -34 from HisObject to MyObject, accept/reject?
+
+Programmer then updates object to handle negative values, clones the updated object over to NODE Rally, and the system replaces the old code with the new, automatically (handling versioning, ??)
+
+The owner of the object (or [[NODE]]) gets queried for objects anywhere on the net, potentially, so that they can improve the object with the new types of usage.
+
 A 1 dimensional interface allowing a REJECT or GO response would stream line some(?) types of apps....
 
 Somewhere this must be a real need....  But where..
