@@ -5,3 +5,15 @@ A metaphysics of the command-line:
 * commnications pathways (like pipes) to connect these together.
 
 Together, this could constitute a '''perfect system''', unsurpassable, except in minor ways (like syntactical tokens chosen to implement these rules).
+
+Similar in hardware, you have three different specializatins:
+*the motherboard or [[SystemArchiteture]], 
+*the [[CPU]], and 
+*the [[SoftwareArchitecture]].
+
+But the [[OperatingSystem]] is decomposible into a similar set of three:
+* The application,
+* the data,
+* the syntax that links these items together.
+
+As above.  (So below.)
