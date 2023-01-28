@@ -41,3 +41,6 @@ Unix is an idea.  The implementation you have on the computer is merely a shadow
 
 
 
+-----
+See also:
+* the [[perfect system]]
