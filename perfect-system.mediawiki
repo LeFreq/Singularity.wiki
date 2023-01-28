@@ -1,0 +1,7 @@
+A metaphysics of the command-line:
+* Every command is a function, requiring some input and returning some (transformed) output.
+* Functions can inherit or be composed of other functions, until you get to some base function.
+* Data is standardized for all functions (atomic vs. list of data, standard delimiters for separating ''levels'' of data -- fields, records, tables, etc.)
+* commnications pathways (like pipes) to connect these together.
+
+Together, this could constitute a '''perfect system''', unsurpassable, except in minor ways (like syntactical tokens chosen to implement these rules).
