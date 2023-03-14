@@ -20,6 +20,7 @@ Modes of command use:
 * Getstate on a running object is always "running".
 * sending or receiving data on a running objevt takes permission.  ON non-running objects they could queue up until run, like messages on a user's node, waiting for the machine to turn on.
 * Cloning a running object is denied.
+* DATA and Objects can be sorted into other objects through the "or" | or "and" & or "not' ~ operators.  These are sent to NODES or other Objects and Files.  If sent to an object, the object checks the data first, otherwise if a file it appends the data without checking.  Sent to NOT operators, will make the objects/data rejected (how to implement this?) -- they float into [[theSoup]] looking for a home.  This could be a whole table of data, for example, looking for anyone who's interested in it.  DATA > (NODE:Object | NODE2:Object243 | Object).  Object with no Node designation is assumed to be on the home machine.  The DATA, in this case...
 
 * navigation commands
 * commands that link nodes (MSG/LINK):
