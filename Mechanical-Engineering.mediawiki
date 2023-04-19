@@ -1,5 +1,8 @@
 This document is here because good mechanical engineering principles can be applied to computer science problems.  Instead trading more structure to use less energy, you can trade more memory use for less CPU, for example. (These maxims from Tiberius' Guide to Mechanical Science, c1925).
 
+FIX:  ADD to solut9ions:
+* redundancy:  either in number or pounds (use another set of ropes for safety in bridge and use 2x thicker lumber rather than stay close to tolerance)
+* 
 Since most every ''good'' design in mechanical engineering requires a bit of architectural or design ''finesse'', I'm calling the field '''mechanical science''', just like computer science, because there is a lot more to good design than engineering constraints alone.  Automotive architecture vs. automotive engineering is one example.  Mechanical science is a combination of mastering '''force''' with '''statics'''.  Mechanical science is the ability, using only simple materials and forces, to solve arbitrarily-complex problems.
 
 * Maxim #1: No matter what the problem or challenge, unless it involves generating light, there is ''always'' a mechanical solution to it. If you step into using electricity, you've stepped away from mechanical science and into electrical engineering.  If you've stepped into using chemicals, beyond setting stuff on fire, you've moved to chemical engineering.  As for mechanically generating light, the best you can hope for is striking objects together like cavemen. 
