@@ -9,9 +9,9 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 * Maxim #2:  There is always a ''elegant'' solution to any mechanical science problem, if you look for it.  The elegant solution is all of the following: '''efficient''' (work output approx= energy input), '''precise''' (getting to the core of the exchange between motion vs. statics), '''minimal''' (simple, low material use), and '''correct''' (does the specified job).  
 * Maxim #3:  One can trade any energy-use problem into a structural-static problem or ''vice versa''.  Each of these should be considered equal constraints/solutions.  Further, one can lower the usage of one arbitrarily low (but not 0) by increasing the other.  If you have no time constraint on ''when'' it gets done, you can often get nature to do the work with 0 energy consumed. (XXExample:  if you don't want to change your rolling logs so often transporting that heavy rock, add a larger diameter '''structure''' on both ends and it can roll at 1/10th the speed rather than 1/2.)
 * Maxim #4:  Any mechanical science challenge can be met with one of five solution-paths:
-*# A layer of ''indirection'' or ''dissolution'':  breaking down something into smaller pieces that connect to one another. (XX? a nail into a screw?) (XXExample:  you want to keep the strength of steel but you want the flexibility of leather:  ring mail).
-*# Adding ''encapsulation'' of function:  ''reducing'' the redundancy of the design or turning a linear problem into a rotational one.
-*# Different or purer ''material''
+*# add orthogonality.  Add a layer of ''indirection'' or an independent member:  breaking down something into smaller pieces that connect to one another. (XX? a nail into a screw?) (XXExample:  you want to keep the strength of steel but you want the flexibility of leather:  ring mail).of the design or turning a linear problem into a rotational one.
+*# Add redundancy:  adding redundancy to make things stronger or more reliable.
+*# Better ''material'' 
 *# Greater ''precision'''
 *# As a last resort, using more power or adding more structure, but see Maxim #4.
 * Maxim #5: If you've ran out of time or budget (or interest), there's always the hidden sixth option:  shift control to the user.
