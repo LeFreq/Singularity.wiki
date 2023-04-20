@@ -18,10 +18,10 @@ Since most every ''good'' design in mechanical engineering requires a bit of arc
 * Maxim #6:  One can always get arbitrarily close to 100% efficient. All the time. But no one knows how long or how much money it will take to get there...  An engineer should aim for at least one 9 (90% or better), otherwise they're just enthusiasts of the art.
 * Maxim #7:  Any design that requires lubrication (excess means beyond ~2psi or more than 108<sup>o</sup>F) is generally '''bad''' engineering, making cheap choices that will effect the whole life of the product.  It's poor engineering, because nature is doing the work, not the engineer.  Any such designs can be replaced by employing mechanical science options of Rule #2.
 * Maxim #8:  Design deficiencies are heralded by one of 4 measurable factors:
-*# visual or audible "noise" (Examples: excess mass/movements, squeaks, clatter/knocks, pings, loud exhaust)
+*# visual or audible noise (Examples: excess mass/movements, squeaks, clatter/knocks, pings, loud exhaust)
 *# vibrations or turbulence (solutoin #6:  symmeteries :  counterbalances, rifling of exhaust ports)
 *# heat or light (solution #7: better transformation/interface between energy->structure; i.e. delivery of power source (fuel or human) or less friction of moving surfaces)
-*# odors, waste products (smoke, unburned hydrocarbons; solution #8: better direction of energy during use)
+*# odors or waste by-products (smoke, unburned hydrocarbons; solution #8: better direction of energy during use)
 * Maxim #9:  Finally, master your tools or they will master you.  People get hurt by machines when they don't understand them well.  An engineer should try to understand everything they use and continually stay on top of their field.
 
 * Most every mechanical contraption can be diagnosed (what is going wrong?) and queried (what is it`s design?) with stethoscope.  A machinist should always have one available.
