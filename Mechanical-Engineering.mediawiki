@@ -1,4 +1,4 @@
-This document is here because good mechanical engineering principles can be applied to computer science problems.  Instead trading more structure to use less energy, you can trade more memory use for less CPU, for example. (These maxims from Tiberius' Guide to Mechanical Science, c1925).
+This document is here because good mechanical engineering principles can be applied to computer science problems.  Instead trading more structure to use less energy, you can trade more memory use for less CPU, for example. (These maxims [to be] from Tiberius' Guide to Mechanical Science, c1925).
 
 FIX:  ADD to solut9ions:
 * redundancy:  either in number or pounds (use another set of ropes for safety in bridge and use 2x thicker lumber rather than stay close to tolerance)
