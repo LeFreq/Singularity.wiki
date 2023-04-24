@@ -24,6 +24,6 @@ Though he was never asked to create a data-sharing system for the planet's exaby
 <br>
 :Translation:  The world is still looking for the problem, but the Singularity project has the answer. 
 
-Once, Master Jack was asked "How do you refactor so mercilessly?".  Samurai Jack paused for a moment and said "Every problem can be divided until there is nothing left.  Much like the game of 20 questions can sort through a million possibilities.  One must know which questions to ask, otherwise the game of 20 questions turns into 200 questions.  That is all."
+Once, Master Jack was asked "How do you refactor so mercilessly?".  Samurai Jack paused for a moment and said "Every problem can be divided until there is nothing left.  Much like the game of 20 questions can sort through a million possibilities.  One must know which questions to ask, otherwise the game turns into 2000 questions.  That is all."
 
-Master Jack was working on some code, when a protege asked him:  "What the purpose of the computer?"  Samurai Jack responded "To remember ourself."  "There is only one?", the student asked.  "There is only one." he said.
+Master Jack was working on some code, when a protege asked him:  "What the purpose of the computer?"  Samurai Jack responded "To remember ourself."  "There is only one?", the student asked.  "No." and stayed silent.
