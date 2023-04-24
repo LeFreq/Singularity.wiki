@@ -4,7 +4,7 @@ Samurai Jack was trapped in the future until some mean wizard Apu let him go.
 
 Few know that Samurai Jack was an elite coder, but Apu knew, and wanted him to create something with his skillz.
 
-Samurai Jack was so good, he turned the O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes". 
+Samurai Jack was so good, he turned a O(n<sup>4</sup>) problem into a O(1) problem.  The answer was simply "yes". 
 <br>
 :Translation/after-effect: Four parameters to a function are as many as you'll EVER need -- with the possible exception of meta-functions, like a compiler, where the answer is five. Two is all you should need if you have [[Gospel of Data Ecologies|objects]].  The universe figured it out with four dimensions, your problem probably isn't more complicated. 
 
