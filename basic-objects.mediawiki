@@ -2,6 +2,8 @@ Basic "objects" are quasi objects store take no data, but just are there to re-p
 
 Objects have an identity besides their immediate object name.  They inherit the name, separated by ".", of every node enclosing it.  The ultimate node, implicit, is "Singularity".  
 
+Initiating an object:  Object(parameter list) or initlist > Object? The OS can check if the parameters meet type requirement at initiatialization.  the latter might be preferred if we want to use the () syntax to group objects together.  ObjectGroup(Object1, Object2).  This would add Object1 and 2 to a list of subobject in OBjevtGroup without needing to write any codfe at all.  A policy, then, for what happens when data is sent in > to such an object.  Default polices for 1 subobjevct, multiple subojbecvts of the smae type, multiples of different types, or no sub objects.  With no subobjevt, data is stored as a special _state_ variable.  We don't have the experience or wisdom to decide these policies at this time.  Like, when the data is a homgeneous list and the subobjects are homogeneous.
+
 The OS queues messages to an object can queue messages that come in from using the object [[name]].  These messages are then automatically sent to the in<< function for processing when the object is not busy(?).  Data that is generated then get sent out the out>> function.
 
 
