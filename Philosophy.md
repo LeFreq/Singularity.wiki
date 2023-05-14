@@ -1,8 +1,8 @@
 The philosophy of this operating system is:
 * free and open (for the purpose of accelerating development, enhancement, and global acceptance in order to standardize a universal system of data sharing).
 * works on any hardware device that implements a basic system (trying to keep it far under 1Mb, 1Mhz, and 1200baud) offering basic comms and data storage for less than $50.
-* to keep things as simple as possible and then make it elegant and powerful. (read:  massive scaledown thanks to brand fucking new computer science and understanding of data and processing that's so futuristic as to create a revolution on tis own.)
-* to store, process, and share any kind of data to and from the world at large and create the world's data ecosystem.  Just as 
+* to keep things as simple as possible and then make it elegant and powerful. (read:  massive scaledown thanks to brand-new computer-science and understanding of data and processing that's so futuristic as to create a revolution on tis own.)
+* to store, process, and share any kind of data to and from the world at large and create the world's data ecosystem.  Just as the hierarchy of information, knowledge, understanding, and wisdom create.
 * to make it free as people want and as valueable as people desire.
 
 * Data that is used in omre than one place should be pushed up a loeve (like personal identity, address, etc.), just like operating system functions should carry all utiltieis that are used by mlutiple applications.  This means that instead of many different identity records, it gets standarized and pushed up to a wearable device that can function as your personal identity, wallet, and contact management.
