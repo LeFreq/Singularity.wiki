@@ -8,7 +8,7 @@ The platform will also create a brand-new arena for economic participation that 
 
 You'll be dominating instead of being dominated with
 #  [[peer-2-peer|P2P]], [[Networking|ISP-free, mesh]]-[[radio network|radio]], [[devices|device]] network -- everything can be added to [[the Cloud|the cloud]]:  POS terminals, cell phones, and desktop servers.
-#  a simple universal, [[fractal graph|fractal]], command-line that scale towards endless, but controlled, complexity to do everything you'll ever need -- more simply than any graphical interface will '''ever'' be able to do.
+#  a simple universal, [[fractal graph|fractal]], command-line that scale towards endless, but controlled, complexity to do everything you'll ever need -- more simply than any "desktop" graphical interface will '''ever'' be able to do.
 # all applications are decomposable to a [[UniformObjectModel]] where [[all objects]] relate to one another through a simple, general interface ([[GOOP|common API]]), allowing apps to be made by non-technical professionals (much like construction workers build houses or large buildings after they're engineered).
 # a [[meritocracy|meritocratic]], [[decentralized]], [[NetNews|messaging and data ecosystem]] in the [[the Cloud|peer-cloud]] that gives voice to everyone while ranking those users in relation to the [[meritocracy|merit]] decided by the community, 
 # a [[CYBERSPACE|full 3D]], [[coordinate space|visualization]] for your [[cyberdeck]] and [[AudioFeedback|acoustic feedback system]] for console events and attention-free interfacing so you don't have to be glued to your device.  
