@@ -1,6 +1,6 @@
-On [[Zen Code]], there are 8 points, in 4 crucibles, which encode all of the aesthetics of the computer and the programming enterprise.  This page is going to try to apply them to the application, just like code.  Everyone's code can be [[Purgatory|beautiful]].  You don't need more than 80 bits of data for your app.  Your code will have more than 80 bits, but that's for the inefficiencies of human readers.  Try it and see.
+On [[Zen Code]], there are 8 points, in 4 crucibles, which encode all of the aesthetics of the computer and the programming enterprise.  This page is going to try to apply them to the application, just like code.  Everyone's code can be [[Purgatory|beautiful]].  You don't need ugly code and if you do, fix your hardware.
 
-Your objects will be composed of many other objects, each doing some interesting thing.  But every object is an application, which means it must take in some data and output some data, transforming it in some interesting way.  The data in can be [[filter]]ed and data out can be [[decorator]]ed.
+Your objects will be composed of many other objects, each doing some interesting thing and holding some '''state'''.  Every object is an application, which means it must take in some data and output some data, transforming it in some interesting way.  The data in can be [[filter]]ed and data out can be [[decorator]]ed.
 
 === LogicNinja ===  
 
@@ -60,3 +60,5 @@ It's all data.  The app is processing kilobytes or more of data.  Your app is se
 Unspoken in Zen Code, is the hidden aesthetic of '''uniformity''':  your application is being consistent as possible so the user doesn't have to decode idiosyncrasies.  But think of uniformity in the way Nature makes all the leaves green, not like the military. To this end, applications should build on the [[GOOP]] as the way for data to interact with applications or to get information about them.  So, for example, that you can send a file to your app using the >> operator.  It will also respond to getstate requests from the outer OS.  While many OSs suggest conformity to a menu bar and other items.  This OS reduces it to the bare minimal data needed for the application to run and applies it ''fractally''.  
 
 When one has ingested this bit of wisdom, one has mastered the OS.
+
+XXXThis page is written in someone else's voice.XXX
