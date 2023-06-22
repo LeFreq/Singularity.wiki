@@ -44,7 +44,7 @@ Being somewhat independent of your personal thoughts, the allies are "crucibles"
 
 #'''NameFu'''         ::        [[ClotheYourData]] <==> [[LeaveItNaked]]
 #'''LogicNinja'''    ::  [[CodeCorrectness]] <==> [[CodeCompactness]]
-#'''ModularityDojo''' :: [[ZeroSuperfluousNames]] <==> [[SeparabilityOfDomains]]
+#'''ModularityDojo''' :: [[NoSuperfluousNames]] <==> [[SeparateDomains]]
 #'''[[Wikipedia:Tears_in_rain_monologue|AikidoGate]]''' :: [[LessenMemoryFootprint|SaveMemory]] <==> [[MinimizeWork|MinimizeProcessing]].
 
 Now these, plus some knowledge of digital logic, are ''wholly'' sufficient for the adventurous programmer to master the craft.  Read on, though, so you can see the path a little clearer because you're probably constipated with loads of other ideas that aren't helping you.
