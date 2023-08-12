@@ -1,6 +1,6 @@
 ![cyberspace](https://a.fsdn.com/con/app/proj/pangaia/screenshots/323974.jpg)
 
-Welcome to the cloud.  These are the dew drops of your [[new OS]].
+Welcome to the cloud.  These are the dew drops of your [[new OS]]<sup>*</sup>.
 
 Finally, cyberspace`s dream come true:  navigate the complexity and breadth of humanity's knowledge from the web with 3 dimensions (*3 spatial dimensions, 3 appearance dimensions), so that [higher orders of data and knowledge](gestalt) can emerge and be managible.  Data stewards will then arrange it with better and higher [ontologies](ontology).  If the universe keeps ordered in three dimensions, then you should be able to do it with your data.  Why?  Because that's all anyone can manage until Man evolves some superpower.  And like how the universe uses time, there is 1 other dimension that is kept separate:  color.
 
@@ -40,3 +40,5 @@ If a programmer combines (composits) two objects together, creating a new, highe
 --- 
 * Spheres which touch are connected by name-semantics.  Spheres which have an inner join share some common object?  
 * The 3 + 1 dimensions can be named, allowing a possibility of non-arbitrary placement upon the axis, with 0 representing "don't care":  knowledge (tag?), business, people, scope of focus.
+----
+(*) Visualization taken from Pangaia project by this User and can be run by the demo.py program.
