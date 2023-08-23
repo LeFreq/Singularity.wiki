@@ -1,7 +1,7 @@
 The Singularity project has two ways ([[FIXME]]:out-of-date...?) of making money for content-creators on its platform:
 
-# Object instantiation, whose rates are set by the object-creator(?) and collected each time the object is run,
+# [[Applications]]:  On [[OBJECTS|object]] instantiation, whose rates are set by the object-creator(?) and collected each time the object is run,
 # [[NetNews|News services]] -- people who subscribe to your channel with a volunteered amount set by each listener.
-# selling knowledge -- have special, exclusive knowledge?  You can reauire payment before revealing your node and its [[ontology]].
+# selling [[knowledge]] -- have special, exclusive knowledge?  You can reauire payment before revealing your node and its [[ontology]].
 
 This project may set up its own pricing scheme based on various measurable elements, like how high the object is in a hierarchy, the size of the object, how many copies, whatever.  Particularly righteous objects (something that people were waiting for) might get announced on the [[netnews|network]] ([[bounty]]) and get a temporary bonus.
