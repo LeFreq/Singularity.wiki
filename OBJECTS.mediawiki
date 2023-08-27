@@ -17,3 +17,9 @@ A non-null value should be inferable without extra code by the object, from the 
 Objects can have a queue for their inputs and a queue at the output for asynchronous processing.  Data stacks up in the queue, added by other objects, until the object is run.  In effect, duplicating the parameter list for initiating the object with whatever is on the queue.  When an object has processed its input and the output is ready, a [[acoustics|sound]] should be emitted.  In the [[CYBERSPACE|visualization]], this should show up as activated nodes, that turn dark after their data is read or [[Messaging system|sent]] somewhere.
 ----
 Depicting an object in [[the Cloud]]:  Rather than show translucent objects...  Move to [[CYBERSPACE]]?
+----
+Object-ives:
+* All objects must '''do''' something interesting, otherwise don't make an object.
+* All object must hold one state variable, otherwise break it up into multiple objects or make it a function.
+* Object initialization should require no more than 2 parameters, otherwise check your architecture.
+* An object should not pester it`s parents. but be independent.
