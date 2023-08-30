@@ -2,6 +2,8 @@ FIXME:  XXXThis may change to a ''binary'' object model:  classes that build-up 
 
 Objects talk to one another though the standard messaging framework of >> and <<.  Object control one another through inheritance.  An object encapsulated within another object can abbreviate some of these messages by omitting the destination and input (they will be assume to be the parent object).   At the console, "'My message' >>" will echo the text back to the user.  In an object, "myData >>" will queue up myData to the parent.
 
+NOTE:  There is a major partition in the system between '''strings''' and '''numbers'''.  The former should be [[messages]], akin to audio connections to an organism, while the numbers are akin to << >>, and light/data.  This should PROBABLY REMAIN ABSOLUTELY SEPARATED in the model.
+
 A unified object model is a model to relate all objects to each other.  Instead of a forest of unrelated objects, you have a complete [[ontology]] starting at some small set of abstract or simple objects, like DNA.  One must specify both the upwards objects (supervisors) and the downwards objects A complete enough ontology would make a cybernetic organism in this analogy:  a set of interconnected parts that include input (the senses), output (voice and motor), processing (the brain/body), and object security (immune system).
 
 Python, for example, has an abstracted "object" object.  But for us, it needs to have a bit more form to be usable.  Just like the atom had to have the different elements to make chemistry.  It is exactly like that, rather than a proton object with electrons as data.
