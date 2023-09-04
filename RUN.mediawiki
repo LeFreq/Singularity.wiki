@@ -9,3 +9,5 @@ Every object/app, when run, gives a prompt if an uncaught exception is thrown or
 * Retry:  retry command-line
 * Fail:  The object didn't do what was thought to happen.  Mark object for removal? or downvote object.
 * Alert:  Send an alert message back to object creator that object failed, with context as available.
+
+Consider, on object success, an upvote is given after termination with no errors.
