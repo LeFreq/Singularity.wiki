@@ -1,0 +1,9 @@
+Search allows you to access the cultivated ontologies of '''knowledge''' and '''data''''.
+
+SEARCH("string") or SEARCH(RecordType)
+
+These will return the canonical, authoritative answers that the p2p network has cultivated.
+
+Alternatively, you might be able to use the question mark syntax, which is normally used with an object, but it could recognize a record-type...
+
+There may be a problem with searching for objects this way if the syntax is used to get state....
