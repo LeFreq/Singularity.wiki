@@ -2,8 +2,7 @@ The system commands form an "assembly language" of an object ecosystem.  They ap
 
 System commands are simply sub-obects inside the highest-level [[system]] node.
 
-Definitions:
-
+Definitions [[STUB]]:
 *node:  A hardware machine running Singularity software.
 *group:  A group of nodes with a name.
 *user:  A person interacting in [[coordinate space]]
