@@ -11,6 +11,8 @@ Definitions:
 *list:  A comma-separated(or space?) sequence of [node, group, user, friend] names within a pair of ([] or {})?
 *administrator:  the User who has access to a node`s SET list.  Biologically, this would be the membrane of the cell.
 
+There might be two different sets of commands, or two different contexts:  inside a node and outside one.  (Is anyone every really outside? no..)
+
 Modes of command use:
 * writing/editing something internal to an object:  CODE
 * CODE exists inside a simple [[container]] called a "string".  That container is opened at a node and parsed or run...  When the container is a string object, it is considered text or CODE.
