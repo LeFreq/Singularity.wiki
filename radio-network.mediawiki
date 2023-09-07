@@ -2,7 +2,7 @@ So, yeah, of course we also have an ISP-free SDR radio [[mesh network]].  As lon
 
 # Software is decentralized, rather than monolithic. 
 # Knowledge access is elegantly assembled into a unified [[ontology]], like a grand wikipedia -- there is no "web surfing" for knowledge.  >>> SEARCH("Leaf patterns") can return the authoritative knowledge on the term.
-# [[inspection]] bots can scour the net while you're busy with something else to handle more difficult tasks.  You can have up to the number of connections your node allows for replication of your code to search.
+# [[inspection objects|inspection]] bots can scour the net while you're busy with something else to handle more difficult tasks.  You can have up to the number of connections your node allows for replication of your code to search.
 
 XXXShould messages between objects be limited to one network packet?
 
