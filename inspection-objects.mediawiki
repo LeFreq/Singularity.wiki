@@ -1,5 +1,7 @@
 Inspection objects are for inspecting objects, probably in [[coordinate space]] which should change the appearance of the cursor in said space.  From there they can click on any object and a pop-up should appear with all the methods they've programmed into the object.  Get it`s name, perhaps it`s [[NODE name|owner]], checking on their behavior perhaps, or variables used.  
 
+Such objects could roam the netowrk, looking for data, nodes, or other and report all instances of location, date, time, whatever.  Replication of such objects could jam the network, but the OS could automatically limit you tot he number of connections you allow on your own Node.
+
 Automatic methods could have:
 * get object name (should be available on all objects),
 * Get owner node name (""), email (paypal email?), object cost to run?
