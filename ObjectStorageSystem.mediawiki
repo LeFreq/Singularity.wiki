@@ -1,6 +1,15 @@
 The Object Storage System generalizes the concept of storage without constraining the files/objects into any particular hierarchy or ontology.  How?  By using a multi-dimensional ''hash''.
 
-Since there is no tree, we'll use a hash function (Kademlia?) to get O(1) performance to get a file.  If the storage system is large enough we can plop the files anywhere within the large address space of most harddisks without a hash collision.
+Since there is no tree, we'll use a hash function (Kademlia?) to get O(1) performance to get a file. XXXThis may not be interesting we already have log n performance with the standard tree.   There could be two (or nore) trees on the disk: one from each side of the capacity.
+
+If the storage system is large enough we can plop the files anywhere within the large address space of most harddisks without a hash collision.
+
+Consider:
+*[[inspection objects|data scours]] that go around the net, looking for 
+** file names
+** data table names
+** named record's fields.
+* Levels of access embedded into some future, non-free system, that allows access to any data with sufficient clearance,
 
 Q: These abstractions eventually must address concrete limitations, like file space.  How to traverse the "files" for maintenance?
 ----
