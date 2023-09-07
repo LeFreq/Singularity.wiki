@@ -1,0 +1,6 @@
+This page is to deal with the issue of making data available on the network.
+
+* standards
+* naming
+* categorization
+* security?
