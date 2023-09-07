@@ -1,4 +1,4 @@
-Search allows you to access the cultivated ontologies of '''knowledge''' and '''data''''.
+Search allows you to access the cultivated ontologies of '''knowledge''' and '''data'''.
 
 SEARCH("string") or SEARCH(RecordType)
 
