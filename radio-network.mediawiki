@@ -1,4 +1,6 @@
-So, yeah, of course we also have an ISP-free SDR radio [[mesh network]].  As long as we use fine-tuning and keep the watts under control (see below), we can be free of the FCC's worries.  
+So, yeah, of course we also have an ISP-free SDR radio [[mesh network]].  As long as we use fine-tuning and keep the watts under control (see below), we can be free of the FCC's worries.  The bandwidth needed for the SingularityOS is surprisingly low:  there are no large apps.  Software is decentralized, rather than monolithic.  Knowledge access is elegantly assembled into a unified [[ontology]], like a grand wikipedia -- there is no "web surfing" for knowledge.
+
+XXXShould messages between objects be limited to one network packet?
 
 ---- taken from wiki.hackerspaces.org
 
