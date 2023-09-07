@@ -1,0 +1,3 @@
+A '''table''' is a special structure in the OS for holding data.  Every table should have a name.  It can be as small as a single element (called a variable.
+
+Tables are 2 dimensional structures, sorted or indexed by a hashable first element.
