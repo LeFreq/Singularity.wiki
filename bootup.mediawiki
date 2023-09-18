@@ -5,7 +5,7 @@ Loading core...  <br>
 
 Done.[BEEP]<br>
 
-Initializing computer hardware...  Ono-Sendai IX cyberdeck motherboard.  [[AudioFeedback|BPUbeep]][[AudioFeeback|GPUbeep]][[AudioFeedback|APUbeep]][[AudioFeeback|SPUbeep]][[AudioFeedback|NPUbeep]]<br>
+Initializing computer hardware...  Ono-Sendai IX cyberdeck motherboard.  [[AudioFeedback|beep]]<br>
 BPU, 4 device(s) identified:  Ubisoft:5 degrees-of-freedom hand exoskeleton, Ubisoft:microphone/headset, Ubisoft:keyboard101, Deltaterm 3100 matrix display monitor. <br>
 GPU, 1 device(s) identified:  Radeon CUDA cyberhaven, ICE-resistance compliant. We've got your back, Cowboy.<br>
 APU, 1 device(s) identified:  Sybilence Audio Landscape 2d and 3d audio.<br>
@@ -16,10 +16,10 @@ Done.<br>
 
 Booting OS environment....<br>
 ..Connecting subprocessors...
-...connecting User I/O (UPU) devices:  40 objects loaded for "Basic I/O module."<br>
-...connecting Graphics Processing Unit (GPU) device(s):  100 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
-...connecting Audio Processing: 55 objects for "3d audio environment, and 10-voice console feedback"<br>
-...connecting Storage Processing Unit (SPU) devices(s): 21 objects loaded "modular Object Storage System"<br>
+..Setting User I/O (UPU) devices:  40 objects loaded for "Basic I/O module."<br>
+...Setting Graphics Processing Unit (GPU) device(s):  100 objects loaded for "3D Cyberspace, single-lightsource projection, fixed-geometry vertex shader"<br>
+...Setting Audio Processing: 55 objects for "3d audio environment, and 10-voice console feedback"<br>
+...Setting Storage Processing Unit (SPU) devices(s): 21 objects loaded "modular Object Storage System"<br>
 ..Starting shell environment...
 ...loading shell.... 151 objects loaded.<br>
 ...loading parser... 45 objects loaded.<br>
@@ -27,8 +27,8 @@ Total of 1,404 total objects loaded.<br>
 Done.
 
 Seeking peers.  Broadcasting on UHF channels 33-37 (300.0100+ MHz) 5-tier, worldwide internet.  Two peers are minimal requirment to boot into network mode.<br>
-...Found Node Orcus:  "Welcome"<br>
-...Found Node UC-Berkeley: Parnatha:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
+...Found Node Orion:  "Welcome"<br>
+...Found Node UC-Berkeley:  "You are forming a peer with the University of Berkeley Singularity Project.  Please refrain from MSG-passing to internal nodes until further notice."<br>
 ...Found Node PennyLane:  "Penny McLane, pennylane@google.com"<br>
 ...Found Node Michelin: ""<br>
 Total of 4 peer(s) found within receivable range.  <br>
@@ -51,7 +51,7 @@ Entering Singularity...  Last visit was 4.2days ago.<br>
 
 ...Present greeting: "Free yourself."<br>
 
-MARXOS> MSG Orcus "I'm in."<br>
+MARXOS> MSG Orion "I'm in."<br>
 MARXOS> << News() #DRAFT  following example messages are draft<br>
 Loading news headlines since last login (CHATTER:  JupiterSystemTransmissions, INFO:  ComputerHardware, WomenInComputers, ALERT:  GovernmentData)...<br>
 JupiterSystemTransmissions:  "Docking of Unit 21 completed."<br>
