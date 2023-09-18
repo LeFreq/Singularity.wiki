@@ -9,6 +9,8 @@ Preliminary outp
 * volume (hardware should be built onto the box, as audio plays a critical role in the OS)
 *
 
+Audio positioning in 3d, is done through, phasing, along the x axis, subtle volume changes in front to back positions, and reflection for up and down with a surface assumed at the bottom.  However, in [[coordinate space]] there is no ground, so should find a use for this asymmetry -- probably where there is a meta stack of directives from the system as a whole, but does not want to affect local activities.
+
 This is a subprocessor to take (potentially lists) of frequency, duration data.  If a list is given, wave forms are calculated and summed in the APU for generation to the speaker.
 
 Alternatively, it can take a stream of time-domain intensity data to implement any recording.
