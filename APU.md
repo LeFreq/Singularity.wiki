@@ -20,4 +20,4 @@ Also, shoul dhave the ability to do 3d stereo-spatial mapping to  complement the
 Color to wave mapping?:
 * Red:  how many frequencies, pure red is pure sine wave?
 * Yellow:  How intense other waves are in your fundamental (pure yellow=solid under the fundamental curve=noise?)
-* Blue: how close to the edge the fundamental is.  pure blue is a sawtooth.
+* Blue: how close to the edge the fundamental is.  pure blue is a sawtooth at the forward edge.  small blue is sawtooth at the trailing edge...?
