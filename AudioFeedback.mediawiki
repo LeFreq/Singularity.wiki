@@ -1,5 +1,16 @@
 Singularity can utilize an (mostly) unused dimension of the computing hardware:  audio.  You want to have a conversation with your computer.  But you don't to imitate that you're talking to a human because it's not -- and you're not so desperate to make it so.  So, you use the computer to give you precise and concise audio feedback when you type things in as it responds to you and, boom, the net has a voice.
 
+There are 5 main tiers for audio notifications from the OS (These should be encoded in hardware, so no context-switching required).  These tones change when the object, but start with a basic sine wave?:
+* debug (28160Hz, 1/64s, like tapping glass)
+* info (7040Hx, 1/16s)
+* warn (object failed to handle exception, 1760Hz, 1/4s)
+* error (app failed to handle exception, 440Hz, 1s)
+* fatal (system failed to handle exception, unending low-freq sound (110Hz, 4s), reboot in x seconds, set at boot to ACU)
+
+These notifications (freq, duration) should be settable?  An interpret error (like user syntax error at command-line) counts as an application-level failure.  Other notification from other nodes/objects modulate these basic idea, and either change the fundamental or timbre of the tone.  A MSG from another user could be interpreted as an "unhandled exception" from an app.  While a msg from another object on another node, would be seen as a WARN.  Frequency (and volume) could modulate from the fundamental based on how many hops the message came from.  Frequency should indicate TYPE (of object:  what is it`s color?), while volume should represent DISTANCE.
+
+Consider an exception stack.  A large set of objects all involved in an exception, each adds it's own tone, dimninishing with the size of the object relative to the app vs. error source.  This creates a complex tone at the output.  The wave summation is all done at the [[APU]], so no [[CPU]] time is needed.
+
 Most OSs limit to basic OS messages and audio playback of prerecorded tones, but we can do more.  We can design a ''language'' in audio that the user can learn to interpret.  This can replace text-based (or graphical) OS messages and allows the user to relate to the computer without needing to be in front of it. 
 
 Much like a mechanical engineer can tell what's going on when a machine is running by the sound of it, this audio language can tell the sophisticated user how their application is doing things, instead of a generic "black box" that is mysterious to nearly everyone.
