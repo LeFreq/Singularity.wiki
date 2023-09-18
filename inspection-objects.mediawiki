@@ -12,6 +12,7 @@ Automatic methods could have:
 
 A [[self]] object could go out with an inspection object, searching for an object name, and then get an object tree of all descendants.
 
+Inspection objects have reflection in the [[the Cloud]], rather than colors of their own (beyond the node originator and creator)?
 
 The [[SecurityModel]] can or could allow users to specify what inspection primitives it allows (get variable names/state?)  Users of their own objects can get variable names and variable states, enter into objects (and get descendant names).
 
