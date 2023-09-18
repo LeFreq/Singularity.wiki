@@ -17,7 +17,7 @@ Alternatively, it can take a stream of time-domain intensity data to implement a
 
 Also, shoul dhave the ability to do 3d stereo-spatial mapping to  complement the [[CYBERSPACE]] visuals.  A person's particular location in this space is set (more or less) once, and they live there, until they 1) change their node name, 2) becomes a high-reputation object creator and they start gravitating towards the center of their octant.
 
-Color to wave mapping:
-* Red:  how many frequencies, pure red is pure sine wave
-* Yellow:  How intense other waves are in your fundamental (pure yellow=solid under the fundamental curve)
+Color to wave mapping?:
+* Red:  how many frequencies, pure red is pure sine wave?
+* Yellow:  How intense other waves are in your fundamental (pure yellow=solid under the fundamental curve=noise?)
 * Blue: how close to the edge the fundamental is.  pure blue is a sawtooth.
