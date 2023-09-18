@@ -3,6 +3,7 @@ Audio Processing Unit.
 Preliminary input spec:
 * list of individual frequencies.  Duration is all expected to be equal.  Send a different list for changing lists.
 * Output to speaker: yes or no (if no, will store waveform to memory address?)
+* and(x, y, z) point in space for stereo, spatial positioning of the audio sound.
 
 Preliminary outp
 * volume (hardware should be built onto the box, as audio plays a critical role in the OS)
