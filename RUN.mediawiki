@@ -7,7 +7,7 @@ So when object contents spill out, they are seen by the composter side of organi
 Every object/app, when run, gives a prompt if an uncaught exception is thrown or Control-Break?.\:
 * Abort:  cancel object run, and close down the code as well as possible (user changed mind)
 * Retry:  retry command-line (or resume)
-* Fail:  The object didn't do what was thought to happen.  Mark object for removal? or downvote object (write to log).
+* Fail:  The object didn't do what was thought to (should have) happen.  Mark object for removal? or downvote object (write to log).
 * Alert:  Send an alert message back to object creator that object failed, with context as available.
 
 Consider, on object success, an upvote is given after termination with no errors.
