@@ -2,7 +2,7 @@ Biologically, RUN takes a graph of linked nodes and send a unit (as desired and 
 
 When this code is NAMED, it forms a file or object.
 
-So when object contents spill out, they are seen by the composter side of organism as scent.  Scent, then, presumably is a more primordial form of order and is connected to the goddess/female, rather than god/male side.
+Ctrl-Break:  Data spills.  Run stack unwinds.  Depending on debug level, messages arrive at console  (data in object shown for DEBUG, exceptions thrown at INFO, Warnings at WARN, Errors at ERROR (default:  meaning no messages come to console when canceling an app). So when object contents spill out, they are seen by the composter side of organism as scent.  Scent, then, presumably is a more primordial form of order and is connected to the goddess/female, rather than god/male side.
 -----
 Every object/app, when run, gives a prompt if an uncaught exception is thrown (or Control-Break):
 * Abort:  cancel object run, and close down the code as well as possible (user changed mind)
