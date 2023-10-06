@@ -1,6 +1,6 @@
 The structure of data is the [[epistemology|study of knowledge]] itself.  When data can relate to other data in its ''natural'' form, then your '''architecture''' reflects its ''nature''.
 
-The point is, there is some '''perfect form''' for your data so that it can be related to by all other data.  Your job as the master architect is to find it.  
+The point is, there is some '''perfect form''' for your data so that it can be related to by all other data.  Your job as the master architect is to [[ontology|find it]].  
 
 It should noted that AllDataRelateToOtherData is about a definition of data that relates to the real world.   There is a type of data that relates to the computer, like objects for simulation.  Such objects don't relate to the real world, by definition.  
 
