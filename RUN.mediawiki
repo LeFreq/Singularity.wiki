@@ -10,4 +10,6 @@ Every object/app, when run, gives a prompt if an uncaught exception is thrown (o
 * Fail:  The object didn't do what was thought to (should have) happen.  Mark object for removal? or downvote object (write to log).
 * Alert:  Send an alert message back to object creator that object failed (or going to do something destructive), with context as available.
 
+Q:  With Singularity's use of predefined iteration, is it possible for objects to get hung in a no-halt state (apart from hardware failure)?
+A:  Maybe not, in which case, it is for the case where the user no longer wishes the completion of the task.
 Consider, on object success, an upvote is given after termination with no errors.
