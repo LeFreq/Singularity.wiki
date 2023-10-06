@@ -1,3 +1,5 @@
+''This is out-of-date or needs updated.'' See [[all objects]]  
+
 Basic "objects" are quasi objects store take no data, but just are there to re-present data. (??calculating a simple function (like addition)?). 
 
 Objects have an identity besides their immediate object name.  They inherit the name, separated by ".", of every node enclosing it.  The ultimate node, implicit, is "Singularity".  
