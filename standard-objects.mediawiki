@@ -2,8 +2,8 @@ Users should be spared programmer idiosyncrasies as much as possible.  Every '''
 
 * run (name on command line),  running an object must create output for the >> method to have a purpose
 * clone-object %, base-case:  group(group __NAME__) until it bottoms out at the nameless group and outputs a BEEP or ".".
-* receive >>, base case:  echo input (hidden and not exposed to the programmer outside the object)
-* send <<, base case:  output attribute, otherwise NULL (hidden as above)
+* receive >>, base case:  echo input (hidden and not exposed to the programmer outside the object); mandatory require statement ensures type checking and exception handling for the OS.
+* send <<, base case:  output attribute, otherwise NULL (hidden as above), mandatory require statement ensures output conforms to type category.
 * query-object ?, base-case:  TRUE if running, otherwise FALSE
 * __whoami__ outputs the NAME of the object is used in an expression or queried.   This may incur a small cost.
 * a exception/__msg__ receiver method that is never called or referred to directly, but decides what to do if a msg is received.
@@ -21,4 +21,5 @@ Each object should have a piece of canonical data (object NAME) returned from th
 # All objects should contain '''metadata''' to store: point_of_origin (an Internet address to get new versions), version, PayPal_ID, allocation_card (percentage list of how revenue is distributed to all contributers). 
 # ???'''Object initialization''' can take any serial data stream (like reading a file), and whip it into the construct the data was designed for (a video, for example):  VideoMP4("\marshalled\media\myvideo.mp4") will load and initialize the object.  That construct can then be interacted with through the special five methods.  >> might allow you to add frames to the video, for example (frameData >> myvideoobject), or maybe the object is a player and will queue up the item.  '''Metaclasses''' take any other ''type'' and spit out another ''class''.???  This was to make use of optimizations available at object creation, but may be irrelevant.
 
+As trust rises abvoe some user-supplied value, type-checking need not occur for sake of efficiency.
 Any contributor listed that is not a known node, sends any revenue to a "starving programmer" fund, or something.
