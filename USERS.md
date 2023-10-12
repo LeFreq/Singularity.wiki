@@ -15,6 +15,7 @@ In other words, you can [[manipulate|USER I/O]] a complicated knowledge space ef
 Every user in [[CYBERSPACE]] has:
 * a unique node name
 * an arbitrary, single-packet, public message attached to their node ("This is UC Berk Singularity project.  Please don't overload our servers.  Contact admin@xxxx.xxx>"
-* one or more tags associated with the user ("Gaming", "Science", ).
+* one or more public tags associated with the user (what they offer and what they want:  "Gaming", "Science").
 * private paypal or 3rd party money service for receiving or giving rewards.
 
+Regarding the tags, users must master the ontology to "read" the complexity in a node's color.  This implied that it should be protected.
