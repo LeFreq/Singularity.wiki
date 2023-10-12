@@ -1,1 +1,8 @@
+[[FIXME]]
+
 Community nodes are "internal" nodes that keep the data organized (like WikiGnomes), so that everything is nice and perfect.  They are also, typically the creators of new objects, so that more abilities can be gained out of data.
+
+----
+NODES:
+
+A node is a user or device connected in the [[peer-to-peer]] network.
