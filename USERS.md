@@ -12,3 +12,9 @@ Imagine a multi-layered ball (noospheres?), that allows you to move each sphere 
 
 In other words, you can [[manipulate|USER I/O]] a complicated knowledge space efficiently using the domain A, of geometry. 
 
+Every user in [[CYBERSPACE]] has:
+* a unique node name
+* an arbitrary, single-packet, public message attached to their node ("This is UC Berk Singularity project.  Please don't overload our servers.  Contact admin@xxxx.xxx>"
+* one or more tags associated with the user ("Gaming", "Science", ).
+* private paypal or 3rd party money service for receiving or giving rewards.
+
