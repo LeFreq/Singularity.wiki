@@ -19,3 +19,5 @@ Every user in [[CYBERSPACE]] has:
 * private paypal or 3rd party money service for receiving or giving rewards.
 
 Regarding the tags, users must master the ontology to "read" the complexity in a node's color.  This implied that it should be protected.
+
+The basic idea is to follow [[biomimicry]] for what is public, what is inferable with a little effort, and what is private.  Keeping in mind, Singularity has about 5(?) levels of [[SECURITY]] to differentiate these levels of trust.  For example, the fact that a node is communicating presently could be public, while the messages are private.  The destination of where the conversations are occuring could perhaps be identifyable with a little effort.
